@@ -1,0 +1,314 @@
+{
+  "id": "03-perro-copa-chilango",
+  "titulo": "A la Copa del Mundo la salvó un perro",
+  "frases": [
+    {
+      "escena": "gancho",
+      "texto": "A la Copa del Mundo la salvó un perro. Sí, un perro, wey. No es choro.",
+      "resaltar": [
+        "Copa",
+        "perro",
+        "choro"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a heroic black and white border collie dog sitting proudly next to a golden winged football trophy with a blue base, theatrical spotlight, warm golden light rays behind, epic heroic pose",
+          "texto": {
+            "t": "¡Un perro!",
+            "en": "perro",
+            "y": 260,
+            "estilo": "grande"
+          }
+        },
+        {
+          "prompt": "close-up portrait of a black and white border collie dog with a smug proud expression, golden backlight, shallow depth of field",
+          "texto": {
+            "t": "No es choro",
+            "en": "choro",
+            "y": 1120,
+            "estilo": "etiqueta"
+          }
+        }
+      ]
+    },
+    {
+      "escena": "robo",
+      "texto": "Londres, 1966, meses antes del Mundial. La Copa la ponen en una exposición... de estampillas. Llega un ratero y se la vuela.",
+      "resaltar": [
+        "1966",
+        "estampillas",
+        "ratero",
+        "vuela"
+      ],
+      "imagenes": [
+        {
+          "prompt": "London street in 1966, red double-decker bus, Big Ben in the background, overcast sky, people in 1960s clothes and hats",
+          "texto": {
+            "t": "Londres · 1966",
+            "en": "1966",
+            "y": 240,
+            "estilo": "etiqueta"
+          }
+        },
+        {
+          "prompt": "elegant 1960s exhibition hall full of framed postage stamps on the walls, a golden winged football trophy inside a glass display case on a wooden pedestal in the center, soft museum light",
+          "texto": {
+            "t": "Exposición de estampillas",
+            "en": "estampillas",
+            "y": 240,
+            "estilo": "etiqueta"
+          }
+        },
+        {
+          "prompt": "a sneaky thief in a black balaclava and striped sweater tiptoeing away carrying a golden winged trophy under his arm, dark museum hall at night, comedic exaggerated pose",
+          "texto": {
+            "t": "¡ZAS!",
+            "en": "vuela",
+            "y": 300,
+            "estilo": "grande"
+          }
+        }
+      ]
+    },
+    {
+      "escena": "rescate",
+      "texto": "Luego piden quince mil libras de rescate. Y para que vean que va en serio, mandan un pedazo de la tapa.",
+      "resaltar": [
+        "quince",
+        "rescate",
+        "pedazo"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a black leather gloved hand holding up a closed plain blank envelope sealed with red wax, dark smoky background, dramatic rim light, film noir mystery",
+          "texto": {
+            "t": "15 000 libras",
+            "en": "quince",
+            "y": 240,
+            "estilo": "grande"
+          }
+        },
+        {
+          "prompt": "a shocked man in a 1960s suit at an office desk opening an envelope, a small round golden metal lid falling out of it, dramatic lighting",
+          "texto": {
+            "t": "Un pedazo de la tapa",
+            "en": "pedazo",
+            "y": 240,
+            "estilo": "etiqueta"
+          }
+        }
+      ]
+    },
+    {
+      "escena": "policia",
+      "texto": "La policía agarra a un señor, pero el wey dice que él nomás era el mandadero. ¿Y la Copa? Ni sus luces.",
+      "resaltar": [
+        "policía",
+        "mandadero",
+        "luces"
+      ],
+      "imagenes": [
+        {
+          "prompt": "1960s British policemen in tall custodian helmets arresting a nervous sweating man in a raincoat on a rainy London street at night, comedic",
+          "texto": null
+        },
+        {
+          "prompt": "a sweaty nervous man in a 1960s police interrogation room shrugging with an innocent face, single hanging lamp, comedic",
+          "texto": {
+            "t": "¡Yo nomás era el mandadero!",
+            "en": "mandadero",
+            "y": 260,
+            "estilo": "bocadillo"
+          }
+        },
+        {
+          "prompt": "an empty glass museum display case on a pedestal with only a dusty outline where a trophy used to be, dim moody light",
+          "texto": {
+            "t": "¿Y la Copa?",
+            "en": "Copa",
+            "y": 260,
+            "estilo": "grande"
+          }
+        }
+      ]
+    },
+    {
+      "escena": "replica",
+      "texto": "Los ingleses hasta mandaron hacer una copia en secreto. Por si las moscas.",
+      "resaltar": [
+        "copia",
+        "secreto",
+        "moscas"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a goldsmith in a 1960s workshop secretly crafting a replica of a golden winged trophy, holding a finger to his lips, warm lamp light",
+          "texto": {
+            "t": "Secreto",
+            "en": "secreto",
+            "y": 260,
+            "estilo": "sello"
+          }
+        },
+        {
+          "prompt": "a golden winged trophy on a cluttered workbench with several big houseflies buzzing around it, comedic, warm workshop light",
+          "texto": null
+        }
+      ]
+    },
+    {
+      "escena": "paseo",
+      "texto": "Una semana después, un compa saca a pasear a su perro, Pickles. Y Pickles se pone a olfatear un paquete envuelto en periódico, debajo de un arbusto.",
+      "resaltar": [
+        "Pickles",
+        "olfatear",
+        "paquete",
+        "arbusto"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a man in a 1960s overcoat walking a black and white border collie dog on a leash along a suburban south London street with terraced houses, early evening",
+          "texto": {
+            "t": "Pickles",
+            "en": "Pickles",
+            "y": 260,
+            "estilo": "etiqueta"
+          }
+        },
+        {
+          "prompt": "close-up of a black and white border collie dog intensely sniffing a package wrapped in old newspaper hidden under a green hedge",
+          "texto": {
+            "t": "sniff sniff",
+            "en": "olfatear",
+            "y": 300,
+            "estilo": "grande"
+          }
+        }
+      ]
+    },
+    {
+      "escena": "copa",
+      "texto": "El compa lo abre y... ¡es la pinche Copa del Mundo! Encontrada por un perro que seguro nomás andaba buscando dónde hacer pipí.",
+      "resaltar": [
+        "pinche",
+        "Copa",
+        "pipí"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a man kneeling by a hedge unwrapping newspaper to reveal a shining golden winged trophy, golden light bursting out, astonished face, black and white border collie next to him",
+          "texto": {
+            "t": "¡La Copa!",
+            "en": "pinche",
+            "y": 260,
+            "estilo": "grande"
+          }
+        },
+        {
+          "prompt": "a black and white border collie dog standing next to a small tree looking back at the camera with an innocent guilty expression, comedic",
+          "texto": {
+            "t": "Yo nomás buscaba un arbolito...",
+            "en": "pipí",
+            "y": 260,
+            "estilo": "bocadillo"
+          }
+        }
+      ]
+    },
+    {
+      "escena": "fama",
+      "texto": "Pickles se volvió estrella: hizo una película y le dieron una medalla. Y a su dueño le dieron tanta lana de recompensa que se compró una casa.",
+      "resaltar": [
+        "estrella",
+        "película",
+        "medalla",
+        "casa"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a black and white border collie dog wearing sunglasses on a red carpet surrounded by paparazzi camera flashes, glamorous 1960s movie premiere",
+          "texto": {
+            "t": "¡Estrella!",
+            "en": "estrella",
+            "y": 260,
+            "estilo": "grande"
+          }
+        },
+        {
+          "prompt": "studio portrait of a proud black and white border collie dog wearing a shiny gold medal on a ribbon, 1960s photo studio",
+          "texto": {
+            "t": "Medalla",
+            "en": "medalla",
+            "y": 260,
+            "estilo": "etiqueta"
+          }
+        },
+        {
+          "prompt": "a happy man in 1960s clothes holding bundles of British pound banknotes in front of a new suburban house, banknotes flying in the air",
+          "texto": {
+            "t": "¡Casa nueva!",
+            "en": "casa",
+            "y": 260,
+            "estilo": "grande"
+          }
+        }
+      ]
+    },
+    {
+      "escena": "banquete",
+      "texto": "Y cuando Inglaterra ganó el Mundial, invitaron a Pickles a la cena de los campeones. El perro, carnal. Y se puso a lamer los platos.",
+      "resaltar": [
+        "campeones",
+        "carnal",
+        "platos"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a 1966 celebration banquet in an elegant hall, footballers in suits raising champagne glasses, a golden winged trophy on the table, festive warm lights",
+          "texto": {
+            "t": "Campeones 1966",
+            "en": "campeones",
+            "y": 240,
+            "estilo": "etiqueta"
+          }
+        },
+        {
+          "prompt": "a black and white border collie dog on a chair licking a dinner plate clean at an elegant banquet table, comedic, 1960s dining room",
+          "texto": {
+            "t": "¡Gracias, carnal!",
+            "en": "platos",
+            "y": 260,
+            "estilo": "bocadillo"
+          }
+        }
+      ]
+    },
+    {
+      "escena": "final",
+      "texto": "Así que si alguien te dice que el héroe de Inglaterra en el 66 fue un futbolista, dile que ni madres, porque...",
+      "resaltar": [
+        "héroe",
+        "futbolista",
+        "madres"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a 1960s English football player in a white shirt posing heroically on a muddy pitch, packed stadium crowd behind, dramatic stadium lights",
+          "texto": {
+            "t": "¿Héroe?",
+            "en": "héroe",
+            "y": 260,
+            "estilo": "grande",
+            "tache": "madres"
+          }
+        },
+        {
+          "reusar": "gancho-0",
+          "texto": null,
+          "cambia": "porque"
+        }
+      ]
+    }
+  ],
+  "estilo": "cinematic semi-realistic illustration, highly detailed digital painting, dramatic lighting, rich saturated colors, vertical composition, no text, no letters, no logos"
+}

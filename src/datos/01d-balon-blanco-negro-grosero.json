@@ -1,0 +1,1019 @@
+{
+ "id": "01d-balon-blanco-negro-grosero",
+ "titulo": "Por qué el balón es blanco y negro (versión grosera)",
+ "duracion": 78.845,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "El balón es blanco y negro por culpa de la tele de tu abuelito, wey. No mames.",
+   "subtitulos": [
+    {
+     "texto": "El balón",
+     "resaltado": false,
+     "inicio": 0.0,
+     "fin": 0.34
+    },
+    {
+     "texto": "es blanco",
+     "resaltado": true,
+     "inicio": 0.34,
+     "fin": 0.88
+    },
+    {
+     "texto": "y negro",
+     "resaltado": true,
+     "inicio": 0.88,
+     "fin": 1.26
+    },
+    {
+     "texto": "por culpa",
+     "resaltado": false,
+     "inicio": 1.26,
+     "fin": 1.8
+    },
+    {
+     "texto": "de la",
+     "resaltado": false,
+     "inicio": 1.8,
+     "fin": 2.12
+    },
+    {
+     "texto": "tele",
+     "resaltado": false,
+     "inicio": 2.12,
+     "fin": 2.34
+    },
+    {
+     "texto": "de tu",
+     "resaltado": false,
+     "inicio": 2.34,
+     "fin": 2.64
+    },
+    {
+     "texto": "abuelito,",
+     "resaltado": true,
+     "inicio": 2.64,
+     "fin": 3.36
+    },
+    {
+     "texto": "wey.",
+     "resaltado": false,
+     "inicio": 3.36,
+     "fin": 3.7
+    },
+    {
+     "texto": "No mames.",
+     "resaltado": true,
+     "inicio": 3.7,
+     "fin": 4.24
+    }
+   ],
+   "inicio": 0.0,
+   "fin": 4.24
+  },
+  {
+   "escena": "bulbos",
+   "texto": "Sí, cabrón, esa tele de bulbos con antena de gancho.",
+   "subtitulos": [
+    {
+     "texto": "Sí,",
+     "resaltado": false,
+     "inicio": 4.72,
+     "fin": 5.22
+    },
+    {
+     "texto": "cabrón,",
+     "resaltado": true,
+     "inicio": 5.22,
+     "fin": 5.8
+    },
+    {
+     "texto": "esa tele",
+     "resaltado": false,
+     "inicio": 5.8,
+     "fin": 6.24
+    },
+    {
+     "texto": "de bulbos",
+     "resaltado": true,
+     "inicio": 6.24,
+     "fin": 6.8
+    },
+    {
+     "texto": "con antena",
+     "resaltado": false,
+     "inicio": 6.8,
+     "fin": 7.32
+    },
+    {
+     "texto": "de gancho.",
+     "resaltado": true,
+     "inicio": 7.32,
+     "fin": 7.86
+    }
+   ],
+   "inicio": 4.67,
+   "fin": 7.86
+  },
+  {
+   "escena": "chisme",
+   "texto": "Agárrate, que ahí te va el chisme.",
+   "subtitulos": [
+    {
+     "texto": "Agárrate,",
+     "resaltado": false,
+     "inicio": 8.32,
+     "fin": 8.8
+    },
+    {
+     "texto": "que ahí",
+     "resaltado": false,
+     "inicio": 8.8,
+     "fin": 9.1
+    },
+    {
+     "texto": "te va",
+     "resaltado": false,
+     "inicio": 9.1,
+     "fin": 9.32
+    },
+    {
+     "texto": "el chisme.",
+     "resaltado": true,
+     "inicio": 9.32,
+     "fin": 9.74
+    }
+   ],
+   "inicio": 8.27,
+   "fin": 9.74
+  },
+  {
+   "escena": "cafes",
+   "texto": "Antes los balones eran cafés, de puro cuero y con agujetas. Una jalada.",
+   "subtitulos": [
+    {
+     "texto": "Antes",
+     "resaltado": false,
+     "inicio": 10.3,
+     "fin": 10.84
+    },
+    {
+     "texto": "los balones",
+     "resaltado": false,
+     "inicio": 10.84,
+     "fin": 11.24
+    },
+    {
+     "texto": "eran",
+     "resaltado": false,
+     "inicio": 11.24,
+     "fin": 11.44
+    },
+    {
+     "texto": "cafés,",
+     "resaltado": true,
+     "inicio": 11.44,
+     "fin": 12.22
+    },
+    {
+     "texto": "de puro",
+     "resaltado": false,
+     "inicio": 12.22,
+     "fin": 12.8
+    },
+    {
+     "texto": "cuero",
+     "resaltado": false,
+     "inicio": 12.8,
+     "fin": 13.16
+    },
+    {
+     "texto": "y con",
+     "resaltado": false,
+     "inicio": 13.16,
+     "fin": 13.54
+    },
+    {
+     "texto": "agujetas.",
+     "resaltado": true,
+     "inicio": 13.54,
+     "fin": 14.06
+    },
+    {
+     "texto": "Una jalada.",
+     "resaltado": true,
+     "inicio": 14.54,
+     "fin": 15.38
+    }
+   ],
+   "inicio": 10.25,
+   "fin": 15.38
+  },
+  {
+   "escena": "cabezazo",
+   "texto": "Cabeceabas uno mojado y quedabas viendo pajaritos, cabrón.",
+   "subtitulos": [
+    {
+     "texto": "Cabeceabas",
+     "resaltado": false,
+     "inicio": 15.94,
+     "fin": 16.42
+    },
+    {
+     "texto": "uno mojado",
+     "resaltado": true,
+     "inicio": 16.42,
+     "fin": 17.02
+    },
+    {
+     "texto": "y quedabas",
+     "resaltado": false,
+     "inicio": 17.02,
+     "fin": 17.46
+    },
+    {
+     "texto": "viendo",
+     "resaltado": false,
+     "inicio": 17.46,
+     "fin": 17.68
+    },
+    {
+     "texto": "pajaritos,",
+     "resaltado": true,
+     "inicio": 17.68,
+     "fin": 18.48
+    },
+    {
+     "texto": "cabrón.",
+     "resaltado": true,
+     "inicio": 18.48,
+     "fin": 18.82
+    }
+   ],
+   "inicio": 15.89,
+   "fin": 18.82
+  },
+  {
+   "escena": "mundial",
+   "texto": "Llega 1970, y el Mundial es aquí, en México. ¡No chingues!",
+   "subtitulos": [
+    {
+     "texto": "Llega",
+     "resaltado": false,
+     "inicio": 19.32,
+     "fin": 19.58
+    },
+    {
+     "texto": "1970,",
+     "resaltado": true,
+     "inicio": 19.58,
+     "fin": 20.5
+    },
+    {
+     "texto": "y el",
+     "resaltado": false,
+     "inicio": 21.2,
+     "fin": 21.42
+    },
+    {
+     "texto": "Mundial",
+     "resaltado": false,
+     "inicio": 21.42,
+     "fin": 21.58
+    },
+    {
+     "texto": "es aquí,",
+     "resaltado": false,
+     "inicio": 21.58,
+     "fin": 22.4
+    },
+    {
+     "texto": "en México.",
+     "resaltado": true,
+     "inicio": 22.4,
+     "fin": 22.9
+    },
+    {
+     "texto": "¡No chingues!",
+     "resaltado": true,
+     "inicio": 23.3,
+     "fin": 24.08
+    }
+   ],
+   "inicio": 19.27,
+   "fin": 24.08
+  },
+  {
+   "escena": "colores",
+   "texto": "El primer Mundial transmitido en vivo y a colores.",
+   "subtitulos": [
+    {
+     "texto": "El primer",
+     "resaltado": false,
+     "inicio": 24.08,
+     "fin": 24.98
+    },
+    {
+     "texto": "Mundial",
+     "resaltado": false,
+     "inicio": 24.98,
+     "fin": 25.4
+    },
+    {
+     "texto": "transmitido",
+     "resaltado": false,
+     "inicio": 25.4,
+     "fin": 25.98
+    },
+    {
+     "texto": "en vivo",
+     "resaltado": true,
+     "inicio": 25.98,
+     "fin": 26.42
+    },
+    {
+     "texto": "y a",
+     "resaltado": false,
+     "inicio": 26.42,
+     "fin": 26.8
+    },
+    {
+     "texto": "colores.",
+     "resaltado": true,
+     "inicio": 26.8,
+     "fin": 27.48
+    }
+   ],
+   "inicio": 24.03,
+   "fin": 27.48
+  },
+  {
+   "escena": "nadie",
+   "texto": "¿El pedo? Casi nadie tenía tele a colores, wey.",
+   "subtitulos": [
+    {
+     "texto": "¿El pedo?",
+     "resaltado": true,
+     "inicio": 27.48,
+     "fin": 28.2
+    },
+    {
+     "texto": "Casi",
+     "resaltado": false,
+     "inicio": 28.7,
+     "fin": 29.02
+    },
+    {
+     "texto": "nadie",
+     "resaltado": true,
+     "inicio": 29.02,
+     "fin": 29.42
+    },
+    {
+     "texto": "tenía",
+     "resaltado": false,
+     "inicio": 29.42,
+     "fin": 29.76
+    },
+    {
+     "texto": "tele",
+     "resaltado": false,
+     "inicio": 29.76,
+     "fin": 30.0
+    },
+    {
+     "texto": "a colores,",
+     "resaltado": false,
+     "inicio": 30.0,
+     "fin": 30.56
+    },
+    {
+     "texto": "wey.",
+     "resaltado": false,
+     "inicio": 30.56,
+     "fin": 31.16
+    }
+   ],
+   "inicio": 27.43,
+   "fin": 31.16
+  },
+  {
+   "escena": "gris",
+   "texto": "En las teles en blanco y negro, todo se veía gris.",
+   "subtitulos": [
+    {
+     "texto": "En las",
+     "resaltado": false,
+     "inicio": 31.16,
+     "fin": 31.42
+    },
+    {
+     "texto": "teles",
+     "resaltado": false,
+     "inicio": 31.42,
+     "fin": 31.68
+    },
+    {
+     "texto": "en blanco",
+     "resaltado": false,
+     "inicio": 31.68,
+     "fin": 32.02
+    },
+    {
+     "texto": "y negro,",
+     "resaltado": false,
+     "inicio": 32.02,
+     "fin": 32.64
+    },
+    {
+     "texto": "todo",
+     "resaltado": false,
+     "inicio": 32.64,
+     "fin": 32.84
+    },
+    {
+     "texto": "se veía",
+     "resaltado": false,
+     "inicio": 32.84,
+     "fin": 33.32
+    },
+    {
+     "texto": "gris.",
+     "resaltado": true,
+     "inicio": 33.32,
+     "fin": 33.64
+    }
+   ],
+   "inicio": 31.11,
+   "fin": 33.64
+  },
+  {
+   "escena": "perdido",
+   "texto": "Pasto gris, jugadores grises... y el balón ni se veía. ¡Qué mamada!",
+   "subtitulos": [
+    {
+     "texto": "Pasto",
+     "resaltado": false,
+     "inicio": 34.02,
+     "fin": 34.4
+    },
+    {
+     "texto": "gris,",
+     "resaltado": false,
+     "inicio": 34.4,
+     "fin": 35.14
+    },
+    {
+     "texto": "jugadores",
+     "resaltado": false,
+     "inicio": 35.14,
+     "fin": 35.54
+    },
+    {
+     "texto": "grises...",
+     "resaltado": false,
+     "inicio": 35.54,
+     "fin": 36.34
+    },
+    {
+     "texto": "y el",
+     "resaltado": false,
+     "inicio": 36.34,
+     "fin": 36.86
+    },
+    {
+     "texto": "balón",
+     "resaltado": true,
+     "inicio": 36.86,
+     "fin": 37.14
+    },
+    {
+     "texto": "ni se",
+     "resaltado": false,
+     "inicio": 37.14,
+     "fin": 37.7
+    },
+    {
+     "texto": "veía.",
+     "resaltado": false,
+     "inicio": 37.7,
+     "fin": 38.32
+    },
+    {
+     "texto": "¡Qué mamada!",
+     "resaltado": true,
+     "inicio": 38.32,
+     "fin": 39.12
+    }
+   ],
+   "inicio": 33.97,
+   "fin": 39.12
+  },
+  {
+   "escena": "gol",
+   "texto": "El narrador gritaba gol, y tú: ¿cuál gol, cabrón?",
+   "subtitulos": [
+    {
+     "texto": "El narrador",
+     "resaltado": false,
+     "inicio": 39.5,
+     "fin": 39.98
+    },
+    {
+     "texto": "gritaba",
+     "resaltado": false,
+     "inicio": 39.98,
+     "fin": 40.58
+    },
+    {
+     "texto": "gol,",
+     "resaltado": true,
+     "inicio": 40.58,
+     "fin": 41.1
+    },
+    {
+     "texto": "y tú:",
+     "resaltado": false,
+     "inicio": 41.1,
+     "fin": 41.34
+    },
+    {
+     "texto": "¿cuál",
+     "resaltado": true,
+     "inicio": 41.7,
+     "fin": 41.92
+    },
+    {
+     "texto": "gol,",
+     "resaltado": true,
+     "inicio": 41.92,
+     "fin": 42.38
+    },
+    {
+     "texto": "cabrón?",
+     "resaltado": false,
+     "inicio": 42.38,
+     "fin": 42.68
+    }
+   ],
+   "inicio": 39.45,
+   "fin": 42.68
+  },
+  {
+   "escena": "invento",
+   "texto": "Entonces Adidas se avienta un invento bien chingón.",
+   "subtitulos": [
+    {
+     "texto": "Entonces",
+     "resaltado": false,
+     "inicio": 43.1,
+     "fin": 43.92
+    },
+    {
+     "texto": "Adidas",
+     "resaltado": true,
+     "inicio": 43.92,
+     "fin": 44.24
+    },
+    {
+     "texto": "se avienta",
+     "resaltado": false,
+     "inicio": 44.24,
+     "fin": 44.62
+    },
+    {
+     "texto": "un invento",
+     "resaltado": false,
+     "inicio": 44.62,
+     "fin": 45.3
+    },
+    {
+     "texto": "bien",
+     "resaltado": false,
+     "inicio": 45.3,
+     "fin": 45.58
+    },
+    {
+     "texto": "chingón.",
+     "resaltado": true,
+     "inicio": 45.58,
+     "fin": 46.04
+    }
+   ],
+   "inicio": 43.05,
+   "fin": 46.04
+  },
+  {
+   "escena": "telstar",
+   "texto": "El Telstar: doce pentágonos negros y veinte hexágonos blancos.",
+   "subtitulos": [
+    {
+     "texto": "El Telstar:",
+     "resaltado": true,
+     "inicio": 46.56,
+     "fin": 47.22
+    },
+    {
+     "texto": "doce",
+     "resaltado": true,
+     "inicio": 47.22,
+     "fin": 48.08
+    },
+    {
+     "texto": "pentágonos",
+     "resaltado": false,
+     "inicio": 48.08,
+     "fin": 48.74
+    },
+    {
+     "texto": "negros",
+     "resaltado": false,
+     "inicio": 48.74,
+     "fin": 49.16
+    },
+    {
+     "texto": "y veinte",
+     "resaltado": true,
+     "inicio": 49.16,
+     "fin": 49.62
+    },
+    {
+     "texto": "hexágonos",
+     "resaltado": false,
+     "inicio": 49.62,
+     "fin": 50.26
+    },
+    {
+     "texto": "blancos.",
+     "resaltado": false,
+     "inicio": 50.26,
+     "fin": 50.72
+    }
+   ],
+   "inicio": 46.51,
+   "fin": 50.72
+  },
+  {
+   "escena": "parches",
+   "texto": "Treinta y dos parches cosidos a mano: casi una esfera perfecta.",
+   "subtitulos": [
+    {
+     "texto": "Treinta",
+     "resaltado": true,
+     "inicio": 50.72,
+     "fin": 51.013
+    },
+    {
+     "texto": "y dos",
+     "resaltado": false,
+     "inicio": 51.013,
+     "fin": 51.6
+    },
+    {
+     "texto": "parches",
+     "resaltado": false,
+     "inicio": 51.6,
+     "fin": 52.34
+    },
+    {
+     "texto": "cosidos",
+     "resaltado": false,
+     "inicio": 52.34,
+     "fin": 52.76
+    },
+    {
+     "texto": "a mano:",
+     "resaltado": false,
+     "inicio": 52.76,
+     "fin": 53.2
+    },
+    {
+     "texto": "casi",
+     "resaltado": false,
+     "inicio": 53.2,
+     "fin": 53.92
+    },
+    {
+     "texto": "una esfera",
+     "resaltado": true,
+     "inicio": 53.92,
+     "fin": 54.36
+    },
+    {
+     "texto": "perfecta.",
+     "resaltado": false,
+     "inicio": 54.36,
+     "fin": 55.38
+    }
+   ],
+   "inicio": 50.67,
+   "fin": 55.38
+  },
+  {
+   "escena": "clarito",
+   "texto": "Y en la tele, por fin, el balón se veía clarito.",
+   "subtitulos": [
+    {
+     "texto": "Y en",
+     "resaltado": false,
+     "inicio": 55.38,
+     "fin": 55.68
+    },
+    {
+     "texto": "la tele,",
+     "resaltado": false,
+     "inicio": 55.68,
+     "fin": 56.34
+    },
+    {
+     "texto": "por fin,",
+     "resaltado": false,
+     "inicio": 56.34,
+     "fin": 57.1
+    },
+    {
+     "texto": "el balón",
+     "resaltado": false,
+     "inicio": 57.1,
+     "fin": 57.52
+    },
+    {
+     "texto": "se veía",
+     "resaltado": false,
+     "inicio": 57.52,
+     "fin": 57.94
+    },
+    {
+     "texto": "clarito.",
+     "resaltado": true,
+     "inicio": 57.94,
+     "fin": 58.86
+    }
+   ],
+   "inicio": 55.33,
+   "fin": 58.86
+  },
+  {
+   "escena": "nombre",
+   "texto": "¿Y el nombrecito? Se lo fusilaron de un satélite, los cabrones.",
+   "subtitulos": [
+    {
+     "texto": "¿Y el",
+     "resaltado": false,
+     "inicio": 58.86,
+     "fin": 59.04
+    },
+    {
+     "texto": "nombrecito?",
+     "resaltado": true,
+     "inicio": 59.04,
+     "fin": 59.48
+    },
+    {
+     "texto": "Se lo",
+     "resaltado": false,
+     "inicio": 59.94,
+     "fin": 60.22
+    },
+    {
+     "texto": "fusilaron",
+     "resaltado": false,
+     "inicio": 60.22,
+     "fin": 60.8
+    },
+    {
+     "texto": "de un",
+     "resaltado": false,
+     "inicio": 60.8,
+     "fin": 61.04
+    },
+    {
+     "texto": "satélite,",
+     "resaltado": true,
+     "inicio": 61.04,
+     "fin": 61.72
+    },
+    {
+     "texto": "los cabrones.",
+     "resaltado": true,
+     "inicio": 61.72,
+     "fin": 62.2
+    }
+   ],
+   "inicio": 58.81,
+   "fin": 62.2
+  },
+  {
+   "escena": "satelite",
+   "texto": "El Telstar, un satélite de las teles que estaba igualito.",
+   "subtitulos": [
+    {
+     "texto": "El Telstar,",
+     "resaltado": false,
+     "inicio": 62.78,
+     "fin": 63.36
+    },
+    {
+     "texto": "un satélite",
+     "resaltado": true,
+     "inicio": 63.82,
+     "fin": 64.5
+    },
+    {
+     "texto": "de las",
+     "resaltado": false,
+     "inicio": 64.5,
+     "fin": 64.82
+    },
+    {
+     "texto": "teles",
+     "resaltado": false,
+     "inicio": 64.82,
+     "fin": 65.16
+    },
+    {
+     "texto": "que estaba",
+     "resaltado": false,
+     "inicio": 65.16,
+     "fin": 65.54
+    },
+    {
+     "texto": "igualito.",
+     "resaltado": true,
+     "inicio": 65.54,
+     "fin": 66.4
+    }
+   ],
+   "inicio": 62.73,
+   "fin": 66.4
+  },
+  {
+   "escena": "raza",
+   "texto": "A la raza le encantó, y se volvió el balón de todo el mundo.",
+   "subtitulos": [
+    {
+     "texto": "A la",
+     "resaltado": false,
+     "inicio": 66.92,
+     "fin": 67.14
+    },
+    {
+     "texto": "raza",
+     "resaltado": true,
+     "inicio": 67.14,
+     "fin": 67.44
+    },
+    {
+     "texto": "le encantó,",
+     "resaltado": false,
+     "inicio": 67.44,
+     "fin": 68.12
+    },
+    {
+     "texto": "y se",
+     "resaltado": false,
+     "inicio": 68.12,
+     "fin": 68.64
+    },
+    {
+     "texto": "volvió",
+     "resaltado": false,
+     "inicio": 68.64,
+     "fin": 68.94
+    },
+    {
+     "texto": "el balón",
+     "resaltado": false,
+     "inicio": 68.94,
+     "fin": 69.32
+    },
+    {
+     "texto": "de todo",
+     "resaltado": false,
+     "inicio": 69.32,
+     "fin": 69.78
+    },
+    {
+     "texto": "el mundo.",
+     "resaltado": true,
+     "inicio": 69.78,
+     "fin": 70.24
+    }
+   ],
+   "inicio": 66.87,
+   "fin": 70.24
+  },
+  {
+   "escena": "dibujas",
+   "texto": "Por eso, cuando dibujas un balón, le pones sus manchitas negras.",
+   "subtitulos": [
+    {
+     "texto": "Por eso,",
+     "resaltado": false,
+     "inicio": 70.78,
+     "fin": 71.42
+    },
+    {
+     "texto": "cuando",
+     "resaltado": false,
+     "inicio": 71.42,
+     "fin": 71.56
+    },
+    {
+     "texto": "dibujas",
+     "resaltado": true,
+     "inicio": 71.56,
+     "fin": 72.0
+    },
+    {
+     "texto": "un balón,",
+     "resaltado": false,
+     "inicio": 72.0,
+     "fin": 72.76
+    },
+    {
+     "texto": "le pones",
+     "resaltado": false,
+     "inicio": 72.76,
+     "fin": 73.1
+    },
+    {
+     "texto": "sus manchitas",
+     "resaltado": true,
+     "inicio": 73.1,
+     "fin": 73.68
+    },
+    {
+     "texto": "negras.",
+     "resaltado": false,
+     "inicio": 73.68,
+     "fin": 74.2
+    }
+   ],
+   "inicio": 70.73,
+   "fin": 74.2
+  },
+  {
+   "escena": "final",
+   "texto": "Así que cuando un wey te pregunte por qué es blanco y negro, dile que...",
+   "subtitulos": [
+    {
+     "texto": "Así que",
+     "resaltado": false,
+     "inicio": 74.66,
+     "fin": 75.0
+    },
+    {
+     "texto": "cuando",
+     "resaltado": false,
+     "inicio": 75.0,
+     "fin": 75.18
+    },
+    {
+     "texto": "un wey",
+     "resaltado": true,
+     "inicio": 75.18,
+     "fin": 75.52
+    },
+    {
+     "texto": "te pregunte",
+     "resaltado": true,
+     "inicio": 75.52,
+     "fin": 76.1
+    },
+    {
+     "texto": "por qué",
+     "resaltado": false,
+     "inicio": 76.1,
+     "fin": 76.68
+    },
+    {
+     "texto": "es blanco",
+     "resaltado": false,
+     "inicio": 76.68,
+     "fin": 77.12
+    },
+    {
+     "texto": "y negro,",
+     "resaltado": false,
+     "inicio": 77.12,
+     "fin": 77.5
+    },
+    {
+     "texto": "dile",
+     "resaltado": true,
+     "inicio": 77.96,
+     "fin": 78.12
+    },
+    {
+     "texto": "que...",
+     "resaltado": false,
+     "inicio": 78.12,
+     "fin": 78.66
+    }
+   ],
+   "inicio": 74.61,
+   "fin": 78.66
+  }
+ ]
+}

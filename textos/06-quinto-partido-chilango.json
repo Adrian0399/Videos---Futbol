@@ -1,0 +1,265 @@
+{
+  "id": "06-quinto-partido-chilango",
+  "titulo": "La maldición del quinto partido",
+  "frases": [
+    {
+      "escena": "gancho",
+      "texto": "México tiene una maldición más famosa que La Llorona: la del quinto partido.",
+      "resaltar": [
+        "maldición",
+        "Llorona",
+        "quinto"
+      ],
+      "imagenes": [
+        {
+          "prompt": "La Llorona ghost woman in a long white dress wailing by a river at night, eerie Mexican folklore, blue moonlight",
+          "texto": {
+            "t": "La Llorona",
+            "en": "Llorona",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a Mexican football fan in a green jersey on his knees crying dramatically in a stadium, comedic",
+          "texto": {
+            "t": "El quinto partido",
+            "en": "quinto",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "cuartos",
+      "texto": "El quinto partido son los cuartos de final del Mundial. Y la neta, solo lo hemos jugado de locales: en el 70 y en el 86.",
+      "resaltar": [
+        "cuartos",
+        "locales",
+        "86"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a glowing football tournament bracket made of light lines on a dark wall, abstract",
+          "texto": {
+            "t": "Cuartos de final",
+            "en": "cuartos",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a huge stadium in Mexico City packed with fans in green celebrating, 1986, confetti",
+          "texto": {
+            "t": "Solo en casa: 70 y 86",
+            "en": "locales",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "94_98",
+      "texto": "Fuera de casa, puro sufrimiento. Mundial 94: penales contra Bulgaria. Fuera. 98: Alemania nos remonta. Fuera.",
+      "resaltar": [
+        "sufrimiento",
+        "Bulgaria",
+        "Alemania"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a goalkeeper diving the wrong way during a penalty shootout at night, blurred crowd, empty advertising boards, dramatic",
+          "texto": {
+            "t": "94: Bulgaria",
+            "en": "Bulgaria",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a striker in a white kit celebrating a winning goal while players in green fall to the ground, 1998",
+          "texto": {
+            "t": "98: Alemania",
+            "en": "Alemania",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "2002",
+      "texto": "2002: Estados Unidos, el vecino, nos pega dos a cero. Ay, qué coraje.",
+      "resaltar": [
+        "Estados",
+        "cero",
+        "coraje"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a football player in a white kit celebrating while players in green look devastated, 2002 stadium",
+          "texto": {
+            "t": "2002: el vecino",
+            "en": "Estados",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a Mexican fan in a green jersey biting his shirt in rage, comedic",
+          "texto": {
+            "t": "¡Qué coraje!",
+            "en": "coraje",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "argentina",
+      "texto": "2006 y 2010: Argentina. Primero un golazo de Maxi Rodríguez que todavía duele, y luego un gol de Tévez en fuera de lugar, bien descarado.",
+      "resaltar": [
+        "Argentina",
+        "golazo",
+        "Tévez",
+        "descarado"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a stunning volley, the ball flying into the top corner of the goal, player in light blue and white stripes, dramatic",
+          "texto": {
+            "t": "Golazo",
+            "en": "golazo",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a football player in light blue and white stripes scoring alone while clearly offside, the linesman not raising his flag",
+          "texto": {
+            "t": "Fuera de lugar",
+            "en": "descarado",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "pantalla",
+      "texto": "Y ese gol de Tévez lo repitieron en la pantalla del estadio, todo mundo vio que estaba en fuera de lugar... y aun así contó. ¡No manches!",
+      "resaltar": [
+        "pantalla",
+        "fuera",
+        "manches"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a giant stadium screen showing a replay while players in green protest to the referee",
+          "texto": {
+            "t": "La repetición",
+            "en": "pantalla",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a referee covering his eyes with both hands on a football pitch, comedic",
+          "texto": {
+            "t": "¡No manches!",
+            "en": "manches",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "penal",
+      "texto": "2014: Holanda, minuto noventa, Robben se tira y el árbitro pita penal. No era penal, wey. No era penal.",
+      "resaltar": [
+        "Holanda",
+        "Robben",
+        "penal"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a football player in an orange kit diving theatrically in the penalty box, exaggerated fall, defender in green shocked",
+          "texto": {
+            "t": "Minuto 90",
+            "en": "Holanda",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "Mexican fans in green raising their hands in protest and shouting, stadium, dramatic",
+          "texto": {
+            "t": "¡No era penal!",
+            "en": "penal",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "2018",
+      "texto": "Y en 2018, Brasil nos manda a la casa sin despeinarse. Siete Mundiales seguidos cayendo justo en el mismo lugar.",
+      "resaltar": [
+        "Brasil",
+        "Siete",
+        "mismo"
+      ],
+      "imagenes": [
+        {
+          "prompt": "football players in yellow kits celebrating calmly while players in green walk off the pitch, 2018",
+          "texto": {
+            "t": "2018: Brasil",
+            "en": "Brasil",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "seven green football jerseys hanging in a row on a wall, each with a black ribbon, sad dramatic light",
+          "texto": {
+            "t": "7 Mundiales seguidos",
+            "en": "Siete",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "final",
+      "texto": "Y en Qatar 2022, ni a octavos llegamos. Así que cuando alguien te diga que ahora sí, tú nomás contéstale...",
+      "resaltar": [
+        "Qatar",
+        "octavos",
+        "sí"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a modern desert stadium at night with a lone sad Mexican fan in a green jersey in the empty stands, comedic",
+          "texto": {
+            "t": "Qatar 2022",
+            "en": "Qatar",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "reusar": "gancho-0",
+          "cambia": "contéstale",
+          "texto": null
+        }
+      ]
+    }
+  ],
+  "estilo": "cinematic semi-realistic illustration, highly detailed digital painting, dramatic lighting, rich saturated colors, vertical composition, no text, no letters, no logos"
+}

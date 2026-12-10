@@ -1,0 +1,244 @@
+{
+  "id": "04-149-autogoles-chilango",
+  "titulo": "Un partido que terminó 149 a 0",
+  "frases": [
+    {
+      "escena": "gancho",
+      "texto": "Un partido terminó ciento cuarenta y nueve a cero. Y el equipo que ganó no metió ni un pinche gol. Neta.",
+      "resaltar": [
+        "ciento",
+        "cero",
+        "pinche"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a football stadium in Madagascar at sunset, tropical palm trees around, packed stands, dramatic orange sky",
+          "texto": {
+            "t": "149 - 0",
+            "en": "ciento",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a bored goalkeeper sitting on the grass with his chin on his hand while a ball rests in the net behind him, comedic",
+          "texto": {
+            "t": "¡Ni un gol!",
+            "en": "pinche",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "madagascar",
+      "texto": "Madagascar, 2002. El Stade Olympique de l'Emyrne venía bien encabronado con el árbitro, porque en el partido anterior un penal bien sospechoso les quitó el campeonato.",
+      "resaltar": [
+        "Madagascar",
+        "encabronado",
+        "penal"
+      ],
+      "imagenes": [
+        {
+          "prompt": "aerial view of Antananarivo Madagascar, green hills covered with colorful houses, warm afternoon light",
+          "texto": {
+            "t": "Madagascar · 2002",
+            "en": "Madagascar",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "an angry football team in white kits shouting at a referee on the pitch, red faces, comedic",
+          "texto": {
+            "t": "Bien encabronados",
+            "en": "encabronado",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a referee pointing at the penalty spot while players protest in disbelief, dramatic",
+          "texto": {
+            "t": "Penal sospechoso",
+            "en": "penal",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "protesta",
+      "texto": "Así que contra el Adema dijeron: ¿ah, sí? Pues ahí te va. Y desde el saque inicial se empezaron a meter goles en su propia portería.",
+      "resaltar": [
+        "Adema",
+        "ahí",
+        "propia"
+      ],
+      "imagenes": [
+        {
+          "prompt": "soccer players in white soccer kits with crossed arms and mischievous grins in a locker room, plotting revenge, comedic, no helmets",
+          "texto": {
+            "t": "¿Ah, sí? ¡Pues ahí te va!",
+            "en": "ahí",
+            "estilo": "bocadillo",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a football player in a white kit deliberately kicking the ball into his own goal while his goalkeeper steps aside politely, comedic",
+          "texto": {
+            "t": "¡Autogol!",
+            "en": "propia",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "goles",
+      "texto": "Uno, dos, diez, cincuenta... Y los del Adema nomás parados, viendo, sin saber qué onda.",
+      "resaltar": [
+        "diez",
+        "cincuenta",
+        "onda"
+      ],
+      "imagenes": [
+        {
+          "prompt": "many footballs flying into the same goal net one after another, motion blur, comedic chaos",
+          "texto": {
+            "t": "10... 50...",
+            "en": "cincuenta",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "football players in yellow kits standing still on the pitch scratching their heads in confusion, comedic",
+          "texto": {
+            "t": "¿Qué onda?",
+            "en": "onda",
+            "estilo": "bocadillo",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "record",
+      "texto": "Fueron ciento cuarenta y nueve autogoles. Uno cada treinta y seis segundos, carnal. Ni en la cascarita de la colonia.",
+      "resaltar": [
+        "autogoles",
+        "segundos",
+        "cascarita"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a goal net completely overflowing with dozens of footballs spilling onto the grass, comedic",
+          "texto": {
+            "t": "149 autogoles",
+            "en": "autogoles",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "kids playing a dusty street football match in a Mexican neighborhood at sunset, makeshift goals made of stones",
+          "texto": {
+            "t": "Ni en la cascarita",
+            "en": "cascarita",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "taquilla",
+      "texto": "La afición, que pagó su boleto, se fue a la taquilla a exigir que le regresaran su lana.",
+      "resaltar": [
+        "boleto",
+        "taquilla",
+        "lana"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a football fan holding an empty wallet upside down with a sad face outside a stadium, comedic",
+          "texto": {
+            "t": "Boleto pagado",
+            "en": "boleto",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "angry football fans crowding a small stadium ticket booth demanding refunds, waving tickets, comedic",
+          "texto": {
+            "t": "¡Mi lana!",
+            "en": "lana",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "castigo",
+      "texto": "Y la federación no se rio nada: suspendieron al entrenador tres años y castigaron a varios jugadores.",
+      "resaltar": [
+        "federación",
+        "tres",
+        "castigaron"
+      ],
+      "imagenes": [
+        {
+          "prompt": "serious football federation officials in suits at a long wooden table, one banging a gavel, dramatic",
+          "texto": {
+            "t": "La federación",
+            "en": "federación",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a football coach in a tracksuit sitting alone on an empty bench in the rain, sad",
+          "texto": {
+            "t": "3 años fuera",
+            "en": "tres",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "final",
+      "texto": "Hoy es el marcador más grande de la historia. Así que la próxima vez que tu equipo pierda feo, no llores, wey. Acuérdate de que...",
+      "resaltar": [
+        "grande",
+        "feo",
+        "llores"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a football fan crying dramatically in the stands after a big defeat, exaggerated tears, comedic",
+          "texto": {
+            "t": "No llores, wey",
+            "en": "llores",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "reusar": "gancho-0",
+          "cambia": "Acuérdate",
+          "texto": null
+        }
+      ]
+    }
+  ],
+  "estilo": "cinematic semi-realistic illustration, highly detailed digital painting, dramatic lighting, rich saturated colors, vertical composition, no text, no letters, no logos"
+}

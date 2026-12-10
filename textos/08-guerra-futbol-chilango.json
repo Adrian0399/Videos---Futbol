@@ -1,0 +1,273 @@
+{
+  "id": "08-guerra-futbol-chilango",
+  "titulo": "La guerra del fútbol",
+  "frases": [
+    {
+      "escena": "gancho",
+      "texto": "Dos países terminaron en guerra después de unos partidos de fútbol. Y no es cotorreo, wey.",
+      "resaltar": [
+        "guerra",
+        "fútbol",
+        "cotorreo"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a soccer ball lying on cracked dry earth with old military helmets around it, smoke in the background, 1969, dramatic",
+          "texto": {
+            "t": "Guerra",
+            "en": "guerra",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "two angry soccer fans of rival teams face to face shouting, one in blue and white, one in blue, stadium, 1969",
+          "texto": {
+            "t": "No es cotorreo",
+            "en": "cotorreo",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "paises",
+      "texto": "1969. El Salvador y Honduras ya se traían bien de malas: miles de salvadoreños vivían en Honduras y los estaban corriendo de sus tierras.",
+      "resaltar": [
+        "1969",
+        "Honduras",
+        "tierras"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a map of Central America painted on old paper showing two neighbouring countries, vintage cartography, no text",
+          "texto": {
+            "t": "1969",
+            "en": "1969",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "poor farmer families with bundles walking on a dusty country road, leaving their land, 1969, sad",
+          "texto": {
+            "t": "Sin tierras",
+            "en": "tierras",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "ida",
+      "texto": "Y les toca jugarse el pase al Mundial de México 70. Ida en Tegucigalpa: la noche antes, la afición no dejó dormir a los salvadoreños: cohetes, cláxones y gritos afuera del hotel.",
+      "resaltar": [
+        "Mundial",
+        "dormir",
+        "cohetes"
+      ],
+      "imagenes": [
+        {
+          "prompt": "tired footballers in pajamas looking out of a hotel window at night at a noisy crowd with fireworks, 1969, comedic",
+          "texto": {
+            "t": "No los dejaron dormir",
+            "en": "dormir",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "fireworks and car horns, crowd partying in a Central American street at night, 1969",
+          "texto": {
+            "t": "¡Cohetes!",
+            "en": "cohetes",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "vuelta",
+      "texto": "Gana Honduras uno a cero. Vuelta en San Salvador: gana El Salvador tres a cero, y ahora les toca a los hondureños no pegar el ojo.",
+      "resaltar": [
+        "uno",
+        "tres",
+        "ojo"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a soccer stadium in 1969 packed with fans in blue, players celebrating a goal",
+          "texto": {
+            "t": "3 a 0",
+            "en": "tres",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a footballer lying in a hotel bed wide awake with dark circles, noise outside the window, comedic",
+          "texto": {
+            "t": "Sin pegar el ojo",
+            "en": "ojo",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "desempate",
+      "texto": "Desempate en la Ciudad de México, tiempo extra, y El Salvador gana tres a dos. Y ahí sí, se rompió todo.",
+      "resaltar": [
+        "México",
+        "extra",
+        "rompió"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a huge stadium in Mexico City in 1969, players in extra time, tension, dramatic light",
+          "texto": {
+            "t": "Desempate en México",
+            "en": "México",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a soccer ball shattering a pane of glass into pieces, slow motion, dramatic",
+          "texto": {
+            "t": "Se rompió todo",
+            "en": "rompió",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "guerra",
+      "texto": "Unas semanas después, en julio, empieza la guerra. Duró como cien horas, pero murieron miles de personas. Eso no tiene nada de chistoso.",
+      "resaltar": [
+        "julio",
+        "cien",
+        "miles"
+      ],
+      "imagenes": [
+        {
+          "prompt": "old propeller warplanes flying over green Central American hills, 1969, smoke, dramatic, no symbols",
+          "texto": {
+            "t": "Julio de 1969",
+            "en": "julio",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "candles burning in front of a simple memorial at dusk, mourning, respectful",
+          "texto": {
+            "t": "Miles de muertos",
+            "en": "miles",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "causa",
+      "texto": "Ojo: el fútbol no fue la causa de verdad. Fueron los problemas de tierras y de migrantes. El partido nomás fue el cerillo.",
+      "resaltar": [
+        "causa",
+        "migrantes",
+        "cerillo"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a pile of dry wood labeled by nothing, with farm land and fences, tension, dusk",
+          "texto": {
+            "t": "La causa real",
+            "en": "causa",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a single lit match flame in the dark, close-up, about to fall on dry wood",
+          "texto": {
+            "t": "El cerillo",
+            "en": "cerillo",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "mundial",
+      "texto": "¿Y en el Mundial? El Salvador perdió sus tres partidos y no metió ni un gol. Tanto pleito para eso, wey.",
+      "resaltar": [
+        "tres",
+        "gol",
+        "pleito"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a sad footballer in a blue shirt sitting on the grass after losing, 1970 stadium, comedic",
+          "texto": {
+            "t": "0 goles",
+            "en": "gol",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a soccer fan facepalming in the stands, comedic",
+          "texto": {
+            "t": "¿Tanto pleito?",
+            "en": "pleito",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "final",
+      "texto": "Un periodista polaco la bautizó como la guerra del fútbol. Así que cuando alguien te diga que el fútbol es solo un juego, contéstale...",
+      "resaltar": [
+        "periodista",
+        "juego",
+        "contéstale"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a journalist in the 1960s typing on an old typewriter in a smoky room",
+          "texto": {
+            "t": "La guerra del fútbol",
+            "en": "periodista",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a soccer fan raising an eyebrow seriously, close-up, stadium lights",
+          "texto": {
+            "t": "¿Solo un juego?",
+            "en": "juego",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "reusar": "gancho-0",
+          "cambia": "contéstale",
+          "texto": null
+        }
+      ]
+    }
+  ],
+  "estilo": "cinematic semi-realistic illustration, highly detailed digital painting, dramatic lighting, rich saturated colors, vertical composition, no text, no letters, no logos"
+}

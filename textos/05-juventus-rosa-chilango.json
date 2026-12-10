@@ -1,0 +1,273 @@
+{
+  "id": "05-juventus-rosa-chilango",
+  "titulo": "La Juventus vestía de rosa",
+  "frases": [
+    {
+      "escena": "gancho",
+      "texto": "La Juventus, la de las rayas blanco y negro, antes vestía de rosa. Sí, rosita, wey. Como chicle.",
+      "resaltar": [
+        "Juventus",
+        "rosa",
+        "chicle"
+      ],
+      "imagenes": [
+        {
+          "prompt": "an elegant football player in 1900s style wearing a bright pink shirt with a black tie, posing proudly, vintage photo studio",
+          "texto": {
+            "t": "¿De rosa?",
+            "en": "rosa",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a giant pink bubble gum bubble next to an old round leather soccer ball, comedic, pastel colors",
+          "texto": {
+            "t": "Rosita, como chicle",
+            "en": "chicle",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "fundacion",
+      "texto": "Turín, Italia, 1897. Unos estudiantes de prepa fundan un equipo y le ponen Juventus, que en latín significa juventud.",
+      "resaltar": [
+        "1897",
+        "prepa",
+        "juventud"
+      ],
+      "imagenes": [
+        {
+          "prompt": "Turin Italy in 1897, elegant streets with horse carriages, the Alps in the background, vintage",
+          "texto": {
+            "t": "Turín · 1897",
+            "en": "1897",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a group of Italian high school students in 1897 clothes holding an old round leather soccer ball, excited, vintage",
+          "texto": {
+            "t": "Juventus = juventud",
+            "en": "juventud",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "uniforme",
+      "texto": "Y para el uniforme escogen camiseta rosa con corbata negra. Bien elegantes, los compas.",
+      "resaltar": [
+        "rosa",
+        "corbata",
+        "elegantes"
+      ],
+      "imagenes": [
+        {
+          "prompt": "close-up of a pink football shirt with a black tie hanging on a wooden hanger, vintage",
+          "texto": {
+            "t": "Rosa + corbata",
+            "en": "corbata",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a team photo of 1897 football players wearing pink shirts and black ties, proud mustaches, vintage",
+          "texto": {
+            "t": "Bien elegantes",
+            "en": "elegantes",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "destenida",
+      "texto": "El problema: las lavaban tanto que el rosa se fue destiñendo. Ya parecían trapos de cocina.",
+      "resaltar": [
+        "lavaban",
+        "destiñendo",
+        "trapos"
+      ],
+      "imagenes": [
+        {
+          "prompt": "an old washing tub with pink football shirts being scrubbed by hand, soap bubbles, vintage",
+          "texto": {
+            "t": "¡A lavar!",
+            "en": "lavaban",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "faded pale pink football shirts hanging on a clothesline looking like old kitchen rags, comedic",
+          "texto": {
+            "t": "Trapos de cocina",
+            "en": "trapos",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "ingles",
+      "texto": "Entonces le piden ayuda a un inglés del equipo, John Savage, que tenía un cuate en Nottingham, Inglaterra.",
+      "resaltar": [
+        "inglés",
+        "Savage",
+        "Nottingham"
+      ],
+      "imagenes": [
+        {
+          "prompt": "an English gentleman with a mustache in 1903 writing a letter at a desk while Italian teammates watch hopefully",
+          "texto": {
+            "t": "John Savage",
+            "en": "Savage",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "Nottingham England in 1903, red brick buildings, cobblestone street, vintage",
+          "texto": {
+            "t": "Nottingham",
+            "en": "Nottingham",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "notts",
+      "texto": "El cuate era fan del Notts County y les manda camisetas de su equipo: rayas blancas y negras.",
+      "resaltar": [
+        "Notts",
+        "rayas",
+        "negras"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a proud 1903 English football fan wearing a black and white striped scarf, vintage",
+          "texto": {
+            "t": "Notts County",
+            "en": "Notts",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a parcel being opened revealing black and white striped football shirts, astonished Italian players, vintage",
+          "texto": {
+            "t": "¡Rayas!",
+            "en": "rayas",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "abuelo",
+      "texto": "Y fíjate: el Notts County es el club profesional más viejo del mundo, de 1862. O sea, la Juve se vistió con la ropa del abuelo.",
+      "resaltar": [
+        "viejo",
+        "1862",
+        "abuelo"
+      ],
+      "imagenes": [
+        {
+          "prompt": "an old vintage round leather soccer ball and boots displayed in a museum case, warm spotlight",
+          "texto": {
+            "t": "1862",
+            "en": "1862",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a very old grandfather with a long white beard wearing a black and white striped football shirt, comedic",
+          "texto": {
+            "t": "La ropa del abuelo",
+            "en": "abuelo",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "bianconeri",
+      "texto": "Y les gustaron tanto que se quedaron con ellas para siempre. Por eso hoy les dicen los bianconeri: los blanquinegros.",
+      "resaltar": [
+        "siempre",
+        "bianconeri",
+        "blanquinegros"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a black and white striped football shirt framed on a wall like a treasure, golden frame",
+          "texto": {
+            "t": "Para siempre",
+            "en": "siempre",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a soccer team in plain black and white striped shirts without sponsors celebrating in a stadium with fireworks",
+          "texto": {
+            "t": "Bianconeri",
+            "en": "bianconeri",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "final",
+      "texto": "Y de vez en cuando la Juve todavía saca un uniforme rosa como homenaje. Así que si ves a un juventino de rosa, no te burles, wey, porque...",
+      "resaltar": [
+        "homenaje",
+        "burles",
+        "wey"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a modern pink football jersey with black details on a mannequin under a spotlight, tribute",
+          "texto": {
+            "t": "Homenaje",
+            "en": "homenaje",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a football fan in a pink jersey smiling proudly while his friends laugh, stadium, comedic",
+          "texto": {
+            "t": "No te burles",
+            "en": "burles",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "reusar": "gancho-0",
+          "cambia": "porque",
+          "texto": null
+        }
+      ]
+    }
+  ],
+  "estilo": "cinematic semi-realistic illustration, highly detailed digital painting, dramatic lighting, rich saturated colors, vertical composition, no text, no letters, no logos"
+}

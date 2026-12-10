@@ -1,0 +1,927 @@
+{
+ "id": "03-perro-copa-chilango",
+ "titulo": "A la Copa del Mundo la salvó un perro",
+ "duracion": 75.701,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "A la Copa del Mundo la salvó un perro. Sí, un perro, wey. No es choro.",
+   "subtitulos": [
+    {
+     "texto": "A la",
+     "resaltado": false,
+     "inicio": 0.0,
+     "fin": 0.18
+    },
+    {
+     "texto": "Copa",
+     "resaltado": true,
+     "inicio": 0.18,
+     "fin": 0.48
+    },
+    {
+     "texto": "del Mundo",
+     "resaltado": false,
+     "inicio": 0.48,
+     "fin": 0.96
+    },
+    {
+     "texto": "la salvó",
+     "resaltado": false,
+     "inicio": 0.96,
+     "fin": 1.58
+    },
+    {
+     "texto": "un perro.",
+     "resaltado": true,
+     "inicio": 1.58,
+     "fin": 2.22
+    },
+    {
+     "texto": "Sí,",
+     "resaltado": false,
+     "inicio": 2.64,
+     "fin": 2.9
+    },
+    {
+     "texto": "un perro,",
+     "resaltado": true,
+     "inicio": 3.32,
+     "fin": 3.92
+    },
+    {
+     "texto": "wey.",
+     "resaltado": false,
+     "inicio": 3.92,
+     "fin": 4.44
+    },
+    {
+     "texto": "No es",
+     "resaltado": false,
+     "inicio": 4.44,
+     "fin": 4.68
+    },
+    {
+     "texto": "choro.",
+     "resaltado": true,
+     "inicio": 4.68,
+     "fin": 4.92
+    }
+   ],
+   "inicio": 0.0,
+   "fin": 4.92
+  },
+  {
+   "escena": "robo",
+   "texto": "Londres, 1966, meses antes del Mundial. La Copa la ponen en una exposición... de estampillas. Llega un ratero y se la vuela.",
+   "subtitulos": [
+    {
+     "texto": "Londres,",
+     "resaltado": false,
+     "inicio": 6.26,
+     "fin": 6.78
+    },
+    {
+     "texto": "1966,",
+     "resaltado": true,
+     "inicio": 6.78,
+     "fin": 7.3
+    },
+    {
+     "texto": "meses",
+     "resaltado": false,
+     "inicio": 8.26,
+     "fin": 8.64
+    },
+    {
+     "texto": "antes",
+     "resaltado": false,
+     "inicio": 8.64,
+     "fin": 8.98
+    },
+    {
+     "texto": "del Mundial.",
+     "resaltado": false,
+     "inicio": 8.98,
+     "fin": 9.52
+    },
+    {
+     "texto": "La Copa",
+     "resaltado": false,
+     "inicio": 10.2,
+     "fin": 10.72
+    },
+    {
+     "texto": "la ponen",
+     "resaltado": false,
+     "inicio": 10.72,
+     "fin": 11.18
+    },
+    {
+     "texto": "en una",
+     "resaltado": false,
+     "inicio": 11.18,
+     "fin": 11.44
+    },
+    {
+     "texto": "exposición...",
+     "resaltado": false,
+     "inicio": 11.44,
+     "fin": 12.02
+    },
+    {
+     "texto": "de estampillas.",
+     "resaltado": true,
+     "inicio": 12.44,
+     "fin": 13.1
+    },
+    {
+     "texto": "Llega",
+     "resaltado": false,
+     "inicio": 13.88,
+     "fin": 14.02
+    },
+    {
+     "texto": "un ratero",
+     "resaltado": true,
+     "inicio": 14.02,
+     "fin": 14.68
+    },
+    {
+     "texto": "y se",
+     "resaltado": false,
+     "inicio": 14.68,
+     "fin": 14.94
+    },
+    {
+     "texto": "la vuela.",
+     "resaltado": true,
+     "inicio": 14.94,
+     "fin": 16.04
+    }
+   ],
+   "inicio": 6.21,
+   "fin": 16.04
+  },
+  {
+   "escena": "rescate",
+   "texto": "Luego piden quince mil libras de rescate. Y para que vean que va en serio, mandan un pedazo de la tapa.",
+   "subtitulos": [
+    {
+     "texto": "Luego",
+     "resaltado": false,
+     "inicio": 16.04,
+     "fin": 16.22
+    },
+    {
+     "texto": "piden",
+     "resaltado": false,
+     "inicio": 16.22,
+     "fin": 16.54
+    },
+    {
+     "texto": "quince",
+     "resaltado": true,
+     "inicio": 16.54,
+     "fin": 16.94
+    },
+    {
+     "texto": "mil libras",
+     "resaltado": false,
+     "inicio": 16.94,
+     "fin": 17.74
+    },
+    {
+     "texto": "de rescate.",
+     "resaltado": true,
+     "inicio": 17.74,
+     "fin": 18.3
+    },
+    {
+     "texto": "Y para",
+     "resaltado": false,
+     "inicio": 18.82,
+     "fin": 19.04
+    },
+    {
+     "texto": "que vean",
+     "resaltado": false,
+     "inicio": 19.04,
+     "fin": 19.38
+    },
+    {
+     "texto": "que va",
+     "resaltado": false,
+     "inicio": 19.38,
+     "fin": 19.58
+    },
+    {
+     "texto": "en serio,",
+     "resaltado": false,
+     "inicio": 19.58,
+     "fin": 19.94
+    },
+    {
+     "texto": "mandan",
+     "resaltado": false,
+     "inicio": 20.4,
+     "fin": 20.62
+    },
+    {
+     "texto": "un pedazo",
+     "resaltado": true,
+     "inicio": 20.62,
+     "fin": 21.22
+    },
+    {
+     "texto": "de la",
+     "resaltado": false,
+     "inicio": 21.22,
+     "fin": 21.48
+    },
+    {
+     "texto": "tapa.",
+     "resaltado": false,
+     "inicio": 21.48,
+     "fin": 21.76
+    }
+   ],
+   "inicio": 15.99,
+   "fin": 21.76
+  },
+  {
+   "escena": "policia",
+   "texto": "La policía agarra a un señor, pero el wey dice que él nomás era el mandadero. ¿Y la Copa? Ni sus luces.",
+   "subtitulos": [
+    {
+     "texto": "La policía",
+     "resaltado": true,
+     "inicio": 22.42,
+     "fin": 23.06
+    },
+    {
+     "texto": "agarra",
+     "resaltado": false,
+     "inicio": 23.06,
+     "fin": 23.48
+    },
+    {
+     "texto": "a un",
+     "resaltado": false,
+     "inicio": 23.48,
+     "fin": 23.62
+    },
+    {
+     "texto": "señor,",
+     "resaltado": false,
+     "inicio": 23.62,
+     "fin": 23.9
+    },
+    {
+     "texto": "pero",
+     "resaltado": false,
+     "inicio": 24.28,
+     "fin": 24.46
+    },
+    {
+     "texto": "el wey",
+     "resaltado": false,
+     "inicio": 24.46,
+     "fin": 24.72
+    },
+    {
+     "texto": "dice",
+     "resaltado": false,
+     "inicio": 24.72,
+     "fin": 24.98
+    },
+    {
+     "texto": "que él",
+     "resaltado": false,
+     "inicio": 24.98,
+     "fin": 25.32
+    },
+    {
+     "texto": "nomás",
+     "resaltado": false,
+     "inicio": 25.32,
+     "fin": 25.6
+    },
+    {
+     "texto": "era el",
+     "resaltado": false,
+     "inicio": 25.6,
+     "fin": 25.84
+    },
+    {
+     "texto": "mandadero.",
+     "resaltado": true,
+     "inicio": 25.84,
+     "fin": 26.3
+    },
+    {
+     "texto": "¿Y la",
+     "resaltado": false,
+     "inicio": 26.3,
+     "fin": 26.98
+    },
+    {
+     "texto": "Copa?",
+     "resaltado": false,
+     "inicio": 26.98,
+     "fin": 27.36
+    },
+    {
+     "texto": "Ni sus",
+     "resaltado": false,
+     "inicio": 27.76,
+     "fin": 28.1
+    },
+    {
+     "texto": "luces.",
+     "resaltado": true,
+     "inicio": 28.1,
+     "fin": 28.5
+    }
+   ],
+   "inicio": 22.37,
+   "fin": 28.5
+  },
+  {
+   "escena": "replica",
+   "texto": "Los ingleses hasta mandaron hacer una copia en secreto. Por si las moscas.",
+   "subtitulos": [
+    {
+     "texto": "Los ingleses",
+     "resaltado": false,
+     "inicio": 29.14,
+     "fin": 29.78
+    },
+    {
+     "texto": "hasta",
+     "resaltado": false,
+     "inicio": 29.78,
+     "fin": 30.08
+    },
+    {
+     "texto": "mandaron",
+     "resaltado": false,
+     "inicio": 30.08,
+     "fin": 30.66
+    },
+    {
+     "texto": "hacer",
+     "resaltado": false,
+     "inicio": 30.66,
+     "fin": 30.8
+    },
+    {
+     "texto": "una copia",
+     "resaltado": true,
+     "inicio": 30.8,
+     "fin": 31.34
+    },
+    {
+     "texto": "en secreto.",
+     "resaltado": true,
+     "inicio": 31.34,
+     "fin": 32.16
+    },
+    {
+     "texto": "Por si",
+     "resaltado": false,
+     "inicio": 32.16,
+     "fin": 32.42
+    },
+    {
+     "texto": "las moscas.",
+     "resaltado": true,
+     "inicio": 32.42,
+     "fin": 33.04
+    }
+   ],
+   "inicio": 29.09,
+   "fin": 33.04
+  },
+  {
+   "escena": "paseo",
+   "texto": "Una semana después, un compa saca a pasear a su perro, Pickles. Y Pickles se pone a olfatear un paquete envuelto en periódico, debajo de un arbusto.",
+   "subtitulos": [
+    {
+     "texto": "Una semana",
+     "resaltado": false,
+     "inicio": 33.76,
+     "fin": 34.3
+    },
+    {
+     "texto": "después,",
+     "resaltado": false,
+     "inicio": 34.3,
+     "fin": 34.7
+    },
+    {
+     "texto": "un compa",
+     "resaltado": false,
+     "inicio": 35.18,
+     "fin": 35.66
+    },
+    {
+     "texto": "saca",
+     "resaltado": false,
+     "inicio": 35.66,
+     "fin": 35.9
+    },
+    {
+     "texto": "a pasear",
+     "resaltado": false,
+     "inicio": 35.9,
+     "fin": 36.3
+    },
+    {
+     "texto": "a su",
+     "resaltado": false,
+     "inicio": 36.3,
+     "fin": 36.5
+    },
+    {
+     "texto": "perro,",
+     "resaltado": false,
+     "inicio": 36.5,
+     "fin": 36.82
+    },
+    {
+     "texto": "Pickles.",
+     "resaltado": true,
+     "inicio": 37.2,
+     "fin": 37.48
+    },
+    {
+     "texto": "Y Pickles",
+     "resaltado": true,
+     "inicio": 38.02,
+     "fin": 38.58
+    },
+    {
+     "texto": "se pone",
+     "resaltado": false,
+     "inicio": 38.58,
+     "fin": 39.08
+    },
+    {
+     "texto": "a olfatear",
+     "resaltado": true,
+     "inicio": 39.08,
+     "fin": 39.5
+    },
+    {
+     "texto": "un paquete",
+     "resaltado": true,
+     "inicio": 39.5,
+     "fin": 39.94
+    },
+    {
+     "texto": "envuelto",
+     "resaltado": false,
+     "inicio": 39.94,
+     "fin": 40.42
+    },
+    {
+     "texto": "en periódico,",
+     "resaltado": false,
+     "inicio": 40.42,
+     "fin": 41.12
+    },
+    {
+     "texto": "debajo",
+     "resaltado": false,
+     "inicio": 41.12,
+     "fin": 41.66
+    },
+    {
+     "texto": "de un",
+     "resaltado": false,
+     "inicio": 41.66,
+     "fin": 41.9
+    },
+    {
+     "texto": "arbusto.",
+     "resaltado": true,
+     "inicio": 41.9,
+     "fin": 42.3
+    }
+   ],
+   "inicio": 33.71,
+   "fin": 42.3
+  },
+  {
+   "escena": "copa",
+   "texto": "El compa lo abre y... ¡es la pinche Copa del Mundo! Encontrada por un perro que seguro nomás andaba buscando dónde hacer pipí.",
+   "subtitulos": [
+    {
+     "texto": "El compa",
+     "resaltado": false,
+     "inicio": 42.92,
+     "fin": 43.36
+    },
+    {
+     "texto": "lo abre",
+     "resaltado": false,
+     "inicio": 43.36,
+     "fin": 43.8
+    },
+    {
+     "texto": "y...",
+     "resaltado": false,
+     "inicio": 43.8,
+     "fin": 44.76
+    },
+    {
+     "texto": "¡es la",
+     "resaltado": false,
+     "inicio": 44.76,
+     "fin": 45.0
+    },
+    {
+     "texto": "pinche",
+     "resaltado": true,
+     "inicio": 45.0,
+     "fin": 45.54
+    },
+    {
+     "texto": "Copa",
+     "resaltado": true,
+     "inicio": 45.54,
+     "fin": 45.9
+    },
+    {
+     "texto": "del Mundo!",
+     "resaltado": false,
+     "inicio": 45.9,
+     "fin": 46.42
+    },
+    {
+     "texto": "Encontrada",
+     "resaltado": false,
+     "inicio": 46.96,
+     "fin": 47.52
+    },
+    {
+     "texto": "por un",
+     "resaltado": false,
+     "inicio": 47.52,
+     "fin": 47.86
+    },
+    {
+     "texto": "perro",
+     "resaltado": false,
+     "inicio": 47.86,
+     "fin": 48.24
+    },
+    {
+     "texto": "que seguro",
+     "resaltado": false,
+     "inicio": 48.24,
+     "fin": 48.8
+    },
+    {
+     "texto": "nomás",
+     "resaltado": false,
+     "inicio": 48.8,
+     "fin": 49.2
+    },
+    {
+     "texto": "andaba",
+     "resaltado": false,
+     "inicio": 49.2,
+     "fin": 49.46
+    },
+    {
+     "texto": "buscando",
+     "resaltado": false,
+     "inicio": 49.46,
+     "fin": 49.74
+    },
+    {
+     "texto": "dónde",
+     "resaltado": false,
+     "inicio": 49.74,
+     "fin": 50.08
+    },
+    {
+     "texto": "hacer",
+     "resaltado": false,
+     "inicio": 50.08,
+     "fin": 50.34
+    },
+    {
+     "texto": "pipí.",
+     "resaltado": true,
+     "inicio": 50.34,
+     "fin": 50.7
+    }
+   ],
+   "inicio": 42.87,
+   "fin": 50.7
+  },
+  {
+   "escena": "fama",
+   "texto": "Pickles se volvió estrella: hizo una película y le dieron una medalla. Y a su dueño le dieron tanta lana de recompensa que se compró una casa.",
+   "subtitulos": [
+    {
+     "texto": "Pickles",
+     "resaltado": false,
+     "inicio": 51.3,
+     "fin": 51.78
+    },
+    {
+     "texto": "se volvió",
+     "resaltado": false,
+     "inicio": 51.78,
+     "fin": 52.36
+    },
+    {
+     "texto": "estrella:",
+     "resaltado": true,
+     "inicio": 52.36,
+     "fin": 52.94
+    },
+    {
+     "texto": "hizo",
+     "resaltado": false,
+     "inicio": 53.46,
+     "fin": 53.52
+    },
+    {
+     "texto": "una película",
+     "resaltado": true,
+     "inicio": 53.52,
+     "fin": 54.16
+    },
+    {
+     "texto": "y le",
+     "resaltado": false,
+     "inicio": 54.16,
+     "fin": 54.6
+    },
+    {
+     "texto": "dieron",
+     "resaltado": false,
+     "inicio": 54.6,
+     "fin": 54.82
+    },
+    {
+     "texto": "una medalla.",
+     "resaltado": true,
+     "inicio": 54.82,
+     "fin": 55.44
+    },
+    {
+     "texto": "Y a",
+     "resaltado": false,
+     "inicio": 56.02,
+     "fin": 56.12
+    },
+    {
+     "texto": "su dueño",
+     "resaltado": false,
+     "inicio": 56.12,
+     "fin": 56.64
+    },
+    {
+     "texto": "le dieron",
+     "resaltado": false,
+     "inicio": 56.64,
+     "fin": 57.06
+    },
+    {
+     "texto": "tanta",
+     "resaltado": false,
+     "inicio": 57.06,
+     "fin": 57.42
+    },
+    {
+     "texto": "lana",
+     "resaltado": false,
+     "inicio": 57.42,
+     "fin": 57.82
+    },
+    {
+     "texto": "de recompensa",
+     "resaltado": false,
+     "inicio": 57.82,
+     "fin": 58.6
+    },
+    {
+     "texto": "que se",
+     "resaltado": false,
+     "inicio": 58.6,
+     "fin": 58.92
+    },
+    {
+     "texto": "compró",
+     "resaltado": false,
+     "inicio": 58.92,
+     "fin": 59.28
+    },
+    {
+     "texto": "una casa.",
+     "resaltado": true,
+     "inicio": 59.28,
+     "fin": 59.82
+    }
+   ],
+   "inicio": 51.25,
+   "fin": 59.82
+  },
+  {
+   "escena": "banquete",
+   "texto": "Y cuando Inglaterra ganó el Mundial, invitaron a Pickles a la cena de los campeones. El perro, carnal. Y se puso a lamer los platos.",
+   "subtitulos": [
+    {
+     "texto": "Y cuando",
+     "resaltado": false,
+     "inicio": 60.54,
+     "fin": 60.76
+    },
+    {
+     "texto": "Inglaterra",
+     "resaltado": false,
+     "inicio": 60.76,
+     "fin": 61.28
+    },
+    {
+     "texto": "ganó",
+     "resaltado": false,
+     "inicio": 61.28,
+     "fin": 61.52
+    },
+    {
+     "texto": "el Mundial,",
+     "resaltado": false,
+     "inicio": 61.52,
+     "fin": 61.94
+    },
+    {
+     "texto": "invitaron",
+     "resaltado": false,
+     "inicio": 62.32,
+     "fin": 62.78
+    },
+    {
+     "texto": "a Pickles",
+     "resaltado": false,
+     "inicio": 62.78,
+     "fin": 63.28
+    },
+    {
+     "texto": "a la",
+     "resaltado": false,
+     "inicio": 63.28,
+     "fin": 63.56
+    },
+    {
+     "texto": "cena",
+     "resaltado": false,
+     "inicio": 63.56,
+     "fin": 63.8
+    },
+    {
+     "texto": "de los",
+     "resaltado": false,
+     "inicio": 63.8,
+     "fin": 64.06
+    },
+    {
+     "texto": "campeones.",
+     "resaltado": true,
+     "inicio": 64.06,
+     "fin": 64.58
+    },
+    {
+     "texto": "El perro,",
+     "resaltado": false,
+     "inicio": 65.1,
+     "fin": 65.74
+    },
+    {
+     "texto": "carnal.",
+     "resaltado": true,
+     "inicio": 65.74,
+     "fin": 66.18
+    },
+    {
+     "texto": "Y se",
+     "resaltado": false,
+     "inicio": 66.6,
+     "fin": 66.76
+    },
+    {
+     "texto": "puso",
+     "resaltado": false,
+     "inicio": 66.76,
+     "fin": 67.04
+    },
+    {
+     "texto": "a lamer",
+     "resaltado": false,
+     "inicio": 67.04,
+     "fin": 67.4
+    },
+    {
+     "texto": "los platos.",
+     "resaltado": true,
+     "inicio": 67.4,
+     "fin": 68.14
+    }
+   ],
+   "inicio": 60.49,
+   "fin": 68.14
+  },
+  {
+   "escena": "final",
+   "texto": "Así que si alguien te dice que el héroe de Inglaterra en el 66 fue un futbolista, dile que ni madres, porque...",
+   "subtitulos": [
+    {
+     "texto": "Así que",
+     "resaltado": false,
+     "inicio": 68.7,
+     "fin": 69.04
+    },
+    {
+     "texto": "si alguien",
+     "resaltado": false,
+     "inicio": 69.04,
+     "fin": 69.48
+    },
+    {
+     "texto": "te dice",
+     "resaltado": false,
+     "inicio": 69.48,
+     "fin": 69.94
+    },
+    {
+     "texto": "que el",
+     "resaltado": false,
+     "inicio": 69.94,
+     "fin": 70.3
+    },
+    {
+     "texto": "héroe",
+     "resaltado": true,
+     "inicio": 70.3,
+     "fin": 70.54
+    },
+    {
+     "texto": "de Inglaterra",
+     "resaltado": false,
+     "inicio": 70.54,
+     "fin": 71.12
+    },
+    {
+     "texto": "en el",
+     "resaltado": false,
+     "inicio": 71.12,
+     "fin": 71.28
+    },
+    {
+     "texto": "66 fue",
+     "resaltado": false,
+     "inicio": 71.28,
+     "fin": 72.32
+    },
+    {
+     "texto": "un futbolista,",
+     "resaltado": true,
+     "inicio": 72.32,
+     "fin": 73.06
+    },
+    {
+     "texto": "dile",
+     "resaltado": false,
+     "inicio": 73.54,
+     "fin": 73.66
+    },
+    {
+     "texto": "que ni",
+     "resaltado": false,
+     "inicio": 73.66,
+     "fin": 74.1
+    },
+    {
+     "texto": "madres,",
+     "resaltado": true,
+     "inicio": 74.1,
+     "fin": 74.72
+    },
+    {
+     "texto": "porque...",
+     "resaltado": false,
+     "inicio": 74.72,
+     "fin": 75.52
+    }
+   ],
+   "inicio": 68.65,
+   "fin": 75.52
+  }
+ ]
+}

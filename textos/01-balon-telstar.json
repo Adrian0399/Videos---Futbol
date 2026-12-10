@@ -1,0 +1,16 @@
+{
+  "id": "01-balon-telstar",
+  "titulo": "¿Por qué el balón tiene manchas negras?",
+  "descripcion": "El balón blanco y negro que todos dibujamos nació en el Mundial de México 1970: el Telstar, pensado para verse en las teles en blanco y negro. 12 pentágonos + 20 hexágonos = 32 piezas.",
+  "hashtags": "#futbol #curiosidades #mundial #mexico1970 #telstar #historiadelfutbol #aprendeentiktok",
+  "frases": [
+    { "escena": "gancho",    "texto": "¿Por qué el balón de fútbol clásico tiene manchas negras?", "resaltar": ["manchas", "negras"] },
+    { "escena": "mexico",    "texto": "Todo empezó en el Mundial de México, en 1970.", "resaltar": ["México", "1970"] },
+    { "escena": "tele",      "texto": "La mayoría de la gente lo veía en televisores en blanco y negro.", "resaltar": ["blanco", "negro"] },
+    { "escena": "perdido",   "texto": "Y un balón de un solo color se perdía en la pantalla.", "resaltar": ["perdía"] },
+    { "escena": "telstar",   "texto": "Así nació el Telstar: doce pentágonos negros y veinte hexágonos blancos.", "resaltar": ["Telstar", "doce", "veinte"] },
+    { "escena": "piezas",    "texto": "Treinta y dos piezas cosidas que forman casi una esfera perfecta.", "resaltar": ["Treinta", "dos", "esfera"] },
+    { "escena": "satelite",  "texto": "Su nombre viene del satélite Telstar, al que se parecía muchísimo.", "resaltar": ["satélite"] },
+    { "escena": "final",     "texto": "Por eso, cuando dibujas un balón, todavía lo pintas así.", "resaltar": ["así"] }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "id": "07-copa-robada-chilango",
+  "titulo": "La Copa del Mundo que se robaron y nunca apareció",
+  "frases": [
+    {
+      "escena": "gancho",
+      "texto": "Brasil se ganó la Copa del Mundo para siempre... y unos rateros se la volaron.",
+      "resaltar": [
+        "siempre",
+        "rateros",
+        "volaron"
+      ],
+      "imagenes": [
+        {
+          "prompt": "the golden Jules Rimet trophy, winged goddess holding a cup, glowing on a pedestal in a dark room, dramatic spotlight",
+          "texto": {
+            "t": "Para siempre",
+            "en": "siempre",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "two masked thieves in 1980s clothes sneaking away at night carrying a golden trophy wrapped in a cloth, comedic",
+          "texto": {
+            "t": "¡Se la volaron!",
+            "en": "volaron",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "regla",
+      "texto": "Antes, la regla era bien clara: el país que ganara tres Mundiales se quedaba con la copa Jules Rimet. Para siempre.",
+      "resaltar": [
+        "tres",
+        "Rimet",
+        "siempre"
+      ],
+      "imagenes": [
+        {
+          "prompt": "three golden stars glowing above a soccer stadium at night, epic",
+          "texto": {
+            "t": "3 Mundiales",
+            "en": "tres",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "an old gentleman in a 1930s suit proudly presenting a golden trophy, vintage sepia",
+          "texto": {
+            "t": "Copa Jules Rimet",
+            "en": "Rimet",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "pele",
+      "texto": "Y en México 70, Brasil, con Pelé, le pone cuatro a uno a Italia y llega a su tercer título. ¡Tómala! La copa ya es suya.",
+      "resaltar": [
+        "Pelé",
+        "tercer",
+        "suya"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a Brazilian footballer in a yellow shirt and blue shorts jumping to celebrate a goal in a packed 1970 stadium in Mexico",
+          "texto": {
+            "t": "México 70",
+            "en": "Pelé",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "Brazilian players in yellow shirts lifting a golden trophy surrounded by fans, confetti, 1970, joyful",
+          "texto": {
+            "t": "¡Es suya!",
+            "en": "suya",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "vitrina",
+      "texto": "La ponen en una vitrina en Río de Janeiro, con vidrio antibalas por delante. ¿Y por detrás? Por detrás era de madera, wey.",
+      "resaltar": [
+        "vitrina",
+        "antibalas",
+        "madera"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a golden trophy inside a glass display case in an office building in Rio de Janeiro, 1980s, night",
+          "texto": {
+            "t": "Río de Janeiro",
+            "en": "vitrina",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "the back side of a display case made of cheap thin plywood, comedic close-up",
+          "texto": {
+            "t": "Por detrás: madera",
+            "en": "madera",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "robo",
+      "texto": "Diciembre de 1983. Unos rateros amarran al vigilante, le quitan la madera a la vitrina con una palanca, y se llevan la copa como si nada.",
+      "resaltar": [
+        "1983",
+        "vigilante",
+        "palanca"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a night security guard tied to a chair with rope in a dim office, 1980s, comedic",
+          "texto": {
+            "t": "Diciembre 1983",
+            "en": "vigilante",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a gloved hand prying open a wooden panel with a crowbar in the dark, flashlight beam",
+          "texto": {
+            "t": "Con una palanca",
+            "en": "palanca",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "fundida",
+      "texto": "La policía agarró a varios, pero la copa nunca apareció. Dicen que la fundieron para venderla en pedacitos. ¡No manches!",
+      "resaltar": [
+        "policía",
+        "fundieron",
+        "manches"
+      ],
+      "imagenes": [
+        {
+          "prompt": "Brazilian police officers in the 1980s searching a messy room with flashlights",
+          "texto": {
+            "t": "Nunca apareció",
+            "en": "policía",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "molten gold being poured from a crucible in a dark smoky workshop, sparks",
+          "texto": {
+            "t": "¿La fundieron?",
+            "en": "fundieron",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "perro",
+      "texto": "Y lo más triste: es la misma copa que en 1966 se robaron en Londres y que encontró un perro. Allá la salvó un perrito. Aquí no hubo perro que la salvara.",
+      "resaltar": [
+        "Londres",
+        "perro",
+        "salvara"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a happy black and white collie dog sniffing a newspaper-wrapped package under a hedge in a London garden, 1966",
+          "texto": {
+            "t": "Londres 1966",
+            "en": "Londres",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a sad dog sitting alone on a rainy street in Rio de Janeiro at night, melancholic",
+          "texto": {
+            "t": "Sin perro",
+            "en": "salvara",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "hoy",
+      "texto": "Hoy Brasil solo tiene una réplica. Y desde 1974 la FIFA entrega otra copa, que ya nadie se queda: el campeón se lleva una copia.",
+      "resaltar": [
+        "réplica",
+        "1974",
+        "copia"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a replica golden trophy in a museum display with soft lights, slightly fake looking",
+          "texto": {
+            "t": "Una réplica",
+            "en": "réplica",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a modern golden soccer world trophy shaped like two figures holding a globe, on a black background, spotlight",
+          "texto": {
+            "t": "Desde 1974",
+            "en": "1974",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "final",
+      "texto": "Así que si alguien te pregunta dónde está la primera Copa del Mundo, tú nomás contéstale...",
+      "resaltar": [
+        "pregunta",
+        "primera",
+        "contéstale"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a confused soccer fan scratching his head in front of an empty display case, comedic",
+          "texto": {
+            "t": "¿Dónde está?",
+            "en": "pregunta",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "reusar": "gancho-0",
+          "cambia": "contéstale",
+          "texto": null
+        }
+      ]
+    }
+  ],
+  "estilo": "cinematic semi-realistic illustration, highly detailed digital painting, dramatic lighting, rich saturated colors, vertical composition, no text, no letters, no logos"
+}

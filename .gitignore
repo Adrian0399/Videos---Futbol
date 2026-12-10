@@ -1,0 +1,10 @@
+# Pesados o que se regeneran
+node_modules/
+ia/
+listos/
+respaldo/
+out/
+# Grabaciones de tu propia voz (personales)
+voz-propia/
+.DS_Store
+*.log

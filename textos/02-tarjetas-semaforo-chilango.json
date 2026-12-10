@@ -1,0 +1,272 @@
+{
+  "id": "02-tarjetas-semaforo-chilango",
+  "titulo": "Las tarjetas las inventó un wey en un semáforo",
+  "frases": [
+    {
+      "escena": "gancho",
+      "texto": "Las tarjetas roja y amarilla las inventó un inglés atorado en el tráfico, wey. Neta.",
+      "resaltar": [
+        "roja",
+        "amarilla",
+        "tráfico",
+        "Neta"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a glowing traffic light at night on a rainy 1960s London street, a red card and a yellow card floating in front of it, magical, cinematic reflections on wet asphalt",
+          "texto": null
+        },
+        {
+          "prompt": "a referee's hand holding up a red card and a yellow card against a dramatic stormy stadium sky",
+          "texto": {
+            "t": "Roja y amarilla",
+            "en": "roja",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a frustrated English gentleman in a bowler hat stuck in his car in a 1960s London traffic jam, comedic",
+          "texto": {
+            "t": "¡Neta!",
+            "en": "Neta",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "mundial66",
+      "texto": "Mundial de Inglaterra, 1966. Un árbitro alemán expulsa al capitán de Argentina, Antonio Rattín.",
+      "resaltar": [
+        "1966",
+        "alemán",
+        "Rattín"
+      ],
+      "imagenes": [
+        {
+          "prompt": "Wembley stadium in 1966 packed with fans, sunny day, wide aerial view, vintage",
+          "texto": {
+            "t": "Inglaterra 1966",
+            "en": "1966",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a strict referee in a black 1960s kit pointing angrily toward the exit on a football pitch, a football captain in a light blue and white striped shirt looking shocked",
+          "texto": {
+            "t": "¡Fuera!",
+            "en": "Rattín",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "idiomas",
+      "texto": "Pero el árbitro no hablaba español, Rattín no hablaba alemán, y nadie entendía ni madres.",
+      "resaltar": [
+        "español",
+        "alemán",
+        "madres"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a referee in black and a football captain in a light blue and white striped shirt arguing face to face, both confused, comedic, 1966 stadium",
+          "texto": {
+            "t": "¿¿Mande??",
+            "en": "español",
+            "estilo": "bocadillo",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "two confused men shrugging with exaggerated puzzled faces on a football pitch, comedic",
+          "texto": {
+            "t": "Ni madres",
+            "en": "madres",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "alfombra",
+      "texto": "Rattín se tardó casi diez minutos en salir. Y cuando por fin se fue, se sentó en la alfombra roja de la Reina. ¡Qué huevos!",
+      "resaltar": [
+        "diez",
+        "alfombra",
+        "Reina",
+        "huevos"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a football captain in a light blue and white striped shirt walking very slowly off the pitch, crowd booing, 1960s policemen waiting",
+          "texto": {
+            "t": "10 minutos",
+            "en": "diez",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a footballer in a light blue and white striped shirt sitting smugly on a royal red carpet inside a stadium, golden ropes, royal box behind",
+          "texto": {
+            "t": "Solo para la Reina",
+            "en": "Reina",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "two eggs wearing tiny golden royal crowns sitting on a red velvet cushion, comedic, dramatic lighting",
+          "texto": {
+            "t": "¡Qué huevos!",
+            "en": "huevos",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "periodico",
+      "texto": "Y lo más cagado: los hermanos Charlton, de Inglaterra, se enteraron por el periódico de que los habían amonestado.",
+      "resaltar": [
+        "cagado",
+        "Charlton",
+        "periódico"
+      ],
+      "imagenes": [
+        {
+          "prompt": "people laughing hysterically in a cozy 1960s London pub, beer glasses, comedic",
+          "texto": {
+            "t": "JAJAJA",
+            "en": "cagado",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "two English footballer brothers in 1966 at a breakfast table looking shocked at a newspaper, teacups, morning light, comedic",
+          "texto": {
+            "t": "¿Amonestados?",
+            "en": "periódico",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "semaforo",
+      "texto": "Ken Aston, el jefe de los árbitros, se fue bien encabronado. Y en un semáforo de Londres se le prendió el foco: amarillo, aguas. Rojo, ¡a la regadera!",
+      "resaltar": [
+        "encabronado",
+        "semáforo",
+        "foco",
+        "amarillo",
+        "Rojo",
+        "regadera"
+      ],
+      "imagenes": [
+        {
+          "prompt": "an angry English gentleman in a bowler hat driving a 1960s car at night in London, steam coming out of his ears, red face, comedic",
+          "texto": {
+            "t": "Bien encabronado",
+            "en": "encabronado",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a glowing light bulb above the head of an English gentleman in a car at night, idea moment, traffic lights glowing",
+          "texto": {
+            "t": "¡Se le prendió el foco!",
+            "en": "foco",
+            "estilo": "bocadillo",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a traffic light glowing yellow at night in London, a glowing yellow card floating in front of it",
+          "texto": {
+            "t": "Amarillo: ¡aguas!",
+            "en": "amarillo",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a traffic light glowing red at night in London, a glowing red card floating in front of it, a shower head spraying water nearby, comedic",
+          "texto": {
+            "t": "Rojo: ¡a la regadera!",
+            "en": "Rojo",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "mexico70",
+      "texto": "Las tarjetas debutaron en el Mundial de México 70. ¿Y cuántas rojas sacaron? Cero. Ni una, carnal.",
+      "resaltar": [
+        "México",
+        "Cero",
+        "carnal"
+      ],
+      "imagenes": [
+        {
+          "prompt": "Azteca stadium Mexico 1970 World Cup opening ceremony, colorful, packed crowd, sunny, vintage",
+          "texto": {
+            "t": "México 70",
+            "en": "México",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a referee shrugging with empty hands on an empty football pitch, a tumbleweed rolling across the grass, comedic",
+          "texto": {
+            "t": "Rojas: 0",
+            "en": "Cero",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "final",
+      "texto": "La primera roja de un Mundial se la llevó un chileno en 1974. Y todo, todo, empezó porque...",
+      "resaltar": [
+        "roja",
+        "chileno",
+        "1974",
+        "todo"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a 1974 football player in a red shirt and blue shorts receiving a red card from a referee, packed stadium, dramatic",
+          "texto": {
+            "t": "Primera roja · 1974",
+            "en": "chileno",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "reusar": "gancho-0",
+          "cambia": "porque",
+          "texto": null
+        }
+      ]
+    }
+  ],
+  "estilo": "cinematic semi-realistic illustration, highly detailed digital painting, dramatic lighting, rich saturated colors, vertical composition, no text, no letters, no logos"
+}

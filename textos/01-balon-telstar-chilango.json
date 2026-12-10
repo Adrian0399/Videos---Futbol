@@ -1,0 +1,269 @@
+{
+  "id": "01-balon-telstar-chilango",
+  "titulo": "¿Por qué el pinche balón tiene manchas negras?",
+  "frases": [
+    {
+      "escena": "gancho",
+      "texto": "¿Neta nunca te has preguntado por qué el pinche balón tiene manchas negras, wey?",
+      "resaltar": [
+        "pinche",
+        "manchas",
+        "negras",
+        "wey"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a classic black and white soccer ball with black pentagon patches resting on green grass in an empty stadium at night, dramatic floodlights, mysterious mood",
+          "texto": {
+            "t": "¿Manchas negras?",
+            "en": "manchas",
+            "estilo": "grande",
+            "y": 260
+          },
+          "foto": "a plain unbranded classic black and white leather soccer ball with black pentagon patches, no printing on it, resting on the grass of an empty stadium at night, floodlights, dew on the grass"
+        },
+        {
+          "prompt": "extreme close-up of a classic black and white leather soccer ball, black pentagon patches and white hexagons, stitching detail, dramatic rim light",
+          "texto": null,
+          "foto": "extreme macro photo of a worn classic black and white leather soccer ball, black pentagons and white hexagons, visible stitching and scuffs, dramatic rim light"
+        }
+      ]
+    },
+    {
+      "escena": "mexico",
+      "texto": "Todo empezó en el Mundial de México, en 1970. Sí, aquí mero, carnal.",
+      "resaltar": [
+        "México",
+        "1970",
+        "mero"
+      ],
+      "imagenes": [
+        {
+          "prompt": "the Azteca stadium in Mexico City in 1970 packed with cheering fans, sunny day, green white and red flags waving, wide aerial view, vintage",
+          "texto": {
+            "t": "Mundial México 1970",
+            "en": "México",
+            "estilo": "etiqueta",
+            "y": 260
+          },
+          "foto": "1970 archival press photograph of a huge packed football stadium in Mexico City on a sunny afternoon, crowd waving green white and red flags, wide angle, kodachrome colors"
+        },
+        {
+          "prompt": "joyful Mexican fans in 1970 clothing celebrating in the stands waving green white and red flags, confetti, sunny",
+          "texto": {
+            "t": "¡Aquí mero!",
+            "en": "mero",
+            "estilo": "grande",
+            "y": 260
+          },
+          "foto": "1970 kodachrome photograph of joyful Mexican fans in the stands, men with mustaches and sombreros waving green white and red flags, confetti, candid"
+        }
+      ]
+    },
+    {
+      "escena": "tele",
+      "texto": "La raza lo veía en teles en blanco y negro, bien jodidas, con antena de gancho.",
+      "resaltar": [
+        "blanco",
+        "negro",
+        "jodidas",
+        "gancho"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a 1970 Mexican family living room, family gathered on a sofa around an old wooden black and white television set watching football, warm lamp light",
+          "texto": {
+            "t": "En blanco y negro",
+            "en": "blanco",
+            "estilo": "etiqueta",
+            "y": 260
+          },
+          "foto": "1970 kodachrome photograph of a Mexican family sitting on a sofa watching an old wooden black and white television set in their living room, warm lamp light, candid"
+        },
+        {
+          "prompt": "close-up of an old 1970 black and white television with a bent wire clothes hanger used as antenna on top, comedic, living room",
+          "texto": {
+            "t": "Antena de gancho",
+            "en": "gancho",
+            "estilo": "etiqueta",
+            "y": 260
+          },
+          "foto": "photo of an old 1970 wooden black and white television set with a bent metal clothes hanger used as an antenna on top, living room, natural light"
+        }
+      ]
+    },
+    {
+      "escena": "perdido",
+      "texto": "Y un balón de un solo color se perdía en la pantalla. Ni Dios lo encontraba.",
+      "resaltar": [
+        "perdía",
+        "Dios"
+      ],
+      "imagenes": [
+        {
+          "prompt": "grainy black and white 1960s television broadcast of a football match, players running on a gray pitch, a plain gray ball barely visible, scanlines, monochrome",
+          "texto": {
+            "t": "¿Dónde está el balón?",
+            "en": "perdía",
+            "estilo": "bocadillo",
+            "y": 260
+          },
+          "foto": "photo of an old black and white television screen showing a grainy blurry soccer match, players on a gray pitch, scanlines, dark room"
+        },
+        {
+          "prompt": "a confused man squinting at an old black and white television screen through a magnifying glass, comedic, 1970 living room",
+          "texto": {
+            "t": "Ni Dios",
+            "en": "Dios",
+            "estilo": "grande",
+            "y": 260
+          },
+          "foto": "candid photo of a Mexican man with a mustache squinting at an old black and white television screen through a magnifying glass, 1970 living room, funny expression"
+        }
+      ]
+    },
+    {
+      "escena": "telstar",
+      "texto": "Entonces se aventaron un invento bien chingón: el Telstar. Doce pentágonos negros y veinte hexágonos blancos.",
+      "resaltar": [
+        "chingón",
+        "Telstar",
+        "Doce",
+        "veinte"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a designer workshop in 1970 with a classic black and white soccer ball on a desk under a lamp, sketches of pentagons and hexagons pinned on the wall, warm light",
+          "texto": {
+            "t": "¡Bien chingón!",
+            "en": "chingón",
+            "estilo": "grande",
+            "y": 260
+          },
+          "foto": "1970 photograph of a designer's workshop desk with a classic black and white leather soccer ball under a desk lamp, paper sketches of pentagons and hexagons pinned on the wall"
+        },
+        {
+          "prompt": "a shining classic black and white soccer ball floating in the air surrounded by golden light rays, heroic, blurred stadium background",
+          "texto": {
+            "t": "Telstar",
+            "en": "Telstar",
+            "estilo": "grande",
+            "y": 260
+          },
+          "foto": "a classic black and white leather soccer ball in mid-air against a blurred stadium with bright floodlights, sports photography, frozen motion"
+        },
+        {
+          "prompt": "macro close-up of a soccer ball surface showing black pentagon and white hexagon leather panels with stitching",
+          "texto": {
+            "t": "12 + 20",
+            "en": "veinte",
+            "estilo": "grande",
+            "y": 260
+          },
+          "foto": "macro photo of the surface of a leather soccer ball showing black pentagon and white hexagon panels and their stitching"
+        }
+      ]
+    },
+    {
+      "escena": "piezas",
+      "texto": "Treinta y dos piezas cosidas que forman casi una esfera perfecta. Chale, puro arte.",
+      "resaltar": [
+        "Treinta",
+        "dos",
+        "esfera",
+        "Chale"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a craftsman hand-stitching leather pentagon and hexagon panels of a soccer ball in a 1970 workshop, needle and thread, warm light",
+          "texto": {
+            "t": "32 piezas",
+            "en": "Treinta",
+            "estilo": "etiqueta",
+            "y": 260
+          },
+          "foto": "close-up photo of a craftsman's hands stitching leather pentagon and hexagon panels of a soccer ball with needle and thread, workshop, warm light"
+        },
+        {
+          "prompt": "a perfectly round classic black and white soccer ball displayed on a marble pedestal like a work of art in a museum, spotlight",
+          "texto": {
+            "t": "Puro arte",
+            "en": "arte",
+            "estilo": "grande",
+            "y": 260
+          },
+          "foto": "photo of a perfectly round classic black and white leather soccer ball displayed on a marble pedestal in a museum, spotlight, dark background"
+        }
+      ]
+    },
+    {
+      "escena": "satelite",
+      "texto": "¿Y el nombre? Se lo volaron del satélite Telstar, porque estaban igualitos, cabrón.",
+      "resaltar": [
+        "satélite",
+        "igualitos",
+        "cabrón"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a spherical communications satellite covered in small solar panels floating in space above planet Earth, 1960s, realistic",
+          "texto": {
+            "t": "Satélite Telstar · 1962",
+            "en": "satélite",
+            "estilo": "etiqueta",
+            "y": 260
+          },
+          "foto": "NASA archival photograph of a spherical 1960s communications satellite covered in small solar panels, floating in space above the Earth"
+        },
+        {
+          "prompt": "a spherical faceted satellite and a classic black and white soccer ball floating side by side in space above Earth, looking alike, comedic",
+          "texto": {
+            "t": "¡Igualitos!",
+            "en": "igualitos",
+            "estilo": "grande",
+            "y": 260
+          },
+          "foto": "a spherical faceted 1960s satellite and a classic black and white soccer ball floating side by side in space above the Earth, realistic space photography"
+        }
+      ]
+    },
+    {
+      "escena": "final",
+      "texto": "Por eso, cuando dibujas un balón, lo pintas así. Y ya no vas a quedar como menso cuando un compa te diga:",
+      "resaltar": [
+        "así",
+        "menso",
+        "compa"
+      ],
+      "imagenes": [
+        {
+          "prompt": "close-up of a child's hand drawing a black and white soccer ball with pentagons using a pencil on notebook paper",
+          "texto": {
+            "t": "¡Así!",
+            "en": "así",
+            "estilo": "grande",
+            "y": 260
+          },
+          "foto": "close-up photo of a child's hand drawing a black and white soccer ball with pentagons using a pencil in a school notebook, natural window light"
+        },
+        {
+          "prompt": "two Mexican friends laughing on a neighborhood street football game, one pointing at a black and white ball, sunny, comedic",
+          "texto": {
+            "t": "No seas menso",
+            "en": "menso",
+            "estilo": "etiqueta",
+            "y": 260
+          },
+          "foto": "candid photo of two young Mexican friends laughing on a neighborhood street, one holding a black and white soccer ball, sunny afternoon"
+        },
+        {
+          "reusar": "gancho-0",
+          "cambia": "diga",
+          "texto": null
+        }
+      ]
+    }
+  ],
+  "estilo": "cinematic semi-realistic illustration, highly detailed digital painting, dramatic lighting, rich saturated colors, vertical composition, no text, no letters, no logos",
+  "estilo_foto": "RAW photo, ultra photorealistic, real photograph, shot on Canon EOS R5 with 35mm lens, natural lighting, realistic skin texture and pores, sharp focus, shallow depth of field, subtle film grain, true-to-life colors, no illustration, no painting, no CGI, no cartoon, no text, no letters, no logos, no watermark"
+}

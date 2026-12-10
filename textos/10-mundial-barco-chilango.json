@@ -1,0 +1,264 @@
+{
+  "id": "10-mundial-barco-chilango",
+  "titulo": "Al primer Mundial se llegaba en barco",
+  "frases": [
+    {
+      "escena": "gancho",
+      "texto": "Para el primer Mundial, los europeos llegaron en barco... y tardaron dos semanas, wey.",
+      "resaltar": [
+        "barco",
+        "dos",
+        "semanas"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a 1930 ocean liner steamship crossing the Atlantic at sunset, smoke from the funnels, epic",
+          "texto": {
+            "t": "En barco",
+            "en": "barco",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "bored footballers in 1930 clothes leaning on a ship railing staring at endless ocean, comedic",
+          "texto": {
+            "t": "2 semanas",
+            "en": "semanas",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "uruguay",
+      "texto": "Uruguay, 1930. Era el campeón olímpico y cumplía cien años de su primera constitución, así que le dieron el primer Mundial.",
+      "resaltar": [
+        "1930",
+        "olímpico",
+        "cien"
+      ],
+      "imagenes": [
+        {
+          "prompt": "Montevideo Uruguay in 1930, colonial buildings, old cars, sunny day, vintage",
+          "texto": {
+            "t": "Uruguay 1930",
+            "en": "1930",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a brand-new concrete soccer stadium in 1930 Montevideo, huge stands, celebration",
+          "texto": {
+            "t": "Campeón olímpico",
+            "en": "olímpico",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "nadie",
+      "texto": "¿El problema? Casi ningún equipo de Europa quería ir. Cruzar el océano era un viajecito de quince días.",
+      "resaltar": [
+        "Europa",
+        "océano",
+        "quince"
+      ],
+      "imagenes": [
+        {
+          "prompt": "European soccer officials in 1930 suits shaking their heads no around a table, comedic",
+          "texto": {
+            "t": "Nadie quería ir",
+            "en": "Europa",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a tiny ship on a huge stormy ocean, vast, dramatic",
+          "texto": {
+            "t": "15 días",
+            "en": "quince",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "cuatro",
+      "texto": "Al final solo fueron cuatro: Francia, Bélgica, Rumania y Yugoslavia. Y a los de Rumania, dicen que el mismísimo rey escogió al equipo.",
+      "resaltar": [
+        "cuatro",
+        "Rumania",
+        "rey"
+      ],
+      "imagenes": [
+        {
+          "prompt": "four 1930 soccer teams lined up on a dock with suitcases, vintage",
+          "texto": {
+            "t": "Solo 4",
+            "en": "cuatro",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a 1930 European king in a military uniform pointing at a list of soccer players, comedic",
+          "texto": {
+            "t": "Lo escogió el rey",
+            "en": "rey",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "conte",
+      "texto": "Tres de ellos se subieron al mismo barco, el Conte Verde. Y ahí también iba el presidente de la FIFA, Jules Rimet, con la copa en su maleta.",
+      "resaltar": [
+        "Conte",
+        "Rimet",
+        "maleta"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a large 1930 Italian ocean liner at a port, passengers boarding, vintage",
+          "texto": {
+            "t": "El Conte Verde",
+            "en": "Conte",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "an open old leather suitcase with a golden trophy inside, ship cabin, vintage",
+          "texto": {
+            "t": "La copa en la maleta",
+            "en": "maleta",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "cubierta",
+      "texto": "¿Y cómo entrenaban? En la cubierta del barco: corriendo entre los pasajeros y pasándose el balón con cuidadito para que no se fuera al mar.",
+      "resaltar": [
+        "cubierta",
+        "pasajeros",
+        "mar"
+      ],
+      "imagenes": [
+        {
+          "prompt": "1930 footballers jogging on the deck of an ocean liner between surprised passengers, comedic",
+          "texto": {
+            "t": "Entrenando en el barco",
+            "en": "cubierta",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a leather soccer ball flying over a ship railing toward the ocean while a player dives to catch it, comedic",
+          "texto": {
+            "t": "¡Al mar no!",
+            "en": "mar",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "debut",
+      "texto": "Llegan a Montevideo y en el primer partido de la historia de los Mundiales, Francia juega contra... México. ¡Nosotros, wey!",
+      "resaltar": [
+        "Montevideo",
+        "historia",
+        "México"
+      ],
+      "imagenes": [
+        {
+          "prompt": "footballers in 1930 kits walking onto a pitch in Montevideo, crowd, historic moment",
+          "texto": {
+            "t": "Primer partido",
+            "en": "historia",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a Mexican soccer fan in 1930 clothes waving proudly in a stadium, comedic",
+          "texto": {
+            "t": "¡México!",
+            "en": "México",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "laurent",
+      "texto": "Y el primer gol de la historia de los Mundiales lo metió el francés Lucien Laurent... a México. Perdimos cuatro a uno.",
+      "resaltar": [
+        "Laurent",
+        "gol",
+        "cuatro"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a 1930 French footballer in a blue shirt volleying a ball into the net, goalkeeper diving, vintage",
+          "texto": {
+            "t": "Lucien Laurent",
+            "en": "Laurent",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a heartbroken goalkeeper sitting on the ground after conceding, 1930, comedic",
+          "texto": {
+            "t": "4 a 1",
+            "en": "cuatro",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "final",
+      "texto": "O sea, desde el primer Mundial ya andábamos sufriendo. Y la próxima vez que te quejes de un vuelo de tres horas, acuérdate de que...",
+      "resaltar": [
+        "sufriendo",
+        "vuelo",
+        "acuérdate"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a man complaining in a modern airplane seat, comedic",
+          "texto": {
+            "t": "¿3 horas de vuelo?",
+            "en": "vuelo",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "reusar": "gancho-0",
+          "cambia": "acuérdate",
+          "texto": null
+        }
+      ]
+    }
+  ],
+  "estilo": "cinematic semi-realistic illustration, highly detailed digital painting, dramatic lighting, rich saturated colors, vertical composition, no text, no letters, no logos"
+}

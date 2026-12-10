@@ -1,0 +1,172 @@
+{
+  "id": "01d-balon-blanco-negro-grosero",
+  "titulo": "Por qué el balón es blanco y negro (versión grosera)",
+  "frases": [
+    {
+      "escena": "gancho",
+      "texto": "El balón es blanco y negro por culpa de la tele de tu abuelito, wey. No mames.",
+      "resaltar": [
+        "blanco",
+        "negro",
+        "abuelito",
+        "mames"
+      ]
+    },
+    {
+      "escena": "bulbos",
+      "texto": "Sí, cabrón, esa tele de bulbos con antena de gancho.",
+      "resaltar": [
+        "cabrón",
+        "bulbos",
+        "gancho"
+      ]
+    },
+    {
+      "escena": "chisme",
+      "texto": "Agárrate, que ahí te va el chisme.",
+      "resaltar": [
+        "chisme"
+      ]
+    },
+    {
+      "escena": "cafes",
+      "texto": "Antes los balones eran cafés, de puro cuero y con agujetas. Una jalada.",
+      "resaltar": [
+        "cafés",
+        "agujetas",
+        "jalada"
+      ]
+    },
+    {
+      "escena": "cabezazo",
+      "texto": "Cabeceabas uno mojado y quedabas viendo pajaritos, cabrón.",
+      "resaltar": [
+        "mojado",
+        "pajaritos",
+        "cabrón"
+      ]
+    },
+    {
+      "escena": "mundial",
+      "texto": "Llega 1970, y el Mundial es aquí, en México. ¡No chingues!",
+      "resaltar": [
+        "1970",
+        "México",
+        "chingues"
+      ]
+    },
+    {
+      "escena": "colores",
+      "texto": "El primer Mundial transmitido en vivo y a colores.",
+      "resaltar": [
+        "vivo",
+        "colores"
+      ]
+    },
+    {
+      "escena": "nadie",
+      "texto": "¿El pedo? Casi nadie tenía tele a colores, wey.",
+      "resaltar": [
+        "pedo",
+        "nadie"
+      ]
+    },
+    {
+      "escena": "gris",
+      "texto": "En las teles en blanco y negro, todo se veía gris.",
+      "resaltar": [
+        "gris"
+      ]
+    },
+    {
+      "escena": "perdido",
+      "texto": "Pasto gris, jugadores grises... y el balón ni se veía. ¡Qué mamada!",
+      "resaltar": [
+        "balón",
+        "mamada"
+      ]
+    },
+    {
+      "escena": "gol",
+      "texto": "El narrador gritaba gol, y tú: ¿cuál gol, cabrón?",
+      "resaltar": [
+        "gol",
+        "cuál"
+      ]
+    },
+    {
+      "escena": "invento",
+      "texto": "Entonces Adidas se avienta un invento bien chingón.",
+      "resaltar": [
+        "Adidas",
+        "chingón"
+      ]
+    },
+    {
+      "escena": "telstar",
+      "texto": "El Telstar: doce pentágonos negros y veinte hexágonos blancos.",
+      "resaltar": [
+        "Telstar",
+        "doce",
+        "veinte"
+      ]
+    },
+    {
+      "escena": "parches",
+      "texto": "Treinta y dos parches cosidos a mano: casi una esfera perfecta.",
+      "resaltar": [
+        "Treinta",
+        "esfera"
+      ]
+    },
+    {
+      "escena": "clarito",
+      "texto": "Y en la tele, por fin, el balón se veía clarito.",
+      "resaltar": [
+        "clarito"
+      ]
+    },
+    {
+      "escena": "nombre",
+      "texto": "¿Y el nombrecito? Se lo fusilaron de un satélite, los cabrones.",
+      "resaltar": [
+        "nombrecito",
+        "satélite",
+        "cabrones"
+      ]
+    },
+    {
+      "escena": "satelite",
+      "texto": "El Telstar, un satélite de las teles que estaba igualito.",
+      "resaltar": [
+        "satélite",
+        "igualito"
+      ]
+    },
+    {
+      "escena": "raza",
+      "texto": "A la raza le encantó, y se volvió el balón de todo el mundo.",
+      "resaltar": [
+        "raza",
+        "mundo"
+      ]
+    },
+    {
+      "escena": "dibujas",
+      "texto": "Por eso, cuando dibujas un balón, le pones sus manchitas negras.",
+      "resaltar": [
+        "dibujas",
+        "manchitas"
+      ]
+    },
+    {
+      "escena": "final",
+      "texto": "Así que cuando un wey te pregunte por qué es blanco y negro, dile que...",
+      "resaltar": [
+        "wey",
+        "pregunte",
+        "dile"
+      ]
+    }
+  ]
+}

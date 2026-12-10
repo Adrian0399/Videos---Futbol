@@ -1,0 +1,1533 @@
+{
+ "id": "08b-guerra-futbol-v3",
+ "titulo": "La guerra del fútbol",
+ "duracion": 114.381,
+ "frases": [
+  {
+   "escena": "e01",
+   "texto": "¿Sabías que dos países se agarraron a balazos después de unos partidos de futbol?",
+   "subtitulos": [
+    {
+     "texto": "¿Sabías",
+     "resaltado": false,
+     "inicio": 0.0,
+     "fin": 0.3
+    },
+    {
+     "texto": "que dos",
+     "resaltado": false,
+     "inicio": 0.3,
+     "fin": 0.88
+    },
+    {
+     "texto": "países",
+     "resaltado": false,
+     "inicio": 0.88,
+     "fin": 1.28
+    },
+    {
+     "texto": "se agarraron",
+     "resaltado": false,
+     "inicio": 1.28,
+     "fin": 1.84
+    },
+    {
+     "texto": "a balazos",
+     "resaltado": false,
+     "inicio": 1.84,
+     "fin": 2.48
+    },
+    {
+     "texto": "después",
+     "resaltado": false,
+     "inicio": 2.48,
+     "fin": 2.74
+    },
+    {
+     "texto": "de unos",
+     "resaltado": false,
+     "inicio": 2.74,
+     "fin": 2.98
+    },
+    {
+     "texto": "partidos",
+     "resaltado": false,
+     "inicio": 2.98,
+     "fin": 3.38
+    },
+    {
+     "texto": "de futbol?",
+     "resaltado": false,
+     "inicio": 3.38,
+     "fin": 4.52
+    }
+   ],
+   "inicio": 0.0,
+   "fin": 4.52
+  },
+  {
+   "escena": "e02",
+   "texto": "Y no es cotorreo, wey. Neta. Año 1969.",
+   "subtitulos": [
+    {
+     "texto": "Y no",
+     "resaltado": false,
+     "inicio": 4.52,
+     "fin": 4.86
+    },
+    {
+     "texto": "es cotorreo,",
+     "resaltado": false,
+     "inicio": 4.86,
+     "fin": 5.6
+    },
+    {
+     "texto": "wey.",
+     "resaltado": false,
+     "inicio": 5.6,
+     "fin": 6.12
+    },
+    {
+     "texto": "Neta.",
+     "resaltado": false,
+     "inicio": 6.12,
+     "fin": 7.08
+    },
+    {
+     "texto": "Año 1969.",
+     "resaltado": false,
+     "inicio": 7.44,
+     "fin": 8.82
+    }
+   ],
+   "inicio": 4.47,
+   "fin": 8.82
+  },
+  {
+   "escena": "e03",
+   "texto": "El Salvador y Honduras ya se traían un pique bien cabrón desde antes:",
+   "subtitulos": [
+    {
+     "texto": "El Salvador",
+     "resaltado": false,
+     "inicio": 9.96,
+     "fin": 10.42
+    },
+    {
+     "texto": "y Honduras",
+     "resaltado": false,
+     "inicio": 10.42,
+     "fin": 10.98
+    },
+    {
+     "texto": "ya se",
+     "resaltado": false,
+     "inicio": 10.98,
+     "fin": 11.38
+    },
+    {
+     "texto": "traían",
+     "resaltado": false,
+     "inicio": 11.38,
+     "fin": 11.66
+    },
+    {
+     "texto": "un pique",
+     "resaltado": false,
+     "inicio": 11.66,
+     "fin": 12.12
+    },
+    {
+     "texto": "bien",
+     "resaltado": false,
+     "inicio": 12.12,
+     "fin": 12.52
+    },
+    {
+     "texto": "cabrón",
+     "resaltado": false,
+     "inicio": 12.52,
+     "fin": 13.0
+    },
+    {
+     "texto": "desde",
+     "resaltado": false,
+     "inicio": 13.0,
+     "fin": 13.18
+    },
+    {
+     "texto": "antes:",
+     "resaltado": false,
+     "inicio": 13.18,
+     "fin": 13.54
+    }
+   ],
+   "inicio": 9.91,
+   "fin": 13.54
+  },
+  {
+   "escena": "e04",
+   "texto": "miles de salvadoreños vivían en Honduras y los estaban corriendo a la mala de sus tierras.",
+   "subtitulos": [
+    {
+     "texto": "miles",
+     "resaltado": false,
+     "inicio": 14.14,
+     "fin": 14.52
+    },
+    {
+     "texto": "de salvadoreños",
+     "resaltado": false,
+     "inicio": 14.52,
+     "fin": 15.3
+    },
+    {
+     "texto": "vivían",
+     "resaltado": false,
+     "inicio": 15.3,
+     "fin": 15.66
+    },
+    {
+     "texto": "en Honduras",
+     "resaltado": false,
+     "inicio": 15.66,
+     "fin": 16.18
+    },
+    {
+     "texto": "y los",
+     "resaltado": false,
+     "inicio": 16.18,
+     "fin": 16.64
+    },
+    {
+     "texto": "estaban",
+     "resaltado": false,
+     "inicio": 16.64,
+     "fin": 16.92
+    },
+    {
+     "texto": "corriendo",
+     "resaltado": false,
+     "inicio": 16.92,
+     "fin": 17.42
+    },
+    {
+     "texto": "a la",
+     "resaltado": false,
+     "inicio": 17.42,
+     "fin": 17.6
+    },
+    {
+     "texto": "mala",
+     "resaltado": false,
+     "inicio": 17.6,
+     "fin": 17.86
+    },
+    {
+     "texto": "de sus",
+     "resaltado": false,
+     "inicio": 17.86,
+     "fin": 18.14
+    },
+    {
+     "texto": "tierras.",
+     "resaltado": false,
+     "inicio": 18.14,
+     "fin": 18.56
+    }
+   ],
+   "inicio": 14.09,
+   "fin": 18.56
+  },
+  {
+   "escena": "e05",
+   "texto": "El ambiente estaba que ardía, a nada de reventar.",
+   "subtitulos": [
+    {
+     "texto": "El ambiente",
+     "resaltado": false,
+     "inicio": 19.08,
+     "fin": 19.5
+    },
+    {
+     "texto": "estaba",
+     "resaltado": false,
+     "inicio": 19.5,
+     "fin": 20.02
+    },
+    {
+     "texto": "que ardía,",
+     "resaltado": false,
+     "inicio": 20.02,
+     "fin": 20.96
+    },
+    {
+     "texto": "a nada",
+     "resaltado": false,
+     "inicio": 20.96,
+     "fin": 21.36
+    },
+    {
+     "texto": "de reventar.",
+     "resaltado": false,
+     "inicio": 21.36,
+     "fin": 22.06
+    }
+   ],
+   "inicio": 19.03,
+   "fin": 22.06
+  },
+  {
+   "escena": "e06",
+   "texto": "Y como si el mismísimo diablo lo hubiera planeado,",
+   "subtitulos": [
+    {
+     "texto": "Y como",
+     "resaltado": false,
+     "inicio": 22.6,
+     "fin": 22.88
+    },
+    {
+     "texto": "si el",
+     "resaltado": false,
+     "inicio": 22.88,
+     "fin": 23.14
+    },
+    {
+     "texto": "mismísimo",
+     "resaltado": false,
+     "inicio": 23.14,
+     "fin": 23.76
+    },
+    {
+     "texto": "diablo",
+     "resaltado": false,
+     "inicio": 23.76,
+     "fin": 24.16
+    },
+    {
+     "texto": "lo hubiera",
+     "resaltado": false,
+     "inicio": 24.16,
+     "fin": 24.48
+    },
+    {
+     "texto": "planeado,",
+     "resaltado": false,
+     "inicio": 24.48,
+     "fin": 25.36
+    }
+   ],
+   "inicio": 22.55,
+   "fin": 25.36
+  },
+  {
+   "escena": "e07",
+   "texto": "les toca jugarse el boleto al Mundial de México 70. Partido de ida,",
+   "subtitulos": [
+    {
+     "texto": "les toca",
+     "resaltado": false,
+     "inicio": 25.36,
+     "fin": 25.7
+    },
+    {
+     "texto": "jugarse",
+     "resaltado": false,
+     "inicio": 25.7,
+     "fin": 26.18
+    },
+    {
+     "texto": "el boleto",
+     "resaltado": false,
+     "inicio": 26.18,
+     "fin": 26.56
+    },
+    {
+     "texto": "al Mundial",
+     "resaltado": false,
+     "inicio": 26.56,
+     "fin": 27.0
+    },
+    {
+     "texto": "de México",
+     "resaltado": false,
+     "inicio": 27.0,
+     "fin": 27.56
+    },
+    {
+     "texto": "70.",
+     "resaltado": false,
+     "inicio": 27.56,
+     "fin": 28.1
+    },
+    {
+     "texto": "Partido",
+     "resaltado": false,
+     "inicio": 28.1,
+     "fin": 29.02
+    },
+    {
+     "texto": "de ida,",
+     "resaltado": false,
+     "inicio": 29.02,
+     "fin": 29.46
+    }
+   ],
+   "inicio": 25.31,
+   "fin": 29.46
+  },
+  {
+   "escena": "e08",
+   "texto": "en Tegucigalpa. Una noche antes,",
+   "subtitulos": [
+    {
+     "texto": "en Tegucigalpa.",
+     "resaltado": false,
+     "inicio": 29.46,
+     "fin": 30.54
+    },
+    {
+     "texto": "Una noche",
+     "resaltado": false,
+     "inicio": 30.94,
+     "fin": 31.6
+    },
+    {
+     "texto": "antes,",
+     "resaltado": false,
+     "inicio": 31.6,
+     "fin": 32.38
+    }
+   ],
+   "inicio": 29.41,
+   "fin": 32.38
+  },
+  {
+   "escena": "e09",
+   "texto": "la banda hondureña no dejó pegar el ojo a los salvadoreños: cohetes,",
+   "subtitulos": [
+    {
+     "texto": "la banda",
+     "resaltado": false,
+     "inicio": 32.38,
+     "fin": 32.74
+    },
+    {
+     "texto": "hondureña",
+     "resaltado": false,
+     "inicio": 32.74,
+     "fin": 33.2
+    },
+    {
+     "texto": "no dejó",
+     "resaltado": false,
+     "inicio": 33.2,
+     "fin": 33.7
+    },
+    {
+     "texto": "pegar",
+     "resaltado": false,
+     "inicio": 33.7,
+     "fin": 33.92
+    },
+    {
+     "texto": "el ojo",
+     "resaltado": false,
+     "inicio": 33.92,
+     "fin": 34.4
+    },
+    {
+     "texto": "a los",
+     "resaltado": false,
+     "inicio": 34.4,
+     "fin": 34.58
+    },
+    {
+     "texto": "salvadoreños:",
+     "resaltado": false,
+     "inicio": 34.58,
+     "fin": 35.2
+    },
+    {
+     "texto": "cohetes,",
+     "resaltado": false,
+     "inicio": 35.2,
+     "fin": 35.81
+    }
+   ],
+   "inicio": 32.33,
+   "fin": 35.81
+  },
+  {
+   "escena": "e10",
+   "texto": "claxonazos y mentadas de madre afuera del hotel toda la pinche noche.",
+   "subtitulos": [
+    {
+     "texto": "claxonazos",
+     "resaltado": false,
+     "inicio": 35.81,
+     "fin": 36.42
+    },
+    {
+     "texto": "y mentadas",
+     "resaltado": false,
+     "inicio": 36.42,
+     "fin": 37.64
+    },
+    {
+     "texto": "de madre",
+     "resaltado": false,
+     "inicio": 37.64,
+     "fin": 38.04
+    },
+    {
+     "texto": "afuera",
+     "resaltado": false,
+     "inicio": 38.04,
+     "fin": 38.38
+    },
+    {
+     "texto": "del hotel",
+     "resaltado": false,
+     "inicio": 38.38,
+     "fin": 38.76
+    },
+    {
+     "texto": "toda",
+     "resaltado": false,
+     "inicio": 38.76,
+     "fin": 39.24
+    },
+    {
+     "texto": "la pinche",
+     "resaltado": false,
+     "inicio": 39.24,
+     "fin": 39.86
+    },
+    {
+     "texto": "noche.",
+     "resaltado": false,
+     "inicio": 39.86,
+     "fin": 40.14
+    }
+   ],
+   "inicio": 35.76,
+   "fin": 40.14
+  },
+  {
+   "escena": "e11",
+   "texto": "Los vatos salen a la cancha bien desvelados,",
+   "subtitulos": [
+    {
+     "texto": "Los vatos",
+     "resaltado": false,
+     "inicio": 40.86,
+     "fin": 41.22
+    },
+    {
+     "texto": "salen",
+     "resaltado": false,
+     "inicio": 41.22,
+     "fin": 41.58
+    },
+    {
+     "texto": "a la",
+     "resaltado": false,
+     "inicio": 41.58,
+     "fin": 41.74
+    },
+    {
+     "texto": "cancha",
+     "resaltado": false,
+     "inicio": 41.74,
+     "fin": 42.06
+    },
+    {
+     "texto": "bien",
+     "resaltado": false,
+     "inicio": 42.06,
+     "fin": 42.44
+    },
+    {
+     "texto": "desvelados,",
+     "resaltado": false,
+     "inicio": 42.44,
+     "fin": 43.28
+    }
+   ],
+   "inicio": 40.81,
+   "fin": 43.28
+  },
+  {
+   "escena": "e12",
+   "texto": "con unas ojeras de mapache, y pierden uno a cero.",
+   "subtitulos": [
+    {
+     "texto": "con unas",
+     "resaltado": false,
+     "inicio": 43.28,
+     "fin": 43.7
+    },
+    {
+     "texto": "ojeras",
+     "resaltado": false,
+     "inicio": 43.7,
+     "fin": 43.98
+    },
+    {
+     "texto": "de mapache,",
+     "resaltado": false,
+     "inicio": 43.98,
+     "fin": 44.66
+    },
+    {
+     "texto": "y pierden",
+     "resaltado": false,
+     "inicio": 44.66,
+     "fin": 45.42
+    },
+    {
+     "texto": "uno a",
+     "resaltado": false,
+     "inicio": 45.42,
+     "fin": 45.98
+    },
+    {
+     "texto": "cero.",
+     "resaltado": false,
+     "inicio": 45.98,
+     "fin": 46.2
+    }
+   ],
+   "inicio": 43.23,
+   "fin": 46.2
+  },
+  {
+   "escena": "e13",
+   "texto": "Partido de vuelta, en San Salvador.",
+   "subtitulos": [
+    {
+     "texto": "Partido",
+     "resaltado": false,
+     "inicio": 46.92,
+     "fin": 47.24
+    },
+    {
+     "texto": "de vuelta,",
+     "resaltado": false,
+     "inicio": 47.24,
+     "fin": 47.68
+    },
+    {
+     "texto": "en San",
+     "resaltado": false,
+     "inicio": 47.68,
+     "fin": 48.2
+    },
+    {
+     "texto": "Salvador.",
+     "resaltado": false,
+     "inicio": 48.2,
+     "fin": 48.58
+    }
+   ],
+   "inicio": 46.87,
+   "fin": 48.58
+  },
+  {
+   "escena": "e14",
+   "texto": "Ahora les toca aplicarles la misma medicina a los hondureños:",
+   "subtitulos": [
+    {
+     "texto": "Ahora",
+     "resaltado": false,
+     "inicio": 49.28,
+     "fin": 49.6
+    },
+    {
+     "texto": "les toca",
+     "resaltado": false,
+     "inicio": 49.6,
+     "fin": 49.98
+    },
+    {
+     "texto": "aplicarles",
+     "resaltado": false,
+     "inicio": 49.98,
+     "fin": 50.52
+    },
+    {
+     "texto": "la misma",
+     "resaltado": false,
+     "inicio": 50.52,
+     "fin": 50.98
+    },
+    {
+     "texto": "medicina",
+     "resaltado": false,
+     "inicio": 50.98,
+     "fin": 51.48
+    },
+    {
+     "texto": "a los",
+     "resaltado": false,
+     "inicio": 51.48,
+     "fin": 51.6
+    },
+    {
+     "texto": "hondureños:",
+     "resaltado": false,
+     "inicio": 51.6,
+     "fin": 52.14
+    }
+   ],
+   "inicio": 49.23,
+   "fin": 52.14
+  },
+  {
+   "escena": "e15",
+   "texto": "cero sueño y les meten una repasada de tres a cero. Uno y uno.",
+   "subtitulos": [
+    {
+     "texto": "cero",
+     "resaltado": false,
+     "inicio": 52.62,
+     "fin": 52.96
+    },
+    {
+     "texto": "sueño",
+     "resaltado": false,
+     "inicio": 52.96,
+     "fin": 53.36
+    },
+    {
+     "texto": "y les",
+     "resaltado": false,
+     "inicio": 53.36,
+     "fin": 53.86
+    },
+    {
+     "texto": "meten",
+     "resaltado": false,
+     "inicio": 53.86,
+     "fin": 54.14
+    },
+    {
+     "texto": "una repasada",
+     "resaltado": false,
+     "inicio": 54.14,
+     "fin": 55.1
+    },
+    {
+     "texto": "de tres",
+     "resaltado": false,
+     "inicio": 55.1,
+     "fin": 55.52
+    },
+    {
+     "texto": "a cero.",
+     "resaltado": false,
+     "inicio": 55.52,
+     "fin": 55.98
+    },
+    {
+     "texto": "Uno y",
+     "resaltado": false,
+     "inicio": 56.54,
+     "fin": 56.9
+    },
+    {
+     "texto": "uno.",
+     "resaltado": false,
+     "inicio": 56.9,
+     "fin": 57.1
+    }
+   ],
+   "inicio": 52.57,
+   "fin": 57.1
+  },
+  {
+   "escena": "e16",
+   "texto": "¿Y entonces? Desempate aquí, en la Ciudad de México.",
+   "subtitulos": [
+    {
+     "texto": "¿Y entonces?",
+     "resaltado": false,
+     "inicio": 57.1,
+     "fin": 57.92
+    },
+    {
+     "texto": "Desempate",
+     "resaltado": false,
+     "inicio": 58.6,
+     "fin": 59.16
+    },
+    {
+     "texto": "aquí,",
+     "resaltado": false,
+     "inicio": 59.16,
+     "fin": 59.8
+    },
+    {
+     "texto": "en la",
+     "resaltado": false,
+     "inicio": 59.8,
+     "fin": 59.98
+    },
+    {
+     "texto": "Ciudad",
+     "resaltado": false,
+     "inicio": 59.98,
+     "fin": 60.3
+    },
+    {
+     "texto": "de México.",
+     "resaltado": false,
+     "inicio": 60.3,
+     "fin": 60.76
+    }
+   ],
+   "inicio": 57.05,
+   "fin": 60.76
+  },
+  {
+   "escena": "e17",
+   "texto": "Se van a tiempos extra y El Salvador gana tres a dos. Ahí sí,",
+   "subtitulos": [
+    {
+     "texto": "Se van",
+     "resaltado": false,
+     "inicio": 61.28,
+     "fin": 61.56
+    },
+    {
+     "texto": "a tiempos",
+     "resaltado": false,
+     "inicio": 61.56,
+     "fin": 61.96
+    },
+    {
+     "texto": "extra",
+     "resaltado": false,
+     "inicio": 61.96,
+     "fin": 62.3
+    },
+    {
+     "texto": "y El",
+     "resaltado": false,
+     "inicio": 62.3,
+     "fin": 62.76
+    },
+    {
+     "texto": "Salvador",
+     "resaltado": false,
+     "inicio": 62.76,
+     "fin": 63.04
+    },
+    {
+     "texto": "gana",
+     "resaltado": false,
+     "inicio": 63.04,
+     "fin": 63.36
+    },
+    {
+     "texto": "tres",
+     "resaltado": false,
+     "inicio": 63.36,
+     "fin": 63.76
+    },
+    {
+     "texto": "a dos.",
+     "resaltado": false,
+     "inicio": 63.76,
+     "fin": 64.12
+    },
+    {
+     "texto": "Ahí sí,",
+     "resaltado": false,
+     "inicio": 64.64,
+     "fin": 65.38
+    }
+   ],
+   "inicio": 61.23,
+   "fin": 65.38
+  },
+  {
+   "escena": "e18",
+   "texto": "todo valió madres. Dos semanas y media después, el 14 de julio,",
+   "subtitulos": [
+    {
+     "texto": "todo",
+     "resaltado": false,
+     "inicio": 65.38,
+     "fin": 65.56
+    },
+    {
+     "texto": "valió",
+     "resaltado": false,
+     "inicio": 65.56,
+     "fin": 65.88
+    },
+    {
+     "texto": "madres.",
+     "resaltado": false,
+     "inicio": 65.88,
+     "fin": 66.26
+    },
+    {
+     "texto": "Dos semanas",
+     "resaltado": false,
+     "inicio": 66.9,
+     "fin": 67.44
+    },
+    {
+     "texto": "y media",
+     "resaltado": false,
+     "inicio": 67.44,
+     "fin": 67.82
+    },
+    {
+     "texto": "después,",
+     "resaltado": false,
+     "inicio": 67.82,
+     "fin": 68.24
+    },
+    {
+     "texto": "el 14",
+     "resaltado": false,
+     "inicio": 68.6,
+     "fin": 69.06
+    },
+    {
+     "texto": "de julio,",
+     "resaltado": false,
+     "inicio": 69.06,
+     "fin": 69.66
+    }
+   ],
+   "inicio": 65.33,
+   "fin": 69.66
+  },
+  {
+   "escena": "e19",
+   "texto": "se arma la guerra. Duró como cien horas,",
+   "subtitulos": [
+    {
+     "texto": "se arma",
+     "resaltado": false,
+     "inicio": 70.02,
+     "fin": 70.36
+    },
+    {
+     "texto": "la guerra.",
+     "resaltado": false,
+     "inicio": 70.36,
+     "fin": 70.8
+    },
+    {
+     "texto": "Duró",
+     "resaltado": false,
+     "inicio": 71.7,
+     "fin": 72.08
+    },
+    {
+     "texto": "como",
+     "resaltado": false,
+     "inicio": 72.08,
+     "fin": 72.24
+    },
+    {
+     "texto": "cien",
+     "resaltado": false,
+     "inicio": 72.24,
+     "fin": 72.66
+    },
+    {
+     "texto": "horas,",
+     "resaltado": false,
+     "inicio": 72.66,
+     "fin": 72.98
+    }
+   ],
+   "inicio": 69.97,
+   "fin": 72.98
+  },
+  {
+   "escena": "e20",
+   "texto": "pero murieron miles de personas. Y eso no tiene nada de chistoso,",
+   "subtitulos": [
+    {
+     "texto": "pero",
+     "resaltado": false,
+     "inicio": 73.58,
+     "fin": 73.62
+    },
+    {
+     "texto": "murieron",
+     "resaltado": false,
+     "inicio": 73.62,
+     "fin": 73.96
+    },
+    {
+     "texto": "miles",
+     "resaltado": false,
+     "inicio": 73.96,
+     "fin": 74.42
+    },
+    {
+     "texto": "de personas.",
+     "resaltado": false,
+     "inicio": 74.42,
+     "fin": 75.06
+    },
+    {
+     "texto": "Y eso",
+     "resaltado": false,
+     "inicio": 75.74,
+     "fin": 76.0
+    },
+    {
+     "texto": "no tiene",
+     "resaltado": false,
+     "inicio": 76.0,
+     "fin": 76.32
+    },
+    {
+     "texto": "nada",
+     "resaltado": false,
+     "inicio": 76.32,
+     "fin": 76.68
+    },
+    {
+     "texto": "de chistoso,",
+     "resaltado": false,
+     "inicio": 76.68,
+     "fin": 77.32
+    }
+   ],
+   "inicio": 73.53,
+   "fin": 77.32
+  },
+  {
+   "escena": "e21",
+   "texto": "está cabrón. Ojo, que no te quieran ver la cara de pendejo:",
+   "subtitulos": [
+    {
+     "texto": "está",
+     "resaltado": false,
+     "inicio": 77.72,
+     "fin": 77.92
+    },
+    {
+     "texto": "cabrón.",
+     "resaltado": false,
+     "inicio": 77.92,
+     "fin": 78.42
+    },
+    {
+     "texto": "Ojo,",
+     "resaltado": false,
+     "inicio": 79.28,
+     "fin": 79.82
+    },
+    {
+     "texto": "que no",
+     "resaltado": false,
+     "inicio": 79.82,
+     "fin": 79.98
+    },
+    {
+     "texto": "te quieran",
+     "resaltado": false,
+     "inicio": 79.98,
+     "fin": 80.32
+    },
+    {
+     "texto": "ver la",
+     "resaltado": false,
+     "inicio": 80.32,
+     "fin": 80.58
+    },
+    {
+     "texto": "cara",
+     "resaltado": false,
+     "inicio": 80.58,
+     "fin": 80.74
+    },
+    {
+     "texto": "de pendejo:",
+     "resaltado": false,
+     "inicio": 80.74,
+     "fin": 81.32
+    }
+   ],
+   "inicio": 77.67,
+   "fin": 81.32
+  },
+  {
+   "escena": "e22",
+   "texto": "el futbol no fue la causa real.",
+   "subtitulos": [
+    {
+     "texto": "el futbol",
+     "resaltado": false,
+     "inicio": 81.8,
+     "fin": 82.3
+    },
+    {
+     "texto": "no fue",
+     "resaltado": false,
+     "inicio": 82.3,
+     "fin": 82.84
+    },
+    {
+     "texto": "la causa",
+     "resaltado": false,
+     "inicio": 82.84,
+     "fin": 83.18
+    },
+    {
+     "texto": "real.",
+     "resaltado": false,
+     "inicio": 83.18,
+     "fin": 83.52
+    }
+   ],
+   "inicio": 81.75,
+   "fin": 83.52
+  },
+  {
+   "escena": "e23",
+   "texto": "El pedo de fondo eran las tierras y los migrantes.",
+   "subtitulos": [
+    {
+     "texto": "El pedo",
+     "resaltado": false,
+     "inicio": 84.04,
+     "fin": 84.48
+    },
+    {
+     "texto": "de fondo",
+     "resaltado": false,
+     "inicio": 84.48,
+     "fin": 84.9
+    },
+    {
+     "texto": "eran",
+     "resaltado": false,
+     "inicio": 84.9,
+     "fin": 85.2
+    },
+    {
+     "texto": "las tierras",
+     "resaltado": false,
+     "inicio": 85.2,
+     "fin": 85.84
+    },
+    {
+     "texto": "y los",
+     "resaltado": false,
+     "inicio": 85.84,
+     "fin": 86.12
+    },
+    {
+     "texto": "migrantes.",
+     "resaltado": false,
+     "inicio": 86.12,
+     "fin": 87.04
+    }
+   ],
+   "inicio": 83.99,
+   "fin": 87.04
+  },
+  {
+   "escena": "e24",
+   "texto": "El partido nomás fue el cerillo que cayó en el tanque de gasolina.",
+   "subtitulos": [
+    {
+     "texto": "El partido",
+     "resaltado": false,
+     "inicio": 87.04,
+     "fin": 87.66
+    },
+    {
+     "texto": "nomás",
+     "resaltado": false,
+     "inicio": 87.66,
+     "fin": 88.08
+    },
+    {
+     "texto": "fue el",
+     "resaltado": false,
+     "inicio": 88.08,
+     "fin": 88.3
+    },
+    {
+     "texto": "cerillo",
+     "resaltado": false,
+     "inicio": 88.3,
+     "fin": 88.72
+    },
+    {
+     "texto": "que cayó",
+     "resaltado": false,
+     "inicio": 88.72,
+     "fin": 89.12
+    },
+    {
+     "texto": "en el",
+     "resaltado": false,
+     "inicio": 89.12,
+     "fin": 89.28
+    },
+    {
+     "texto": "tanque",
+     "resaltado": false,
+     "inicio": 89.28,
+     "fin": 89.58
+    },
+    {
+     "texto": "de gasolina.",
+     "resaltado": false,
+     "inicio": 89.58,
+     "fin": 90.12
+    }
+   ],
+   "inicio": 86.99,
+   "fin": 90.12
+  },
+  {
+   "escena": "e25",
+   "texto": "¿Y cómo les fue en el Mundial?",
+   "subtitulos": [
+    {
+     "texto": "¿Y cómo",
+     "resaltado": false,
+     "inicio": 90.64,
+     "fin": 91.2
+    },
+    {
+     "texto": "les fue",
+     "resaltado": false,
+     "inicio": 91.2,
+     "fin": 91.46
+    },
+    {
+     "texto": "en el",
+     "resaltado": false,
+     "inicio": 91.46,
+     "fin": 91.62
+    },
+    {
+     "texto": "Mundial?",
+     "resaltado": false,
+     "inicio": 91.62,
+     "fin": 91.9
+    }
+   ],
+   "inicio": 90.59,
+   "fin": 91.9
+  },
+  {
+   "escena": "e26",
+   "texto": "El Salvador perdió sus tres partidos y no metió ni un pinche gol.",
+   "subtitulos": [
+    {
+     "texto": "El Salvador",
+     "resaltado": false,
+     "inicio": 92.6,
+     "fin": 93.04
+    },
+    {
+     "texto": "perdió",
+     "resaltado": false,
+     "inicio": 93.04,
+     "fin": 93.5
+    },
+    {
+     "texto": "sus tres",
+     "resaltado": false,
+     "inicio": 93.5,
+     "fin": 93.9
+    },
+    {
+     "texto": "partidos",
+     "resaltado": false,
+     "inicio": 93.9,
+     "fin": 94.42
+    },
+    {
+     "texto": "y no",
+     "resaltado": false,
+     "inicio": 94.42,
+     "fin": 94.88
+    },
+    {
+     "texto": "metió",
+     "resaltado": false,
+     "inicio": 94.88,
+     "fin": 95.18
+    },
+    {
+     "texto": "ni un",
+     "resaltado": false,
+     "inicio": 95.18,
+     "fin": 95.6
+    },
+    {
+     "texto": "pinche",
+     "resaltado": false,
+     "inicio": 95.6,
+     "fin": 96.0
+    },
+    {
+     "texto": "gol.",
+     "resaltado": false,
+     "inicio": 96.0,
+     "fin": 96.26
+    }
+   ],
+   "inicio": 92.55,
+   "fin": 96.26
+  },
+  {
+   "escena": "e27",
+   "texto": "¡Tanto desmadre pa' nada, wey! Un periodista polaco,",
+   "subtitulos": [
+    {
+     "texto": "¡Tanto",
+     "resaltado": false,
+     "inicio": 96.78,
+     "fin": 97.16
+    },
+    {
+     "texto": "desmadre",
+     "resaltado": false,
+     "inicio": 97.16,
+     "fin": 97.62
+    },
+    {
+     "texto": "pa' nada,",
+     "resaltado": false,
+     "inicio": 97.62,
+     "fin": 98.2
+    },
+    {
+     "texto": "wey!",
+     "resaltado": false,
+     "inicio": 98.2,
+     "fin": 99.32
+    },
+    {
+     "texto": "Un periodista",
+     "resaltado": false,
+     "inicio": 99.32,
+     "fin": 99.94
+    },
+    {
+     "texto": "polaco,",
+     "resaltado": false,
+     "inicio": 99.94,
+     "fin": 100.42
+    }
+   ],
+   "inicio": 96.73,
+   "fin": 100.42
+  },
+  {
+   "escena": "e28",
+   "texto": "Ryszard Kapushinski, la bautizó como la \"Guerra del Futbol\",",
+   "subtitulos": [
+    {
+     "texto": "Ryszard",
+     "resaltado": false,
+     "inicio": 100.42,
+     "fin": 101.33
+    },
+    {
+     "texto": "Kapushinski,",
+     "resaltado": false,
+     "inicio": 101.33,
+     "fin": 102.24
+    },
+    {
+     "texto": "la bautizó",
+     "resaltado": false,
+     "inicio": 102.24,
+     "fin": 102.72
+    },
+    {
+     "texto": "como",
+     "resaltado": false,
+     "inicio": 102.72,
+     "fin": 102.9
+    },
+    {
+     "texto": "la \"Guerra",
+     "resaltado": false,
+     "inicio": 102.9,
+     "fin": 103.46
+    },
+    {
+     "texto": "del Futbol\",",
+     "resaltado": false,
+     "inicio": 103.46,
+     "fin": 104.54
+    }
+   ],
+   "inicio": 100.37,
+   "fin": 104.54
+  },
+  {
+   "escena": "e29",
+   "texto": "y así se le quedó para la historia. Definitivamente,",
+   "subtitulos": [
+    {
+     "texto": "y así",
+     "resaltado": false,
+     "inicio": 104.54,
+     "fin": 104.74
+    },
+    {
+     "texto": "se le",
+     "resaltado": false,
+     "inicio": 104.74,
+     "fin": 105.0
+    },
+    {
+     "texto": "quedó",
+     "resaltado": false,
+     "inicio": 105.0,
+     "fin": 105.24
+    },
+    {
+     "texto": "para",
+     "resaltado": false,
+     "inicio": 105.24,
+     "fin": 105.38
+    },
+    {
+     "texto": "la historia.",
+     "resaltado": false,
+     "inicio": 105.38,
+     "fin": 105.84
+    },
+    {
+     "texto": "Definitivamente,",
+     "resaltado": false,
+     "inicio": 106.94,
+     "fin": 107.46
+    }
+   ],
+   "inicio": 104.49,
+   "fin": 107.46
+  },
+  {
+   "escena": "e30",
+   "texto": "hay gente que se toma muy a pecho lo de \"a muerte por los colores\".",
+   "subtitulos": [
+    {
+     "texto": "hay gente",
+     "resaltado": false,
+     "inicio": 108.0,
+     "fin": 108.36
+    },
+    {
+     "texto": "que se",
+     "resaltado": false,
+     "inicio": 108.36,
+     "fin": 108.62
+    },
+    {
+     "texto": "toma",
+     "resaltado": false,
+     "inicio": 108.62,
+     "fin": 108.86
+    },
+    {
+     "texto": "muy a",
+     "resaltado": false,
+     "inicio": 108.86,
+     "fin": 109.4
+    },
+    {
+     "texto": "pecho",
+     "resaltado": false,
+     "inicio": 109.4,
+     "fin": 109.7
+    },
+    {
+     "texto": "lo de",
+     "resaltado": false,
+     "inicio": 109.7,
+     "fin": 110.04
+    },
+    {
+     "texto": "\"a muerte",
+     "resaltado": false,
+     "inicio": 110.04,
+     "fin": 110.64
+    },
+    {
+     "texto": "por los",
+     "resaltado": false,
+     "inicio": 110.64,
+     "fin": 111.08
+    },
+    {
+     "texto": "colores\".",
+     "resaltado": false,
+     "inicio": 111.08,
+     "fin": 111.5
+    }
+   ],
+   "inicio": 107.95,
+   "fin": 111.5
+  },
+  {
+   "escena": "e31",
+   "texto": "Pásale este video a ese compa que...",
+   "subtitulos": [
+    {
+     "texto": "Pásale",
+     "resaltado": false,
+     "inicio": 112.28,
+     "fin": 112.7
+    },
+    {
+     "texto": "este",
+     "resaltado": false,
+     "inicio": 112.7,
+     "fin": 112.88
+    },
+    {
+     "texto": "video",
+     "resaltado": false,
+     "inicio": 112.88,
+     "fin": 113.12
+    },
+    {
+     "texto": "a ese",
+     "resaltado": false,
+     "inicio": 113.12,
+     "fin": 113.38
+    },
+    {
+     "texto": "compa",
+     "resaltado": false,
+     "inicio": 113.38,
+     "fin": 113.8
+    },
+    {
+     "texto": "que...",
+     "resaltado": false,
+     "inicio": 113.8,
+     "fin": 114.2
+    }
+   ],
+   "inicio": 112.23,
+   "fin": 114.2
+  }
+ ]
+}

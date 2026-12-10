@@ -1,0 +1,249 @@
+{
+  "id": "01e-balon-blanco-negro-v3",
+  "titulo": "Por qué el balón es blanco y negro (versión 3)",
+  "frases": [
+    {
+      "escena": "gancho",
+      "texto": "El balón de fut es blanco y negro por culpa de la tele de tu abuelito, wey. No mames.",
+      "resaltar": [
+        "blanco",
+        "negro",
+        "abuelito",
+        "mames"
+      ]
+    },
+    {
+      "escena": "bulbos",
+      "texto": "Sí, cabrón, esa caja de muerto de bulbos",
+      "resaltar": [
+        "cabrón",
+        "muerto",
+        "bulbos"
+      ]
+    },
+    {
+      "escena": "antena",
+      "texto": "a la que le tenías que poner un pinche gancho de ropa como antena para que agarrara señal.",
+      "resaltar": [
+        "gancho",
+        "antena",
+        "señal"
+      ]
+    },
+    {
+      "escena": "chisme",
+      "texto": "Agárrate, que ahí te va el chisme.",
+      "resaltar": [
+        "chisme"
+      ]
+    },
+    {
+      "escena": "cafes",
+      "texto": "Antes, los balones eran cafés, de puro cuero tieso y con unas agujetas bien culeras.",
+      "resaltar": [
+        "cafés",
+        "tieso",
+        "agujetas",
+        "culeras"
+      ]
+    },
+    {
+      "escena": "mentada",
+      "texto": "¡Una mentada de madre!",
+      "resaltar": [
+        "mentada",
+        "madre"
+      ]
+    },
+    {
+      "escena": "esponja",
+      "texto": "Si llovía, esa madre absorbía agua como esponja;",
+      "resaltar": [
+        "llovía",
+        "agua",
+        "esponja"
+      ]
+    },
+    {
+      "escena": "cabezazo",
+      "texto": "lo cabeceabas y quedabas viendo estrellitas, todo pendejo.",
+      "resaltar": [
+        "cabeceabas",
+        "estrellitas",
+        "pendejo"
+      ]
+    },
+    {
+      "escena": "mundial",
+      "texto": "Pero llega 1970, y se arma el Mundial aquí, en México. ¡A huevo!",
+      "resaltar": [
+        "1970",
+        "México",
+        "huevo"
+      ]
+    },
+    {
+      "escena": "colores",
+      "texto": "El primer Mundial transmitido en vivo y a todo color.",
+      "resaltar": [
+        "vivo",
+        "color"
+      ]
+    },
+    {
+      "escena": "varo",
+      "texto": "¿El pedo? Que en ese entonces casi nadie tenía varo",
+      "resaltar": [
+        "pedo",
+        "nadie",
+        "varo"
+      ]
+    },
+    {
+      "escena": "nadie",
+      "texto": "para comprarse una tele a color, no mames.",
+      "resaltar": [
+        "tele",
+        "color",
+        "mames"
+      ]
+    },
+    {
+      "escena": "gris",
+      "texto": "La banda lo veía en blanco y negro, y en esas pantallas todo era una plasta gris:",
+      "resaltar": [
+        "banda",
+        "plasta",
+        "gris"
+      ]
+    },
+    {
+      "escena": "grises",
+      "texto": "pasto gris, cabrones grises corriendo…",
+      "resaltar": [
+        "pasto",
+        "grises"
+      ]
+    },
+    {
+      "escena": "perdido",
+      "texto": "y un balón café que ni se distinguía, wey. ¡Qué pinche coraje!",
+      "resaltar": [
+        "balón",
+        "distinguía",
+        "coraje"
+      ]
+    },
+    {
+      "escena": "gol",
+      "texto": "El cronista gritaba \"¡Gooool!\"",
+      "resaltar": [
+        "cronista",
+        "Gooool"
+      ]
+    },
+    {
+      "escena": "sala",
+      "texto": "y tú en tu sala: \"¿Cuál gol, cabrón, si no se ve ni madres?\".",
+      "resaltar": [
+        "sala",
+        "cuál",
+        "madres"
+      ]
+    },
+    {
+      "escena": "adidas",
+      "texto": "Entonces Adidas se puso verga",
+      "resaltar": [
+        "Adidas",
+        "verga"
+      ]
+    },
+    {
+      "escena": "invento",
+      "texto": "y se aventó un diseño bien pasado de lanza: el Telstar.",
+      "resaltar": [
+        "diseño",
+        "lanza",
+        "Telstar"
+      ]
+    },
+    {
+      "escena": "telstar",
+      "texto": "Doce pentágonos negros y veinte hexágonos blancos.",
+      "resaltar": [
+        "doce",
+        "veinte"
+      ]
+    },
+    {
+      "escena": "parches",
+      "texto": "Treinta y dos gajos cosidos a mano para armar una esfera casi perfecta.",
+      "resaltar": [
+        "Treinta",
+        "esfera"
+      ]
+    },
+    {
+      "escena": "clarito",
+      "texto": "¿El resultado? En las teles viejitas por fin resaltaba el balón bien cabrón.",
+      "resaltar": [
+        "resultado",
+        "resaltaba",
+        "cabrón"
+      ]
+    },
+    {
+      "escena": "nombre",
+      "texto": "¿Y el nombrecito? Se lo fusilaron sin pena",
+      "resaltar": [
+        "nombrecito",
+        "fusilaron"
+      ]
+    },
+    {
+      "escena": "espacio",
+      "texto": "a un satélite espacial que mandaban para las transmisiones de tele,",
+      "resaltar": [
+        "satélite",
+        "espacial",
+        "tele"
+      ]
+    },
+    {
+      "escena": "satelite",
+      "texto": "porque el pinche aparato tenía paneles igualitos al balón.",
+      "resaltar": [
+        "paneles",
+        "igualitos"
+      ]
+    },
+    {
+      "escena": "raza",
+      "texto": "A la raza le mamó tanto el diseño que se volvió el estándar mundial.",
+      "resaltar": [
+        "raza",
+        "mamó",
+        "mundial"
+      ]
+    },
+    {
+      "escena": "dibujas",
+      "texto": "Por eso hoy, cuando un morrito dibuja un balón, le pone sus manchas negras de cajón.",
+      "resaltar": [
+        "morrito",
+        "manchas",
+        "cajón"
+      ]
+    },
+    {
+      "escena": "final",
+      "texto": "Así que la próxima vez que un mamador te pregunte por qué el balón es así, dile que...",
+      "resaltar": [
+        "mamador",
+        "pregunte",
+        "dile"
+      ]
+    }
+  ]
+}

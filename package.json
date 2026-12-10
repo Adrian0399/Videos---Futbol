@@ -1,0 +1,13 @@
+{
+  "name": "futbol-shorts",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "estudio": "remotion studio src/index.ts" },
+  "dependencies": {
+    "@remotion/cli": "4.0.507",
+    "remotion": "4.0.507",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": { "@types/react": "18.3.31", "typescript": "5.9.3" }
+}

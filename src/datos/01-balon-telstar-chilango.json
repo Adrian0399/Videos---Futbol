@@ -1,0 +1,593 @@
+{
+ "id": "01-balon-telstar-chilango",
+ "titulo": "¿Por qué el pinche balón tiene manchas negras?",
+ "duracion": 45.528,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "¿Neta nunca te has preguntado por qué el pinche balón tiene manchas negras, wey?",
+   "subtitulos": [
+    {
+     "texto": "¿Neta",
+     "resaltado": false,
+     "inicio": 0.0,
+     "fin": 0.26
+    },
+    {
+     "texto": "nunca",
+     "resaltado": false,
+     "inicio": 0.26,
+     "fin": 0.56
+    },
+    {
+     "texto": "te has",
+     "resaltado": false,
+     "inicio": 0.56,
+     "fin": 0.94
+    },
+    {
+     "texto": "preguntado",
+     "resaltado": false,
+     "inicio": 0.94,
+     "fin": 1.44
+    },
+    {
+     "texto": "por qué",
+     "resaltado": false,
+     "inicio": 1.44,
+     "fin": 1.82
+    },
+    {
+     "texto": "el pinche",
+     "resaltado": true,
+     "inicio": 1.82,
+     "fin": 2.5
+    },
+    {
+     "texto": "balón",
+     "resaltado": false,
+     "inicio": 2.5,
+     "fin": 2.84
+    },
+    {
+     "texto": "tiene",
+     "resaltado": false,
+     "inicio": 2.84,
+     "fin": 3.04
+    },
+    {
+     "texto": "manchas",
+     "resaltado": true,
+     "inicio": 3.04,
+     "fin": 3.38
+    },
+    {
+     "texto": "negras,",
+     "resaltado": true,
+     "inicio": 3.38,
+     "fin": 4.0
+    },
+    {
+     "texto": "wey?",
+     "resaltado": true,
+     "inicio": 4.0,
+     "fin": 4.18
+    }
+   ],
+   "inicio": 0.0,
+   "fin": 4.18
+  },
+  {
+   "escena": "mexico",
+   "texto": "Todo empezó en el Mundial de México, en 1970. Sí, aquí mero, carnal.",
+   "subtitulos": [
+    {
+     "texto": "Todo",
+     "resaltado": false,
+     "inicio": 4.68,
+     "fin": 4.88
+    },
+    {
+     "texto": "empezó",
+     "resaltado": false,
+     "inicio": 4.88,
+     "fin": 5.3
+    },
+    {
+     "texto": "en el",
+     "resaltado": false,
+     "inicio": 5.3,
+     "fin": 5.46
+    },
+    {
+     "texto": "Mundial",
+     "resaltado": false,
+     "inicio": 5.46,
+     "fin": 5.72
+    },
+    {
+     "texto": "de México,",
+     "resaltado": true,
+     "inicio": 5.72,
+     "fin": 6.5
+    },
+    {
+     "texto": "en 1970.",
+     "resaltado": true,
+     "inicio": 6.5,
+     "fin": 7.36
+    },
+    {
+     "texto": "Sí,",
+     "resaltado": false,
+     "inicio": 8.32,
+     "fin": 8.56
+    },
+    {
+     "texto": "aquí",
+     "resaltado": false,
+     "inicio": 8.98,
+     "fin": 9.34
+    },
+    {
+     "texto": "mero,",
+     "resaltado": true,
+     "inicio": 9.34,
+     "fin": 9.78
+    },
+    {
+     "texto": "carnal.",
+     "resaltado": false,
+     "inicio": 9.78,
+     "fin": 10.02
+    }
+   ],
+   "inicio": 4.63,
+   "fin": 10.02
+  },
+  {
+   "escena": "tele",
+   "texto": "La raza lo veía en teles en blanco y negro, bien jodidas, con antena de gancho.",
+   "subtitulos": [
+    {
+     "texto": "La raza",
+     "resaltado": false,
+     "inicio": 10.64,
+     "fin": 11.02
+    },
+    {
+     "texto": "lo veía",
+     "resaltado": false,
+     "inicio": 11.02,
+     "fin": 11.36
+    },
+    {
+     "texto": "en teles",
+     "resaltado": false,
+     "inicio": 11.36,
+     "fin": 11.68
+    },
+    {
+     "texto": "en blanco",
+     "resaltado": true,
+     "inicio": 11.68,
+     "fin": 12.24
+    },
+    {
+     "texto": "y negro,",
+     "resaltado": true,
+     "inicio": 12.24,
+     "fin": 12.82
+    },
+    {
+     "texto": "bien",
+     "resaltado": false,
+     "inicio": 12.82,
+     "fin": 13.1
+    },
+    {
+     "texto": "jodidas,",
+     "resaltado": true,
+     "inicio": 13.1,
+     "fin": 13.88
+    },
+    {
+     "texto": "con antena",
+     "resaltado": false,
+     "inicio": 13.88,
+     "fin": 14.28
+    },
+    {
+     "texto": "de gancho.",
+     "resaltado": true,
+     "inicio": 14.28,
+     "fin": 14.8
+    }
+   ],
+   "inicio": 10.59,
+   "fin": 14.8
+  },
+  {
+   "escena": "perdido",
+   "texto": "Y un balón de un solo color se perdía en la pantalla. Ni Dios lo encontraba.",
+   "subtitulos": [
+    {
+     "texto": "Y un",
+     "resaltado": false,
+     "inicio": 15.22,
+     "fin": 15.54
+    },
+    {
+     "texto": "balón",
+     "resaltado": false,
+     "inicio": 15.54,
+     "fin": 15.8
+    },
+    {
+     "texto": "de un",
+     "resaltado": false,
+     "inicio": 15.8,
+     "fin": 16.16
+    },
+    {
+     "texto": "solo",
+     "resaltado": false,
+     "inicio": 16.16,
+     "fin": 16.38
+    },
+    {
+     "texto": "color",
+     "resaltado": false,
+     "inicio": 16.38,
+     "fin": 16.72
+    },
+    {
+     "texto": "se perdía",
+     "resaltado": true,
+     "inicio": 16.72,
+     "fin": 17.4
+    },
+    {
+     "texto": "en la",
+     "resaltado": false,
+     "inicio": 17.4,
+     "fin": 17.58
+    },
+    {
+     "texto": "pantalla.",
+     "resaltado": false,
+     "inicio": 17.58,
+     "fin": 17.98
+    },
+    {
+     "texto": "Ni Dios",
+     "resaltado": true,
+     "inicio": 18.36,
+     "fin": 18.88
+    },
+    {
+     "texto": "lo encontraba.",
+     "resaltado": false,
+     "inicio": 18.88,
+     "fin": 19.58
+    }
+   ],
+   "inicio": 15.17,
+   "fin": 19.58
+  },
+  {
+   "escena": "telstar",
+   "texto": "Entonces se aventaron un invento bien chingón: el Telstar. Doce pentágonos negros y veinte hexágonos blancos.",
+   "subtitulos": [
+    {
+     "texto": "Entonces",
+     "resaltado": false,
+     "inicio": 20.08,
+     "fin": 20.54
+    },
+    {
+     "texto": "se aventaron",
+     "resaltado": false,
+     "inicio": 20.54,
+     "fin": 21.14
+    },
+    {
+     "texto": "un invento",
+     "resaltado": false,
+     "inicio": 21.14,
+     "fin": 21.76
+    },
+    {
+     "texto": "bien",
+     "resaltado": false,
+     "inicio": 21.76,
+     "fin": 22.14
+    },
+    {
+     "texto": "chingón:",
+     "resaltado": true,
+     "inicio": 22.14,
+     "fin": 22.6
+    },
+    {
+     "texto": "el Telstar.",
+     "resaltado": true,
+     "inicio": 23.12,
+     "fin": 23.82
+    },
+    {
+     "texto": "Doce",
+     "resaltado": true,
+     "inicio": 24.46,
+     "fin": 24.84
+    },
+    {
+     "texto": "pentágonos",
+     "resaltado": false,
+     "inicio": 24.84,
+     "fin": 25.44
+    },
+    {
+     "texto": "negros",
+     "resaltado": false,
+     "inicio": 25.44,
+     "fin": 25.88
+    },
+    {
+     "texto": "y veinte",
+     "resaltado": true,
+     "inicio": 25.88,
+     "fin": 26.4
+    },
+    {
+     "texto": "hexágonos",
+     "resaltado": false,
+     "inicio": 26.4,
+     "fin": 26.92
+    },
+    {
+     "texto": "blancos.",
+     "resaltado": false,
+     "inicio": 26.92,
+     "fin": 27.38
+    }
+   ],
+   "inicio": 20.03,
+   "fin": 27.38
+  },
+  {
+   "escena": "piezas",
+   "texto": "Treinta y dos piezas cosidas que forman casi una esfera perfecta. Chale, puro arte.",
+   "subtitulos": [
+    {
+     "texto": "Treinta",
+     "resaltado": true,
+     "inicio": 27.38,
+     "fin": 27.653
+    },
+    {
+     "texto": "y dos",
+     "resaltado": true,
+     "inicio": 27.653,
+     "fin": 28.2
+    },
+    {
+     "texto": "piezas",
+     "resaltado": false,
+     "inicio": 28.2,
+     "fin": 28.88
+    },
+    {
+     "texto": "cosidas",
+     "resaltado": false,
+     "inicio": 28.88,
+     "fin": 29.34
+    },
+    {
+     "texto": "que forman",
+     "resaltado": false,
+     "inicio": 29.34,
+     "fin": 29.88
+    },
+    {
+     "texto": "casi",
+     "resaltado": false,
+     "inicio": 29.88,
+     "fin": 30.22
+    },
+    {
+     "texto": "una esfera",
+     "resaltado": true,
+     "inicio": 30.22,
+     "fin": 30.74
+    },
+    {
+     "texto": "perfecta.",
+     "resaltado": false,
+     "inicio": 30.74,
+     "fin": 31.7
+    },
+    {
+     "texto": "Chale,",
+     "resaltado": true,
+     "inicio": 31.7,
+     "fin": 32.22
+    },
+    {
+     "texto": "puro",
+     "resaltado": false,
+     "inicio": 32.66,
+     "fin": 32.96
+    },
+    {
+     "texto": "arte.",
+     "resaltado": false,
+     "inicio": 32.96,
+     "fin": 33.3
+    }
+   ],
+   "inicio": 27.33,
+   "fin": 33.3
+  },
+  {
+   "escena": "satelite",
+   "texto": "¿Y el nombre? Se lo volaron del satélite Telstar, porque estaban igualitos, cabrón.",
+   "subtitulos": [
+    {
+     "texto": "¿Y el",
+     "resaltado": false,
+     "inicio": 33.92,
+     "fin": 34.1
+    },
+    {
+     "texto": "nombre?",
+     "resaltado": false,
+     "inicio": 34.1,
+     "fin": 34.32
+    },
+    {
+     "texto": "Se lo",
+     "resaltado": false,
+     "inicio": 34.84,
+     "fin": 35.12
+    },
+    {
+     "texto": "volaron",
+     "resaltado": false,
+     "inicio": 35.12,
+     "fin": 35.46
+    },
+    {
+     "texto": "del satélite",
+     "resaltado": true,
+     "inicio": 35.46,
+     "fin": 36.1
+    },
+    {
+     "texto": "Telstar,",
+     "resaltado": false,
+     "inicio": 36.1,
+     "fin": 36.88
+    },
+    {
+     "texto": "porque",
+     "resaltado": false,
+     "inicio": 36.88,
+     "fin": 37.1
+    },
+    {
+     "texto": "estaban",
+     "resaltado": false,
+     "inicio": 37.1,
+     "fin": 37.38
+    },
+    {
+     "texto": "igualitos,",
+     "resaltado": true,
+     "inicio": 37.38,
+     "fin": 38.4
+    },
+    {
+     "texto": "cabrón.",
+     "resaltado": true,
+     "inicio": 38.4,
+     "fin": 38.74
+    }
+   ],
+   "inicio": 33.87,
+   "fin": 38.74
+  },
+  {
+   "escena": "final",
+   "texto": "Por eso, cuando dibujas un balón, lo pintas así. Y ya no vas a quedar como menso cuando un compa te diga:",
+   "subtitulos": [
+    {
+     "texto": "Por eso,",
+     "resaltado": false,
+     "inicio": 39.1,
+     "fin": 39.82
+    },
+    {
+     "texto": "cuando",
+     "resaltado": false,
+     "inicio": 39.82,
+     "fin": 39.96
+    },
+    {
+     "texto": "dibujas",
+     "resaltado": false,
+     "inicio": 39.96,
+     "fin": 40.44
+    },
+    {
+     "texto": "un balón,",
+     "resaltado": false,
+     "inicio": 40.44,
+     "fin": 41.18
+    },
+    {
+     "texto": "lo pintas",
+     "resaltado": false,
+     "inicio": 41.18,
+     "fin": 41.68
+    },
+    {
+     "texto": "así.",
+     "resaltado": true,
+     "inicio": 41.68,
+     "fin": 41.92
+    },
+    {
+     "texto": "Y ya",
+     "resaltado": false,
+     "inicio": 42.6,
+     "fin": 42.82
+    },
+    {
+     "texto": "no vas",
+     "resaltado": false,
+     "inicio": 42.82,
+     "fin": 43.06
+    },
+    {
+     "texto": "a quedar",
+     "resaltado": false,
+     "inicio": 43.06,
+     "fin": 43.34
+    },
+    {
+     "texto": "como",
+     "resaltado": false,
+     "inicio": 43.34,
+     "fin": 43.6
+    },
+    {
+     "texto": "menso",
+     "resaltado": true,
+     "inicio": 43.6,
+     "fin": 44.1
+    },
+    {
+     "texto": "cuando",
+     "resaltado": false,
+     "inicio": 44.1,
+     "fin": 44.34
+    },
+    {
+     "texto": "un compa",
+     "resaltado": true,
+     "inicio": 44.34,
+     "fin": 44.88
+    },
+    {
+     "texto": "te diga:",
+     "resaltado": false,
+     "inicio": 44.88,
+     "fin": 45.34
+    }
+   ],
+   "inicio": 39.05,
+   "fin": 45.34
+  }
+ ]
+}

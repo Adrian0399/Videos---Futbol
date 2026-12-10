@@ -1,0 +1,419 @@
+{
+ "id": "01-balon-telstar",
+ "titulo": "¿Por qué el balón tiene manchas negras?",
+ "duracion": 35.207,
+ "frases": [
+  {
+   "escena": "gancho",
+   "texto": "¿Por qué el balón de fútbol clásico tiene manchas negras?",
+   "inicio": 0.28,
+   "fin": 3.773,
+   "subtitulos": [
+    {
+     "texto": "¿Por qué",
+     "resaltado": false,
+     "inicio": 0.28,
+     "fin": 0.746
+    },
+    {
+     "texto": "el balón",
+     "resaltado": false,
+     "inicio": 0.746,
+     "fin": 1.27
+    },
+    {
+     "texto": "de fútbol",
+     "resaltado": false,
+     "inicio": 1.27,
+     "fin": 1.852
+    },
+    {
+     "texto": "clásico",
+     "resaltado": false,
+     "inicio": 1.852,
+     "fin": 2.376
+    },
+    {
+     "texto": "tiene",
+     "resaltado": false,
+     "inicio": 2.376,
+     "fin": 2.783
+    },
+    {
+     "texto": "manchas",
+     "resaltado": true,
+     "inicio": 2.783,
+     "fin": 3.307
+    },
+    {
+     "texto": "negras?",
+     "resaltado": true,
+     "inicio": 3.307,
+     "fin": 3.773
+    }
+   ]
+  },
+  {
+   "escena": "mexico",
+   "texto": "Todo empezó en el Mundial de México, en 1970.",
+   "inicio": 4.053,
+   "fin": 7.919,
+   "subtitulos": [
+    {
+     "texto": "Todo",
+     "resaltado": false,
+     "inicio": 4.053,
+     "fin": 4.546
+    },
+    {
+     "texto": "empezó",
+     "resaltado": false,
+     "inicio": 4.546,
+     "fin": 5.204
+    },
+    {
+     "texto": "en el",
+     "resaltado": false,
+     "inicio": 5.204,
+     "fin": 5.698
+    },
+    {
+     "texto": "Mundial",
+     "resaltado": false,
+     "inicio": 5.698,
+     "fin": 6.438
+    },
+    {
+     "texto": "de México,",
+     "resaltado": true,
+     "inicio": 6.438,
+     "fin": 7.261
+    },
+    {
+     "texto": "en 1970.",
+     "resaltado": true,
+     "inicio": 7.261,
+     "fin": 7.919
+    }
+   ]
+  },
+  {
+   "escena": "tele",
+   "texto": "La mayoría de la gente lo veía en televisores en blanco y negro.",
+   "inicio": 8.199,
+   "fin": 12.086,
+   "subtitulos": [
+    {
+     "texto": "La mayoría",
+     "resaltado": false,
+     "inicio": 8.199,
+     "fin": 8.857
+    },
+    {
+     "texto": "de la",
+     "resaltado": false,
+     "inicio": 8.857,
+     "fin": 9.216
+    },
+    {
+     "texto": "gente",
+     "resaltado": false,
+     "inicio": 9.216,
+     "fin": 9.634
+    },
+    {
+     "texto": "lo veía",
+     "resaltado": false,
+     "inicio": 9.634,
+     "fin": 10.113
+    },
+    {
+     "texto": "en televisores",
+     "resaltado": false,
+     "inicio": 10.113,
+     "fin": 11.01
+    },
+    {
+     "texto": "en blanco",
+     "resaltado": true,
+     "inicio": 11.01,
+     "fin": 11.608
+    },
+    {
+     "texto": "y negro.",
+     "resaltado": true,
+     "inicio": 11.608,
+     "fin": 12.086
+    }
+   ]
+  },
+  {
+   "escena": "perdido",
+   "texto": "Y un balón de un solo color se perdía en la pantalla.",
+   "inicio": 12.366,
+   "fin": 15.488,
+   "subtitulos": [
+    {
+     "texto": "Y un",
+     "resaltado": false,
+     "inicio": 12.366,
+     "fin": 12.64
+    },
+    {
+     "texto": "balón",
+     "resaltado": false,
+     "inicio": 12.64,
+     "fin": 13.023
+    },
+    {
+     "texto": "de un",
+     "resaltado": false,
+     "inicio": 13.023,
+     "fin": 13.352
+    },
+    {
+     "texto": "solo",
+     "resaltado": false,
+     "inicio": 13.352,
+     "fin": 13.681
+    },
+    {
+     "texto": "color",
+     "resaltado": false,
+     "inicio": 13.681,
+     "fin": 14.064
+    },
+    {
+     "texto": "se perdía",
+     "resaltado": true,
+     "inicio": 14.064,
+     "fin": 14.612
+    },
+    {
+     "texto": "en la",
+     "resaltado": false,
+     "inicio": 14.612,
+     "fin": 14.94
+    },
+    {
+     "texto": "pantalla.",
+     "resaltado": false,
+     "inicio": 14.94,
+     "fin": 15.488
+    }
+   ]
+  },
+  {
+   "escena": "telstar",
+   "texto": "Así nació el Telstar: doce pentágonos negros y veinte hexágonos blancos.",
+   "inicio": 15.768,
+   "fin": 20.562,
+   "subtitulos": [
+    {
+     "texto": "Así nació",
+     "resaltado": false,
+     "inicio": 15.768,
+     "fin": 16.399
+    },
+    {
+     "texto": "el Telstar:",
+     "resaltado": true,
+     "inicio": 16.399,
+     "fin": 17.092
+    },
+    {
+     "texto": "doce",
+     "resaltado": true,
+     "inicio": 17.092,
+     "fin": 17.471
+    },
+    {
+     "texto": "pentágonos",
+     "resaltado": false,
+     "inicio": 17.471,
+     "fin": 18.228
+    },
+    {
+     "texto": "negros",
+     "resaltado": false,
+     "inicio": 18.228,
+     "fin": 18.732
+    },
+    {
+     "texto": "y veinte",
+     "resaltado": true,
+     "inicio": 18.732,
+     "fin": 19.3
+    },
+    {
+     "texto": "hexágonos",
+     "resaltado": false,
+     "inicio": 19.3,
+     "fin": 19.994
+    },
+    {
+     "texto": "blancos.",
+     "resaltado": false,
+     "inicio": 19.994,
+     "fin": 20.562
+    }
+   ]
+  },
+  {
+   "escena": "piezas",
+   "texto": "Treinta y dos piezas cosidas que forman casi una esfera perfecta.",
+   "inicio": 20.842,
+   "fin": 24.895,
+   "subtitulos": [
+    {
+     "texto": "Treinta",
+     "resaltado": true,
+     "inicio": 20.842,
+     "fin": 21.363
+    },
+    {
+     "texto": "y dos",
+     "resaltado": true,
+     "inicio": 21.363,
+     "fin": 21.71
+    },
+    {
+     "texto": "piezas",
+     "resaltado": false,
+     "inicio": 21.71,
+     "fin": 22.173
+    },
+    {
+     "texto": "cosidas",
+     "resaltado": false,
+     "inicio": 22.173,
+     "fin": 22.694
+    },
+    {
+     "texto": "que forman",
+     "resaltado": false,
+     "inicio": 22.694,
+     "fin": 23.331
+    },
+    {
+     "texto": "casi",
+     "resaltado": false,
+     "inicio": 23.331,
+     "fin": 23.679
+    },
+    {
+     "texto": "una esfera",
+     "resaltado": true,
+     "inicio": 23.679,
+     "fin": 24.316
+    },
+    {
+     "texto": "perfecta.",
+     "resaltado": false,
+     "inicio": 24.316,
+     "fin": 24.895
+    }
+   ]
+  },
+  {
+   "escena": "satelite",
+   "texto": "Su nombre viene del satélite Telstar, al que se parecía muchísimo.",
+   "inicio": 25.175,
+   "fin": 29.492,
+   "subtitulos": [
+    {
+     "texto": "Su nombre",
+     "resaltado": false,
+     "inicio": 25.175,
+     "fin": 25.81
+    },
+    {
+     "texto": "viene",
+     "resaltado": false,
+     "inicio": 25.81,
+     "fin": 26.254
+    },
+    {
+     "texto": "del satélite",
+     "resaltado": true,
+     "inicio": 26.254,
+     "fin": 27.079
+    },
+    {
+     "texto": "Telstar,",
+     "resaltado": false,
+     "inicio": 27.079,
+     "fin": 27.651
+    },
+    {
+     "texto": "al que",
+     "resaltado": false,
+     "inicio": 27.651,
+     "fin": 28.095
+    },
+    {
+     "texto": "se parecía",
+     "resaltado": false,
+     "inicio": 28.095,
+     "fin": 28.794
+    },
+    {
+     "texto": "muchísimo.",
+     "resaltado": false,
+     "inicio": 28.794,
+     "fin": 29.492
+    }
+   ]
+  },
+  {
+   "escena": "final",
+   "texto": "Por eso, cuando dibujas un balón, todavía lo pintas así.",
+   "inicio": 29.772,
+   "fin": 33.727,
+   "subtitulos": [
+    {
+     "texto": "Por eso,",
+     "resaltado": false,
+     "inicio": 29.772,
+     "fin": 30.318
+    },
+    {
+     "texto": "cuando",
+     "resaltado": false,
+     "inicio": 30.318,
+     "fin": 30.863
+    },
+    {
+     "texto": "dibujas",
+     "resaltado": false,
+     "inicio": 30.863,
+     "fin": 31.477
+    },
+    {
+     "texto": "un balón,",
+     "resaltado": false,
+     "inicio": 31.477,
+     "fin": 32.091
+    },
+    {
+     "texto": "todavía",
+     "resaltado": false,
+     "inicio": 32.091,
+     "fin": 32.705
+    },
+    {
+     "texto": "lo pintas",
+     "resaltado": false,
+     "inicio": 32.705,
+     "fin": 33.386
+    },
+    {
+     "texto": "así.",
+     "resaltado": true,
+     "inicio": 33.386,
+     "fin": 33.727
+    }
+   ]
+  }
+ ]
+}

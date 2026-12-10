@@ -1,0 +1,1215 @@
+{
+ "id": "07b-copa-robada-v3",
+ "titulo": "La Copa del Mundo que se chingaron",
+ "duracion": 90.481,
+ "frases": [
+  {
+   "escena": "e01",
+   "texto": "Brasil se ganó la Copa del Mundo para siempre…",
+   "subtitulos": [
+    {
+     "texto": "Brasil",
+     "resaltado": false,
+     "inicio": 0.0,
+     "fin": 0.38
+    },
+    {
+     "texto": "se ganó",
+     "resaltado": false,
+     "inicio": 0.38,
+     "fin": 0.82
+    },
+    {
+     "texto": "la Copa",
+     "resaltado": false,
+     "inicio": 0.82,
+     "fin": 1.24
+    },
+    {
+     "texto": "del Mundo",
+     "resaltado": false,
+     "inicio": 1.24,
+     "fin": 1.66
+    },
+    {
+     "texto": "para",
+     "resaltado": false,
+     "inicio": 1.66,
+     "fin": 1.96
+    },
+    {
+     "texto": "siempre…",
+     "resaltado": false,
+     "inicio": 1.96,
+     "fin": 2.5
+    }
+   ],
+   "inicio": 0.0,
+   "fin": 2.5
+  },
+  {
+   "escena": "e02",
+   "texto": "y unos pinches rateros se la chingaron, wey. Neta.",
+   "subtitulos": [
+    {
+     "texto": "y unos",
+     "resaltado": false,
+     "inicio": 3.12,
+     "fin": 3.42
+    },
+    {
+     "texto": "pinches",
+     "resaltado": false,
+     "inicio": 3.42,
+     "fin": 4.04
+    },
+    {
+     "texto": "rateros",
+     "resaltado": false,
+     "inicio": 4.04,
+     "fin": 4.62
+    },
+    {
+     "texto": "se la",
+     "resaltado": false,
+     "inicio": 4.62,
+     "fin": 4.8
+    },
+    {
+     "texto": "chingaron,",
+     "resaltado": false,
+     "inicio": 4.8,
+     "fin": 5.6
+    },
+    {
+     "texto": "wey.",
+     "resaltado": false,
+     "inicio": 5.6,
+     "fin": 6.14
+    },
+    {
+     "texto": "Neta.",
+     "resaltado": false,
+     "inicio": 6.14,
+     "fin": 6.58
+    }
+   ],
+   "inicio": 3.07,
+   "fin": 6.58
+  },
+  {
+   "escena": "e03",
+   "texto": "Antes la regla era muy clara:",
+   "subtitulos": [
+    {
+     "texto": "Antes",
+     "resaltado": false,
+     "inicio": 7.26,
+     "fin": 7.58
+    },
+    {
+     "texto": "la regla",
+     "resaltado": false,
+     "inicio": 7.58,
+     "fin": 8.06
+    },
+    {
+     "texto": "era muy",
+     "resaltado": false,
+     "inicio": 8.06,
+     "fin": 8.5
+    },
+    {
+     "texto": "clara:",
+     "resaltado": false,
+     "inicio": 8.5,
+     "fin": 8.84
+    }
+   ],
+   "inicio": 7.21,
+   "fin": 8.84
+  },
+  {
+   "escena": "e04",
+   "texto": "el país que ganara tres Mundiales se quedaba con la copa Jules Rimet de por vida.",
+   "subtitulos": [
+    {
+     "texto": "el país",
+     "resaltado": false,
+     "inicio": 9.32,
+     "fin": 9.72
+    },
+    {
+     "texto": "que ganara",
+     "resaltado": false,
+     "inicio": 9.72,
+     "fin": 10.24
+    },
+    {
+     "texto": "tres",
+     "resaltado": false,
+     "inicio": 10.24,
+     "fin": 10.52
+    },
+    {
+     "texto": "Mundiales",
+     "resaltado": false,
+     "inicio": 10.52,
+     "fin": 11.14
+    },
+    {
+     "texto": "se quedaba",
+     "resaltado": false,
+     "inicio": 11.14,
+     "fin": 11.68
+    },
+    {
+     "texto": "con la",
+     "resaltado": false,
+     "inicio": 11.68,
+     "fin": 12.0
+    },
+    {
+     "texto": "copa",
+     "resaltado": false,
+     "inicio": 12.0,
+     "fin": 12.28
+    },
+    {
+     "texto": "Jules",
+     "resaltado": false,
+     "inicio": 12.28,
+     "fin": 12.52
+    },
+    {
+     "texto": "Rimet",
+     "resaltado": false,
+     "inicio": 12.52,
+     "fin": 12.84
+    },
+    {
+     "texto": "de por",
+     "resaltado": false,
+     "inicio": 12.84,
+     "fin": 13.4
+    },
+    {
+     "texto": "vida.",
+     "resaltado": false,
+     "inicio": 13.4,
+     "fin": 13.74
+    }
+   ],
+   "inicio": 9.27,
+   "fin": 13.74
+  },
+  {
+   "escena": "e05",
+   "texto": "Y en México 70,",
+   "subtitulos": [
+    {
+     "texto": "Y en",
+     "resaltado": false,
+     "inicio": 14.26,
+     "fin": 14.48
+    },
+    {
+     "texto": "México",
+     "resaltado": false,
+     "inicio": 14.48,
+     "fin": 14.7
+    },
+    {
+     "texto": "70,",
+     "resaltado": false,
+     "inicio": 14.7,
+     "fin": 15.58
+    }
+   ],
+   "inicio": 14.21,
+   "fin": 15.58
+  },
+  {
+   "escena": "e06",
+   "texto": "el Brasil de Pelé le gana cuatro a uno a Italia en el Azteca y levanta su tercer título.",
+   "subtitulos": [
+    {
+     "texto": "el Brasil",
+     "resaltado": false,
+     "inicio": 15.58,
+     "fin": 15.96
+    },
+    {
+     "texto": "de Pelé",
+     "resaltado": false,
+     "inicio": 15.96,
+     "fin": 16.44
+    },
+    {
+     "texto": "le gana",
+     "resaltado": false,
+     "inicio": 16.44,
+     "fin": 16.76
+    },
+    {
+     "texto": "cuatro",
+     "resaltado": false,
+     "inicio": 16.76,
+     "fin": 17.2
+    },
+    {
+     "texto": "a uno",
+     "resaltado": false,
+     "inicio": 17.2,
+     "fin": 17.56
+    },
+    {
+     "texto": "a Italia",
+     "resaltado": false,
+     "inicio": 17.56,
+     "fin": 17.96
+    },
+    {
+     "texto": "en el",
+     "resaltado": false,
+     "inicio": 17.96,
+     "fin": 18.22
+    },
+    {
+     "texto": "Azteca",
+     "resaltado": false,
+     "inicio": 18.22,
+     "fin": 18.58
+    },
+    {
+     "texto": "y levanta",
+     "resaltado": false,
+     "inicio": 18.58,
+     "fin": 19.26
+    },
+    {
+     "texto": "su tercer",
+     "resaltado": false,
+     "inicio": 19.26,
+     "fin": 19.72
+    },
+    {
+     "texto": "título.",
+     "resaltado": false,
+     "inicio": 19.72,
+     "fin": 20.2
+    }
+   ],
+   "inicio": 15.53,
+   "fin": 20.2
+  },
+  {
+   "escena": "e07",
+   "texto": "La copa ya era suya.",
+   "subtitulos": [
+    {
+     "texto": "La copa",
+     "resaltado": false,
+     "inicio": 20.84,
+     "fin": 21.36
+    },
+    {
+     "texto": "ya era",
+     "resaltado": false,
+     "inicio": 21.36,
+     "fin": 21.82
+    },
+    {
+     "texto": "suya.",
+     "resaltado": false,
+     "inicio": 21.82,
+     "fin": 22.2
+    }
+   ],
+   "inicio": 20.79,
+   "fin": 22.2
+  },
+  {
+   "escena": "e08",
+   "texto": "Se la llevan a Río de Janeiro y la meten en una vitrina con vidrio antibalas por delante.",
+   "subtitulos": [
+    {
+     "texto": "Se la",
+     "resaltado": false,
+     "inicio": 22.74,
+     "fin": 22.98
+    },
+    {
+     "texto": "llevan",
+     "resaltado": false,
+     "inicio": 22.98,
+     "fin": 23.2
+    },
+    {
+     "texto": "a Río",
+     "resaltado": false,
+     "inicio": 23.2,
+     "fin": 23.5
+    },
+    {
+     "texto": "de Janeiro",
+     "resaltado": false,
+     "inicio": 23.5,
+     "fin": 23.94
+    },
+    {
+     "texto": "y la",
+     "resaltado": false,
+     "inicio": 23.94,
+     "fin": 24.36
+    },
+    {
+     "texto": "meten",
+     "resaltado": false,
+     "inicio": 24.36,
+     "fin": 24.64
+    },
+    {
+     "texto": "en una",
+     "resaltado": false,
+     "inicio": 24.64,
+     "fin": 24.94
+    },
+    {
+     "texto": "vitrina",
+     "resaltado": false,
+     "inicio": 24.94,
+     "fin": 25.34
+    },
+    {
+     "texto": "con vidrio",
+     "resaltado": false,
+     "inicio": 25.34,
+     "fin": 25.9
+    },
+    {
+     "texto": "antibalas",
+     "resaltado": false,
+     "inicio": 25.9,
+     "fin": 26.44
+    },
+    {
+     "texto": "por delante.",
+     "resaltado": false,
+     "inicio": 26.44,
+     "fin": 27.04
+    }
+   ],
+   "inicio": 22.69,
+   "fin": 27.04
+  },
+  {
+   "escena": "e09",
+   "texto": "Bien protegida por el frente, ¿no? El problema fue que por detrás,",
+   "subtitulos": [
+    {
+     "texto": "Bien",
+     "resaltado": false,
+     "inicio": 27.04,
+     "fin": 27.78
+    },
+    {
+     "texto": "protegida",
+     "resaltado": false,
+     "inicio": 27.78,
+     "fin": 28.26
+    },
+    {
+     "texto": "por el",
+     "resaltado": false,
+     "inicio": 28.26,
+     "fin": 28.58
+    },
+    {
+     "texto": "frente,",
+     "resaltado": false,
+     "inicio": 28.58,
+     "fin": 29.0
+    },
+    {
+     "texto": "¿no?",
+     "resaltado": false,
+     "inicio": 29.0,
+     "fin": 29.08
+    },
+    {
+     "texto": "El problema",
+     "resaltado": false,
+     "inicio": 30.28,
+     "fin": 31.24
+    },
+    {
+     "texto": "fue que",
+     "resaltado": false,
+     "inicio": 31.24,
+     "fin": 31.78
+    },
+    {
+     "texto": "por detrás,",
+     "resaltado": false,
+     "inicio": 31.78,
+     "fin": 32.48
+    }
+   ],
+   "inicio": 26.99,
+   "fin": 32.48
+  },
+  {
+   "escena": "e10",
+   "texto": "la vitrina era de pura madera corriente.",
+   "subtitulos": [
+    {
+     "texto": "la vitrina",
+     "resaltado": false,
+     "inicio": 32.48,
+     "fin": 33.4
+    },
+    {
+     "texto": "era de",
+     "resaltado": false,
+     "inicio": 33.4,
+     "fin": 33.76
+    },
+    {
+     "texto": "pura",
+     "resaltado": false,
+     "inicio": 33.76,
+     "fin": 34.1
+    },
+    {
+     "texto": "madera",
+     "resaltado": false,
+     "inicio": 34.1,
+     "fin": 34.4
+    },
+    {
+     "texto": "corriente.",
+     "resaltado": false,
+     "inicio": 34.4,
+     "fin": 34.96
+    }
+   ],
+   "inicio": 32.43,
+   "fin": 34.96
+  },
+  {
+   "escena": "e11",
+   "texto": "Un descuido enorme. Diciembre de 1983. Llegan unos ladrones de noche,",
+   "subtitulos": [
+    {
+     "texto": "Un descuido",
+     "resaltado": false,
+     "inicio": 35.48,
+     "fin": 36.06
+    },
+    {
+     "texto": "enorme.",
+     "resaltado": false,
+     "inicio": 36.06,
+     "fin": 36.6
+    },
+    {
+     "texto": "Diciembre",
+     "resaltado": false,
+     "inicio": 37.38,
+     "fin": 37.96
+    },
+    {
+     "texto": "de 1983.",
+     "resaltado": false,
+     "inicio": 37.96,
+     "fin": 39.24
+    },
+    {
+     "texto": "Llegan",
+     "resaltado": false,
+     "inicio": 40.02,
+     "fin": 40.48
+    },
+    {
+     "texto": "unos",
+     "resaltado": false,
+     "inicio": 40.48,
+     "fin": 40.72
+    },
+    {
+     "texto": "ladrones",
+     "resaltado": false,
+     "inicio": 40.72,
+     "fin": 41.14
+    },
+    {
+     "texto": "de noche,",
+     "resaltado": false,
+     "inicio": 41.14,
+     "fin": 41.68
+    }
+   ],
+   "inicio": 35.43,
+   "fin": 41.68
+  },
+  {
+   "escena": "e12",
+   "texto": "amarran al guardia que vigilaba,",
+   "subtitulos": [
+    {
+     "texto": "amarran",
+     "resaltado": false,
+     "inicio": 42.28,
+     "fin": 42.64
+    },
+    {
+     "texto": "al guardia",
+     "resaltado": false,
+     "inicio": 42.64,
+     "fin": 43.14
+    },
+    {
+     "texto": "que vigilaba,",
+     "resaltado": false,
+     "inicio": 43.14,
+     "fin": 43.8
+    }
+   ],
+   "inicio": 42.23,
+   "fin": 43.8
+  },
+  {
+   "escena": "e13",
+   "texto": "rompen la madera de atrás y se pelan con la copa de lo más tranquilo.",
+   "subtitulos": [
+    {
+     "texto": "rompen",
+     "resaltado": false,
+     "inicio": 44.26,
+     "fin": 44.62
+    },
+    {
+     "texto": "la madera",
+     "resaltado": false,
+     "inicio": 44.62,
+     "fin": 45.08
+    },
+    {
+     "texto": "de atrás",
+     "resaltado": false,
+     "inicio": 45.08,
+     "fin": 45.52
+    },
+    {
+     "texto": "y se",
+     "resaltado": false,
+     "inicio": 45.52,
+     "fin": 45.9
+    },
+    {
+     "texto": "pelan",
+     "resaltado": false,
+     "inicio": 45.9,
+     "fin": 46.24
+    },
+    {
+     "texto": "con la",
+     "resaltado": false,
+     "inicio": 46.24,
+     "fin": 46.54
+    },
+    {
+     "texto": "copa",
+     "resaltado": false,
+     "inicio": 46.54,
+     "fin": 46.8
+    },
+    {
+     "texto": "de lo",
+     "resaltado": false,
+     "inicio": 46.8,
+     "fin": 47.0
+    },
+    {
+     "texto": "más tranquilo.",
+     "resaltado": false,
+     "inicio": 47.0,
+     "fin": 47.84
+    }
+   ],
+   "inicio": 44.21,
+   "fin": 47.84
+  },
+  {
+   "escena": "e14",
+   "texto": "Cero alarmas, cero balazos, cero complicaciones.",
+   "subtitulos": [
+    {
+     "texto": "Cero",
+     "resaltado": false,
+     "inicio": 48.4,
+     "fin": 48.6
+    },
+    {
+     "texto": "alarmas,",
+     "resaltado": false,
+     "inicio": 48.6,
+     "fin": 49.4
+    },
+    {
+     "texto": "cero",
+     "resaltado": false,
+     "inicio": 49.4,
+     "fin": 49.62
+    },
+    {
+     "texto": "balazos,",
+     "resaltado": false,
+     "inicio": 49.62,
+     "fin": 50.12
+    },
+    {
+     "texto": "cero",
+     "resaltado": false,
+     "inicio": 50.52,
+     "fin": 50.72
+    },
+    {
+     "texto": "complicaciones.",
+     "resaltado": false,
+     "inicio": 50.72,
+     "fin": 51.38
+    }
+   ],
+   "inicio": 48.35,
+   "fin": 51.38
+  },
+  {
+   "escena": "e15",
+   "texto": "La policía sí atrapó a varios de la banda,",
+   "subtitulos": [
+    {
+     "texto": "La policía",
+     "resaltado": false,
+     "inicio": 51.96,
+     "fin": 52.54
+    },
+    {
+     "texto": "sí atrapó",
+     "resaltado": false,
+     "inicio": 52.54,
+     "fin": 53.2
+    },
+    {
+     "texto": "a varios",
+     "resaltado": false,
+     "inicio": 53.2,
+     "fin": 53.42
+    },
+    {
+     "texto": "de la",
+     "resaltado": false,
+     "inicio": 53.42,
+     "fin": 53.68
+    },
+    {
+     "texto": "banda,",
+     "resaltado": false,
+     "inicio": 53.68,
+     "fin": 54.16
+    }
+   ],
+   "inicio": 51.91,
+   "fin": 54.16
+  },
+  {
+   "escena": "e16",
+   "texto": "pero la copa jamás apareció.",
+   "subtitulos": [
+    {
+     "texto": "pero",
+     "resaltado": false,
+     "inicio": 54.16,
+     "fin": 54.38
+    },
+    {
+     "texto": "la copa",
+     "resaltado": false,
+     "inicio": 54.38,
+     "fin": 54.9
+    },
+    {
+     "texto": "jamás",
+     "resaltado": false,
+     "inicio": 54.9,
+     "fin": 55.54
+    },
+    {
+     "texto": "apareció.",
+     "resaltado": false,
+     "inicio": 55.54,
+     "fin": 56.04
+    }
+   ],
+   "inicio": 54.11,
+   "fin": 56.04
+  },
+  {
+   "escena": "e17",
+   "texto": "Dicen que la fundieron y vendieron el oro en partes.",
+   "subtitulos": [
+    {
+     "texto": "Dicen",
+     "resaltado": false,
+     "inicio": 56.58,
+     "fin": 56.86
+    },
+    {
+     "texto": "que la",
+     "resaltado": false,
+     "inicio": 56.86,
+     "fin": 57.1
+    },
+    {
+     "texto": "fundieron",
+     "resaltado": false,
+     "inicio": 57.1,
+     "fin": 57.58
+    },
+    {
+     "texto": "y vendieron",
+     "resaltado": false,
+     "inicio": 57.58,
+     "fin": 58.16
+    },
+    {
+     "texto": "el oro",
+     "resaltado": false,
+     "inicio": 58.16,
+     "fin": 58.5
+    },
+    {
+     "texto": "en partes.",
+     "resaltado": false,
+     "inicio": 58.5,
+     "fin": 58.96
+    }
+   ],
+   "inicio": 56.53,
+   "fin": 58.96
+  },
+  {
+   "escena": "e18",
+   "texto": "¡Qué tremendo coraje!",
+   "subtitulos": [
+    {
+     "texto": "¡Qué tremendo",
+     "resaltado": false,
+     "inicio": 59.44,
+     "fin": 60.24
+    },
+    {
+     "texto": "coraje!",
+     "resaltado": false,
+     "inicio": 60.24,
+     "fin": 60.82
+    }
+   ],
+   "inicio": 59.39,
+   "fin": 60.82
+  },
+  {
+   "escena": "e19",
+   "texto": "Y esa era la misma copa que en 1966 se habían robado en Londres y que rescató un perrito llamado Pickles.",
+   "subtitulos": [
+    {
+     "texto": "Y esa",
+     "resaltado": false,
+     "inicio": 61.4,
+     "fin": 61.82
+    },
+    {
+     "texto": "era la",
+     "resaltado": false,
+     "inicio": 61.82,
+     "fin": 62.2
+    },
+    {
+     "texto": "misma",
+     "resaltado": false,
+     "inicio": 62.2,
+     "fin": 62.54
+    },
+    {
+     "texto": "copa",
+     "resaltado": false,
+     "inicio": 62.54,
+     "fin": 63.0
+    },
+    {
+     "texto": "que en",
+     "resaltado": false,
+     "inicio": 63.0,
+     "fin": 63.28
+    },
+    {
+     "texto": "1966",
+     "resaltado": false,
+     "inicio": 63.28,
+     "fin": 64.32
+    },
+    {
+     "texto": "se habían",
+     "resaltado": false,
+     "inicio": 64.32,
+     "fin": 65.1
+    },
+    {
+     "texto": "robado",
+     "resaltado": false,
+     "inicio": 65.1,
+     "fin": 65.46
+    },
+    {
+     "texto": "en Londres",
+     "resaltado": false,
+     "inicio": 65.46,
+     "fin": 65.98
+    },
+    {
+     "texto": "y que",
+     "resaltado": false,
+     "inicio": 65.98,
+     "fin": 66.44
+    },
+    {
+     "texto": "rescató",
+     "resaltado": false,
+     "inicio": 66.44,
+     "fin": 66.86
+    },
+    {
+     "texto": "un perrito",
+     "resaltado": false,
+     "inicio": 66.86,
+     "fin": 67.34
+    },
+    {
+     "texto": "llamado",
+     "resaltado": false,
+     "inicio": 67.34,
+     "fin": 67.6
+    },
+    {
+     "texto": "Pickles.",
+     "resaltado": false,
+     "inicio": 67.6,
+     "fin": 68.18
+    }
+   ],
+   "inicio": 61.35,
+   "fin": 68.18
+  },
+  {
+   "escena": "e20",
+   "texto": "Allá un lomito la salvó. Acá la historia fue muy diferente.",
+   "subtitulos": [
+    {
+     "texto": "Allá",
+     "resaltado": false,
+     "inicio": 68.56,
+     "fin": 68.96
+    },
+    {
+     "texto": "un lomito",
+     "resaltado": false,
+     "inicio": 68.96,
+     "fin": 69.66
+    },
+    {
+     "texto": "la salvó.",
+     "resaltado": false,
+     "inicio": 69.66,
+     "fin": 70.18
+    },
+    {
+     "texto": "Acá la",
+     "resaltado": false,
+     "inicio": 70.74,
+     "fin": 71.5
+    },
+    {
+     "texto": "historia",
+     "resaltado": false,
+     "inicio": 71.5,
+     "fin": 71.8
+    },
+    {
+     "texto": "fue muy",
+     "resaltado": false,
+     "inicio": 71.8,
+     "fin": 72.32
+    },
+    {
+     "texto": "diferente.",
+     "resaltado": false,
+     "inicio": 72.32,
+     "fin": 72.66
+    }
+   ],
+   "inicio": 68.51,
+   "fin": 72.66
+  },
+  {
+   "escena": "e21",
+   "texto": "Hoy Brasil nomás tiene una réplica. Y desde el 74,",
+   "subtitulos": [
+    {
+     "texto": "Hoy Brasil",
+     "resaltado": false,
+     "inicio": 73.48,
+     "fin": 74.18
+    },
+    {
+     "texto": "nomás",
+     "resaltado": false,
+     "inicio": 74.18,
+     "fin": 74.56
+    },
+    {
+     "texto": "tiene",
+     "resaltado": false,
+     "inicio": 74.56,
+     "fin": 74.76
+    },
+    {
+     "texto": "una réplica.",
+     "resaltado": false,
+     "inicio": 74.76,
+     "fin": 75.58
+    },
+    {
+     "texto": "Y desde",
+     "resaltado": false,
+     "inicio": 75.94,
+     "fin": 76.26
+    },
+    {
+     "texto": "el 74,",
+     "resaltado": false,
+     "inicio": 76.26,
+     "fin": 76.86
+    }
+   ],
+   "inicio": 73.43,
+   "fin": 76.86
+  },
+  {
+   "escena": "e22",
+   "texto": "la FIFA entrega la copa actual, que ya nadie se queda:",
+   "subtitulos": [
+    {
+     "texto": "la FIFA",
+     "resaltado": false,
+     "inicio": 77.42,
+     "fin": 77.68
+    },
+    {
+     "texto": "entrega",
+     "resaltado": false,
+     "inicio": 77.68,
+     "fin": 78.08
+    },
+    {
+     "texto": "la copa",
+     "resaltado": false,
+     "inicio": 78.08,
+     "fin": 78.44
+    },
+    {
+     "texto": "actual,",
+     "resaltado": false,
+     "inicio": 78.44,
+     "fin": 79.04
+    },
+    {
+     "texto": "que ya",
+     "resaltado": false,
+     "inicio": 79.04,
+     "fin": 79.34
+    },
+    {
+     "texto": "nadie",
+     "resaltado": false,
+     "inicio": 79.34,
+     "fin": 79.72
+    },
+    {
+     "texto": "se queda:",
+     "resaltado": false,
+     "inicio": 79.72,
+     "fin": 80.2
+    }
+   ],
+   "inicio": 77.37,
+   "fin": 80.2
+  },
+  {
+   "escena": "e23",
+   "texto": "el campeón la alza un ratito para la foto y luego le dan su copia.",
+   "subtitulos": [
+    {
+     "texto": "el campeón",
+     "resaltado": false,
+     "inicio": 80.7,
+     "fin": 81.22
+    },
+    {
+     "texto": "la alza",
+     "resaltado": false,
+     "inicio": 81.22,
+     "fin": 81.56
+    },
+    {
+     "texto": "un ratito",
+     "resaltado": false,
+     "inicio": 81.56,
+     "fin": 81.98
+    },
+    {
+     "texto": "para",
+     "resaltado": false,
+     "inicio": 81.98,
+     "fin": 82.2
+    },
+    {
+     "texto": "la foto",
+     "resaltado": false,
+     "inicio": 82.2,
+     "fin": 82.64
+    },
+    {
+     "texto": "y luego",
+     "resaltado": false,
+     "inicio": 82.64,
+     "fin": 83.28
+    },
+    {
+     "texto": "le dan",
+     "resaltado": false,
+     "inicio": 83.28,
+     "fin": 83.6
+    },
+    {
+     "texto": "su copia.",
+     "resaltado": false,
+     "inicio": 83.6,
+     "fin": 84.14
+    }
+   ],
+   "inicio": 80.65,
+   "fin": 84.14
+  },
+  {
+   "escena": "e24",
+   "texto": "Por si algún sabelotodo te quiere contar mal la historia de los Mundiales,",
+   "subtitulos": [
+    {
+     "texto": "Por si",
+     "resaltado": false,
+     "inicio": 84.14,
+     "fin": 84.94
+    },
+    {
+     "texto": "algún",
+     "resaltado": false,
+     "inicio": 84.94,
+     "fin": 85.12
+    },
+    {
+     "texto": "sabelotodo",
+     "resaltado": false,
+     "inicio": 85.12,
+     "fin": 85.74
+    },
+    {
+     "texto": "te quiere",
+     "resaltado": false,
+     "inicio": 85.74,
+     "fin": 86.14
+    },
+    {
+     "texto": "contar",
+     "resaltado": false,
+     "inicio": 86.14,
+     "fin": 86.42
+    },
+    {
+     "texto": "mal la",
+     "resaltado": false,
+     "inicio": 86.42,
+     "fin": 86.94
+    },
+    {
+     "texto": "historia",
+     "resaltado": false,
+     "inicio": 86.94,
+     "fin": 87.22
+    },
+    {
+     "texto": "de los",
+     "resaltado": false,
+     "inicio": 87.22,
+     "fin": 87.5
+    },
+    {
+     "texto": "Mundiales,",
+     "resaltado": false,
+     "inicio": 87.5,
+     "fin": 88.16
+    }
+   ],
+   "inicio": 84.09,
+   "fin": 88.16
+  },
+  {
+   "escena": "e25",
+   "texto": "nomás párale el carro y dile que...",
+   "subtitulos": [
+    {
+     "texto": "nomás",
+     "resaltado": false,
+     "inicio": 88.16,
+     "fin": 88.66
+    },
+    {
+     "texto": "párale",
+     "resaltado": false,
+     "inicio": 88.66,
+     "fin": 89.0
+    },
+    {
+     "texto": "el carro",
+     "resaltado": false,
+     "inicio": 89.0,
+     "fin": 89.44
+    },
+    {
+     "texto": "y dile",
+     "resaltado": false,
+     "inicio": 89.44,
+     "fin": 89.88
+    },
+    {
+     "texto": "que...",
+     "resaltado": false,
+     "inicio": 89.88,
+     "fin": 90.3
+    }
+   ],
+   "inicio": 88.11,
+   "fin": 90.3
+  }
+ ]
+}

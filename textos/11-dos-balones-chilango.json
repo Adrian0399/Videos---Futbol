@@ -1,0 +1,273 @@
+{
+  "id": "11-dos-balones-chilango",
+  "titulo": "Una final con dos balones",
+  "frases": [
+    {
+      "escena": "gancho",
+      "texto": "La primera final de un Mundial se jugó con dos balones. Uno en cada tiempo.",
+      "resaltar": [
+        "final",
+        "dos",
+        "tiempo"
+      ],
+      "imagenes": [
+        {
+          "prompt": "two old brown leather soccer balls side by side on grass under a spotlight, 1930, dramatic",
+          "texto": {
+            "t": "Dos balones",
+            "en": "dos",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a 1930 stadium scoreboard clock and a referee checking his watch",
+          "texto": {
+            "t": "Uno en cada tiempo",
+            "en": "tiempo",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "rivales",
+      "texto": "Montevideo, 1930. Uruguay contra Argentina. Los vecinos. Del otro lado del río llegaron miles de argentinos en barco, bien prendidos.",
+      "resaltar": [
+        "Uruguay",
+        "Argentina",
+        "barco"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a light blue team and a striped light blue and white team facing each other on a 1930 pitch, tense",
+          "texto": {
+            "t": "Uruguay vs Argentina",
+            "en": "Argentina",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "crowded boats full of cheering soccer fans crossing a wide river, 1930, flags without symbols",
+          "texto": {
+            "t": "Miles en barco",
+            "en": "barco",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "armas",
+      "texto": "En la entrada del estadio los revisaban para quitarles armas. Así de calientito estaba el ambiente.",
+      "resaltar": [
+        "entrada",
+        "armas",
+        "calientito"
+      ],
+      "imagenes": [
+        {
+          "prompt": "police in 1930 uniforms searching soccer fans at a stadium entrance",
+          "texto": {
+            "t": "Revisión",
+            "en": "entrada",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a boiling pot on fire with a soccer ball inside, comedic metaphor",
+          "texto": {
+            "t": "Calientito",
+            "en": "calientito",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "arbitro",
+      "texto": "El árbitro, un belga llamado John Langenus, pidió un seguro de vida y un barco listo para escapar una hora después del partido.",
+      "resaltar": [
+        "belga",
+        "seguro",
+        "escapar"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a nervous 1930 referee in a black jacket, knickerbockers and a cap, holding a whistle, sweating, comedic",
+          "texto": {
+            "t": "John Langenus",
+            "en": "belga",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a small boat waiting at a dock at night with its engine running, ready to escape",
+          "texto": {
+            "t": "Barco para escapar",
+            "en": "escapar",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "pleito",
+      "texto": "Y antes de empezar, ¡pleito por el balón! Cada equipo quería jugar con el suyo, porque con tu balón te sientes en casa.",
+      "resaltar": [
+        "pleito",
+        "balón",
+        "suyo"
+      ],
+      "imagenes": [
+        {
+          "prompt": "two 1930 soccer captains pulling a leather ball from each side, arguing, referee in the middle, comedic",
+          "texto": {
+            "t": "¡Pleito!",
+            "en": "pleito",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a footballer hugging a leather ball lovingly, comedic",
+          "texto": {
+            "t": "Mi balón",
+            "en": "suyo",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "solucion",
+      "texto": "La solución: primer tiempo con el balón argentino, segundo tiempo con el uruguayo. Como cuando en la cascarita se turnan la pelota.",
+      "resaltar": [
+        "argentino",
+        "uruguayo",
+        "cascarita"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a referee holding two different leather soccer balls, one in each hand, 1930",
+          "texto": {
+            "t": "Uno y uno",
+            "en": "argentino",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "kids playing street soccer in a Mexican neighbourhood at sunset",
+          "texto": {
+            "t": "Como en la cascarita",
+            "en": "cascarita",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "primero",
+      "texto": "Primer tiempo: con su balón, Argentina se va ganando dos a uno. Los argentinos ya festejando.",
+      "resaltar": [
+        "Argentina",
+        "dos",
+        "festejando"
+      ],
+      "imagenes": [
+        {
+          "prompt": "1930 footballers in striped light blue and white shirts celebrating a goal",
+          "texto": {
+            "t": "2 a 1",
+            "en": "dos",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "fans celebrating wildly in the stands with hats in the air, 1930",
+          "texto": {
+            "t": "Ya festejando",
+            "en": "festejando",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "segundo",
+      "texto": "Segundo tiempo: sale el balón uruguayo... y Uruguay les mete tres goles. Cuatro a dos, campeón del mundo.",
+      "resaltar": [
+        "uruguayo",
+        "tres",
+        "campeón"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a 1930 footballer in a light blue shirt scoring a header, crowd exploding",
+          "texto": {
+            "t": "3 goles",
+            "en": "tres",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "1930 players in light blue shirts lifting a golden trophy in a packed stadium, euphoria",
+          "texto": {
+            "t": "¡Campeón!",
+            "en": "campeón",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "final",
+      "texto": "Al otro día, en Buenos Aires, la gente enojada le aventó piedras a la embajada de Uruguay. Así que si en tu cascarita se pelean por quién pone el balón, diles que...",
+      "resaltar": [
+        "piedras",
+        "balón",
+        "diles"
+      ],
+      "imagenes": [
+        {
+          "prompt": "an angry crowd in 1930 Buenos Aires throwing stones at a building, comedic",
+          "texto": {
+            "t": "¡Piedras!",
+            "en": "piedras",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "neighbourhood kids arguing over a soccer ball in the street, comedic",
+          "texto": {
+            "t": "¿Quién pone el balón?",
+            "en": "balón",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "reusar": "gancho-0",
+          "cambia": "diles",
+          "texto": null
+        }
+      ]
+    }
+  ],
+  "estilo": "cinematic semi-realistic illustration, highly detailed digital painting, dramatic lighting, rich saturated colors, vertical composition, no text, no letters, no logos"
+}

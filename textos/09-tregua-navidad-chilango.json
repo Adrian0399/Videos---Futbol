@@ -1,0 +1,264 @@
+{
+  "id": "09-tregua-navidad-chilango",
+  "titulo": "La cascarita en plena guerra",
+  "frases": [
+    {
+      "escena": "gancho",
+      "texto": "En plena guerra, soldados enemigos dejaron las armas... para echarse una cascarita.",
+      "resaltar": [
+        "guerra",
+        "armas",
+        "cascarita"
+      ],
+      "imagenes": [
+        {
+          "prompt": "World War One soldiers in a muddy trench on a frosty night, barbed wire, 1914, cinematic",
+          "texto": {
+            "t": "Plena guerra",
+            "en": "guerra",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "British and German WWI soldiers kicking a leather soccer ball together on frosty no man's land, 1914, joyful",
+          "texto": {
+            "t": "¡Cascarita!",
+            "en": "cascarita",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "trincheras",
+      "texto": "1914, Primera Guerra Mundial. Ingleses y alemanes, metidos en trincheras llenas de lodo, ratas y frío, a veces a menos de cien metros unos de otros.",
+      "resaltar": [
+        "1914",
+        "trincheras",
+        "ratas"
+      ],
+      "imagenes": [
+        {
+          "prompt": "two lines of WWI trenches facing each other across a muddy field with barbed wire, winter 1914, aerial view",
+          "texto": {
+            "t": "1914",
+            "en": "1914",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a rat sitting on a muddy sandbag in a WWI trench, cold blue light, comedic",
+          "texto": {
+            "t": "Lodo y ratas",
+            "en": "ratas",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "nochebuena",
+      "texto": "Y llega la Nochebuena. Del lado alemán empiezan a poner arbolitos con velitas y a cantar Noche de Paz.",
+      "resaltar": [
+        "Nochebuena",
+        "arbolitos",
+        "Paz"
+      ],
+      "imagenes": [
+        {
+          "prompt": "small Christmas trees with lit candles placed on top of a WWI trench at night, snow, magical",
+          "texto": {
+            "t": "Nochebuena",
+            "en": "arbolitos",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "German WWI soldiers singing together in a trench at night by candlelight, warm glow",
+          "texto": {
+            "t": "Noche de Paz",
+            "en": "Paz",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "ingleses",
+      "texto": "Los ingleses, bien sacados de onda, en vez de disparar... se ponen a cantar también.",
+      "resaltar": [
+        "ingleses",
+        "disparar",
+        "cantar"
+      ],
+      "imagenes": [
+        {
+          "prompt": "surprised British WWI soldiers peeking over a trench at night, confused faces, comedic",
+          "texto": {
+            "t": "¿Qué onda?",
+            "en": "ingleses",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "British WWI soldiers singing loudly in a trench, arms over shoulders, candlelight",
+          "texto": {
+            "t": "¡A cantar!",
+            "en": "cantar",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "tierra",
+      "texto": "Al otro día, en Navidad, salen de las trincheras a la tierra de nadie. Se dan la mano, se regalan cigarros, chocolates y hasta cerveza.",
+      "resaltar": [
+        "Navidad",
+        "mano",
+        "cerveza"
+      ],
+      "imagenes": [
+        {
+          "prompt": "British and German WWI soldiers shaking hands in the middle of a frosty no man's land, Christmas morning 1914",
+          "texto": {
+            "t": "Se dan la mano",
+            "en": "mano",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "WWI soldiers exchanging cigarettes, chocolate and a barrel of beer in a frosty field, smiling",
+          "texto": {
+            "t": "¡Hasta cerveza!",
+            "en": "cerveza",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "partido",
+      "texto": "Y en algunos lugares sale un balón, y se arma la cascarita: sin cancha, sin árbitro, con lo que fuera de portería.",
+      "resaltar": [
+        "balón",
+        "árbitro",
+        "portería"
+      ],
+      "imagenes": [
+        {
+          "prompt": "an old leather soccer ball rolling on frozen mud between soldiers' boots, close-up, 1914",
+          "texto": {
+            "t": "Sale un balón",
+            "en": "balón",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "two WWI army caps on the frozen ground used as goalposts, soldiers playing soccer in the background",
+          "texto": {
+            "t": "Portería improvisada",
+            "en": "portería",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "generales",
+      "texto": "A los generales no les hizo nada de gracia. Al año siguiente lo prohibieron, y la guerra siguió casi cuatro años más.",
+      "resaltar": [
+        "generales",
+        "prohibieron",
+        "cuatro"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a furious WWI general with a big mustache reading a report in a headquarters tent, comedic",
+          "texto": {
+            "t": "Generales enojados",
+            "en": "generales",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "a muddy destroyed battlefield with broken trees under grey sky, WWI, sad",
+          "texto": {
+            "t": "4 años más",
+            "en": "cuatro",
+            "estilo": "grande",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "monumento",
+      "texto": "En 2014, cien años después, la UEFA puso un monumento en Bélgica, cerca de donde se jugó.",
+      "resaltar": [
+        "2014",
+        "monumento",
+        "Bélgica"
+      ],
+      "imagenes": [
+        {
+          "prompt": "a modern memorial with a soccer ball on a pedestal in a green Belgian field with poppies, peaceful",
+          "texto": {
+            "t": "Monumento",
+            "en": "monumento",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "prompt": "red poppies in a green field in Belgium at sunrise, peaceful",
+          "texto": {
+            "t": "Bélgica",
+            "en": "Bélgica",
+            "estilo": "etiqueta",
+            "y": 260
+          }
+        }
+      ]
+    },
+    {
+      "escena": "final",
+      "texto": "Así que la próxima vez que alguien diga que el fútbol no arregla nada, cuéntale que...",
+      "resaltar": [
+        "fútbol",
+        "nada",
+        "cuéntale"
+      ],
+      "imagenes": [
+        {
+          "prompt": "an old man telling a story to a skeptical young man at a bar, a soccer match on TV in the background",
+          "texto": {
+            "t": "¿No arregla nada?",
+            "en": "nada",
+            "estilo": "grande",
+            "y": 260
+          }
+        },
+        {
+          "reusar": "gancho-0",
+          "cambia": "cuéntale",
+          "texto": null
+        }
+      ]
+    }
+  ],
+  "estilo": "cinematic semi-realistic illustration, highly detailed digital painting, dramatic lighting, rich saturated colors, vertical composition, no text, no letters, no logos"
+}
